@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BLOG_SECTIONS, postSection, sortedPosts, type BlogPost } from "@/lib/blog";
 import { SITE } from "@/lib/content";
+import PostArt from "@/components/blog/PostArt";
 
 export const metadata: Metadata = {
   title: "The Jesus Festival Blog",
@@ -40,8 +41,8 @@ function PostCard({ p }: { p: BlogPost }) {
       href={`/blog/${p.slug}`}
       className="group block rounded-3xl border border-white/10 bg-gradient-to-br from-white/[0.06] to-transparent p-6 transition hover:border-gold/40"
     >
-      <div className="flex items-center gap-2.5">
-        <span className="text-xl" aria-hidden>{p.emoji}</span>
+      <div className="flex items-center gap-3.5">
+        <PostArt section={postSection(p.slug)} emoji={p.emoji} variant="tile" className="transition group-hover:scale-105" />
         <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-gold-400">{p.eyebrow}</span>
       </div>
       <h3 className="mt-3 font-display text-2xl font-bold leading-snug text-white group-hover:text-gold-400">{p.title}</h3>
@@ -106,11 +107,9 @@ export default function BlogIndex() {
             href={`/blog/${featured.slug}`}
             className="group relative mt-3 block overflow-hidden rounded-3xl border border-gold/35 bg-gradient-to-br from-gold/15 via-purple-900/35 to-navy-950 p-7 shadow-glow transition hover:border-gold/60"
           >
+            <PostArt section={postSection(featured.slug)} emoji={featured.emoji} className="relative -mx-7 -mt-7 mb-6 h-44 rounded-b-none rounded-t-3xl border-0 sm:h-52" />
             <div aria-hidden className="pointer-events-none absolute -right-10 -top-12 h-44 w-44 rounded-full bg-gold/15 blur-3xl" />
-            <div className="relative flex items-center gap-2.5">
-              <span className="text-2xl" aria-hidden>{featured.emoji}</span>
-              <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-gold-400">{featured.eyebrow}</span>
-            </div>
+            <span className="relative text-[11px] font-bold uppercase tracking-[0.18em] text-gold-400">{featured.eyebrow}</span>
             <h3 className="relative mt-4 font-display text-[28px] font-extrabold leading-[1.12] text-white sm:text-[32px]">
               {featured.title}
             </h3>

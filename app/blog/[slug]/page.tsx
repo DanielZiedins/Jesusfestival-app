@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { BLOG_POSTS, isFestivalPost, postBySlug, postHeadings, postSection, postWordCount, relatedPosts } from "@/lib/blog";
 import { KINGDOM_SITES, SITE } from "@/lib/content";
 import Rich from "@/components/blog/Rich";
+import PostArt from "@/components/blog/PostArt";
 import { ReadingProgress, ShareArticle } from "@/components/blog/ArticleChrome";
 
 // Every valid slug is enumerated at build time. Without this, Next 16 serves
@@ -141,10 +142,8 @@ export default async function BlogArticle(props: { params: Promise<{ slug: strin
 
       <article className="mt-8">
         <header>
-          <div className="flex items-center gap-2.5">
-            <span className="text-2xl" aria-hidden>{post.emoji}</span>
-            <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-gold-400">{post.eyebrow}</span>
-          </div>
+          <PostArt section={postSection(post.slug)} emoji={post.emoji} className="mb-7 aspect-[16/7] w-full" />
+          <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-gold-400">{post.eyebrow}</span>
           <h1 className="mt-4 font-display text-[34px] font-extrabold leading-[1.08] text-white sm:text-[42px]">
             {post.title}
           </h1>
@@ -267,11 +266,14 @@ export default async function BlogArticle(props: { params: Promise<{ slug: strin
               <Link
                 key={p.slug}
                 href={`/blog/${p.slug}`}
-                className="group block rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:border-gold/40"
+                className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 transition hover:border-gold/40"
               >
-                <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-400">{p.eyebrow}</span>
-                <span className="mt-1.5 block font-display text-[17px] font-bold leading-snug text-white group-hover:text-gold-400">
-                  {p.title}
+                <PostArt section={postSection(p.slug)} emoji={p.emoji} variant="tile" />
+                <span className="min-w-0">
+                  <span className="text-[11px] font-bold uppercase tracking-[0.16em] text-gold-400">{p.eyebrow}</span>
+                  <span className="mt-1.5 block font-display text-[17px] font-bold leading-snug text-white group-hover:text-gold-400">
+                    {p.title}
+                  </span>
                 </span>
               </Link>
             ))}
