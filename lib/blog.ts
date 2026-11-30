@@ -323,6 +323,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
 
+      { t: "cta", eyebrow: "Interactive", title: "Open the Advent Calendar", text: "All 25 readings as tappable doors, today highlighted, with a tick for each day, saved on your phone. No sign-up.", href: "https://www.jesusfestival.app/advent", label: "Open the calendar" },
       { t: "h2", text: "Week 1: The promise (December 1–7)" },
       {
         t: "list",
