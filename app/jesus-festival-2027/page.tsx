@@ -232,6 +232,7 @@ export default function JesusFestival2027Page() {
         <div className="mt-3 grid gap-2.5">
           {[
             { href: "/blog/jesus-festival-hamilton-2026-recap", emoji: "🔥", title: "Read the 2026 recap", sub: "70+ salvations, 50+ baptisms, and the stories behind them" },
+            { href: "/history/2026", emoji: "🕰️", title: "Revisit the 2026 website", sub: "The original festival homepage, lineup and planning guides" },
             { href: "/i-said-yes", emoji: "🕊️", title: "Said yes to Jesus?", sub: "Seven practical first steps, prayer and baptism" },
             { href: "/photos", emoji: "📸", title: "Relive the weekend", sub: "Photos and testimonies from Gage Park" },
             { href: "/movement", emoji: "🌍", title: "Join the year-round mission", sub: "The festival is one weekend. The movement is every day." },

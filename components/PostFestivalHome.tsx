@@ -6,6 +6,7 @@ import Reveal, { Eyebrow } from "@/components/Reveal";
 import Scripture from "@/components/Scripture";
 import SearchPill from "@/components/SearchPill";
 import AdventHomeCard from "@/components/AdventHomeCard";
+import FestivalHomeHighlights from "@/components/FestivalHomeHighlights";
 import {
   ArrowRight,
   Camera,
@@ -146,9 +147,8 @@ export default function PostFestivalHome({ go, onSearch }: Props) {
             </a>
           </div>
 
-          <a href="#harvest" className="mt-7 flex flex-col items-center gap-1 text-[9px] font-black uppercase tracking-[0.24em] text-white/50">
-            The story continues
-            <span className="text-xl text-gold-300" aria-hidden="true">↓</span>
+          <a href="#explore-festival" className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-full border border-white/20 bg-ink/80 px-4 text-xs font-bold text-white hover:border-gold/60">
+            Explore the festival <span className="text-base text-gold-300" aria-hidden="true">↓</span>
           </a>
         </div>
         <div className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-ink to-transparent" />
@@ -162,7 +162,10 @@ export default function PostFestivalHome({ go, onSearch }: Props) {
         </div>
       )}
 
-      <section id="harvest" className="scroll-mt-6 px-4 pt-10">
+      <AdventHomeCard />
+      <FestivalHomeHighlights />
+
+      <section id="harvest" className="scroll-mt-6 px-4 pt-14">
         <Reveal className="mx-auto max-w-md">
           <div className="text-center">
             <Eyebrow>The first 2026 harvest report</Eyebrow>
@@ -328,34 +331,6 @@ export default function PostFestivalHome({ go, onSearch }: Props) {
           />
         </Reveal>
       </section>
-
-      {/* The question every returning visitor has once the weekend is over. */}
-      <section className="render-later mt-16 px-4">
-        <Reveal className="mx-auto max-w-md">
-          <Link
-            href="/jesus-festival-2027"
-            className="group relative block overflow-hidden rounded-[2rem] border border-purple-300/30 bg-gradient-to-br from-purple-700/30 via-ink to-gold/[0.10] p-6 active:scale-[0.99]"
-          >
-            <span className="pointer-events-none absolute -right-10 -top-12 h-40 w-40 rounded-full bg-purple-500/25 blur-3xl" />
-            <div className="relative flex items-center gap-4">
-              <span className="grid h-16 w-16 shrink-0 place-items-center rounded-full border-2 border-dashed border-gold/70 font-display text-xl font-black text-gold-300">
-                27
-              </span>
-              <span className="min-w-0 flex-1">
-                <span className="block text-[10px] font-black uppercase tracking-[0.22em] text-gold-300">The next chapter</span>
-                <span className="mt-1 block font-display text-2xl font-black leading-tight text-white">Jesus Festival 2027</span>
-                <span className="mt-1 block text-[13px] leading-snug text-white/65">
-                  Dates aren&apos;t announced yet. Be the first to know when they are.
-                </span>
-              </span>
-              <ArrowRight width={18} height={18} className="shrink-0 text-gold-300 transition group-hover:translate-x-0.5" />
-            </div>
-          </Link>
-        </Reveal>
-      </section>
-
-      {/* Seasonal (Nov 20 – Jan 6): decides itself after mount. */}
-      <AdventHomeCard />
 
       {/* Beyond the weekend: where the harvest goes after Gage Park. */}
       <section className="render-later mt-6 px-4">

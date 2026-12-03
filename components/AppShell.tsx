@@ -111,7 +111,7 @@ export default function AppShell({
       setMoreView(next.moreView ?? null);
       if (next.tab === "more") setMoreSignal((s) => s + 1);
       syncDocumentMeta(window.location.pathname);
-      window.scrollTo({ top: 0, behavior: "auto" });
+      if (!window.location.hash) window.scrollTo({ top: 0, behavior: "auto" });
     };
     window.addEventListener("popstate", onPopState);
     return () => window.removeEventListener("popstate", onPopState);
