@@ -4,6 +4,15 @@ export type BlogMeta = { slug: string; title: string; description: string; eyebr
 
 export const BLOG_META: BlogMeta[] = [
   {
+    "slug": "start-the-new-year-with-god",
+    "title": "How to Start the New Year With God (A Simple Spiritual Reset)",
+    "description": "Most resolutions are gone by February. Here's a better way to begin a year: look back with gratitude, let go of what you're carrying, choose one small rhythm, and hand the whole year to God.",
+    "eyebrow": "Everyday faith",
+    "emoji": "🌅",
+    "date": "2026-12-03",
+    "readMins": 3
+  },
+  {
     "slug": "how-to-share-your-faith-at-christmas",
     "title": "How to Share Your Faith at Christmas (Without Being Awkward)",
     "description": "It's the one season when carols about Jesus play in the grocery store and people expect someone to mention Him. Seven natural, kind ways to share your faith this December, with family, friends and coworkers.",

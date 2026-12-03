@@ -45,6 +45,83 @@ export type BlogPost = {
 export const BLOG_POSTS: BlogPost[] = [
 
   {
+    slug: "start-the-new-year-with-god",
+    seoTitle: "How to Start the New Year With God: A Simple Spiritual Reset",
+    seoDescription:
+      "Skip the resolutions you'll drop by February. A simple, biblical way to start 2027 with God: look back, let go, choose one rhythm, and pray over the year ahead.",
+    title: "How to Start the New Year With God (A Simple Spiritual Reset)",
+    description:
+      "Most resolutions are gone by February. Here's a better way to begin a year: look back with gratitude, let go of what you're carrying, choose one small rhythm, and hand the whole year to God.",
+    eyebrow: "Everyday faith",
+    emoji: "🌅",
+    date: "2026-12-03",
+    readMins: 4,
+    body: [
+      { t: "p", text: "January is full of big promises: the gym, the budget, the diet, the Bible in a year. Most of them quietly fade by February, and we start the next year a little more convinced we can't change." },
+      { t: "p", text: "Scripture offers a better way to begin. Not a list of resolutions powered by willpower, but a reset powered by grace. It takes an hour, a notebook and an honest heart. Here's how." },
+      { t: "quote", text: "It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.", ref: "Lamentations 3:22–23 (KJV)" },
+
+      { t: "h2", text: "1. Look back with gratitude" },
+      { t: "p", text: "Before you plan anything, remember. Israel was told again and again to set up stones and tell their children what God had done (Joshua 4). Take ten minutes and write down every good thing from this year you can think of: answered prayers, people who showed up, hard things you got through, moments you sensed God near. If you were at Jesus Festival in September, write that down too." },
+      { t: "p", text: "Then thank Him, out loud, for each one. Gratitude rewires how you see the year ahead: from what you lack to what He's already given." },
+
+      { t: "h2", text: "2. Be honest about what was hard" },
+      { t: "p", text: "Don't skip this. Write down the losses, the disappointments, the prayers that seemed to go unanswered, the things you're ashamed of. God isn't asking you to pretend the year was good. The Psalms are full of people telling Him exactly how they feel." },
+      { t: "p", text: "Then bring it to Him. Confess what needs confessing (*he is faithful and just to forgive us*, 1 John 1:9). Forgive who needs forgiving; [here's how, even if they never say sorry](https://www.jesusfestival.app/blog/how-to-forgive-someone-who-hurt-you). And grieve what needs grieving. You don't have to drag this year's weight into the next one." },
+      { t: "quote", text: "Remember ye not the former things, neither consider the things of old. Behold, I will do a new thing; now it shall spring forth.", ref: "Isaiah 43:18–19 (KJV)" },
+
+      { t: "h2", text: "3. Choose one rhythm, not ten resolutions" },
+      { t: "p", text: "Here's the secret most resolutions miss: small and daily beats big and occasional, every time. Pick one spiritual rhythm and make it almost too easy:" },
+      {
+        t: "list",
+        items: [
+          "**Read one chapter a day.** Start with the Gospel of John: 21 chapters, three weeks. [Here's how to begin](https://www.jesusfestival.app/blog/how-to-start-reading-the-bible).",
+          "**Pray for five minutes before your phone.** Coffee in hand, phone face down. [If you don't know what to say](https://www.jesusfestival.app/blog/how-to-pray-when-you-dont-know-what-to-say), start with thank you, sorry and help.",
+          "**Go to church every week.** Show up even when you don't feel like it. [Find one in Hamilton](https://www.jesusfestival.app/blog/how-to-find-a-church-in-hamilton) if you don't have one yet.",
+          "**Pray for one person by name, daily.** Someone who doesn't know Jesus yet. Watch what happens over a year.",
+          "**Serve once a month.** An outreach, a meal, a visit. [LoveonHamilton.com](https://www.loveonhamilton.com) goes out every week.",
+        ],
+      },
+      { t: "p", text: "One. Attach it to something you already do every day. When you miss a day, don't quit; just start again tomorrow. His mercies are new every morning, and so is your chance." },
+
+      { t: "h2", text: "4. Ask God for one word or verse for the year" },
+      { t: "p", text: "Many Christians ask God for a word or a verse to carry through the year: *trust*, *rest*, *courage*, *go*. Pray about it, read a Psalm or two, and see what stands out. Write it somewhere you'll see it daily. It isn't magic; it's a way of listening, and a reminder of who you're walking with." },
+
+      { t: "h2", text: "5. Hand the year to Him" },
+      { t: "p", text: "Finally, pray over the year ahead: your family, your work, your health, your church, your city, the people you'll meet. You don't know what 2027 holds. You do know who holds it." },
+      { t: "quote", text: "Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths.", ref: "Proverbs 3:5–6 (KJV)" },
+      { t: "p", text: "Here's a simple prayer to start with: *\"Lord, thank You for this year. Forgive me where I went my own way. I give You the year ahead: my plans, my fears, my family, my days. Lead me, and help me follow. Amen.\"*" },
+
+      { t: "h2", text: "If you're starting from zero" },
+      { t: "p", text: "Maybe you're not sure where you stand with God at all, and the best reset would be to begin. The new year is a beautiful time for that. [Here's what it means to become a Christian](https://www.jesusfestival.app/blog/how-to-become-a-christian), in plain words. There's no better way to start a year, or a life." },
+      { t: "p", text: "And while it's still December, the [Advent calendar](https://www.jesusfestival.app/advent) is a five-minute daily rhythm you can start today. Practise the habit now, and you'll walk into January already on your way." },
+    ],
+    faqs: [
+      {
+        question: "How do I start the new year with God?",
+        answer:
+          "Set aside an hour to look back with gratitude, honestly bring the hard parts of the year to God (confession, forgiveness, grief), choose one small daily spiritual rhythm such as reading one chapter or praying five minutes before your phone, ask God for a word or verse for the year, and pray over the year ahead.",
+      },
+      {
+        question: "What Bible verses are good for the new year?",
+        answer:
+          "Popular new-year verses include Lamentations 3:22–23 (God's mercies are new every morning), Isaiah 43:18–19 (\"I will do a new thing\"), Proverbs 3:5–6 (trust in the Lord and He will direct your paths), 2 Corinthians 5:17 (a new creation) and Philippians 3:13–14 (forgetting what is behind, pressing on).",
+      },
+      {
+        question: "Should Christians make New Year's resolutions?",
+        answer:
+          "Resolutions aren't wrong, but they often rely on willpower and fade quickly. Many Christians prefer choosing one small, daily spiritual rhythm and asking God for help, starting again whenever they miss a day rather than giving up.",
+      },
+      {
+        question: "How do I read the Bible in the new year?",
+        answer:
+          "Start small and daily: one chapter a day, beginning with the Gospel of John (21 chapters, about three weeks), at the same time each day. Use a modern translation, ask what each passage shows about God, and pray about what you read.",
+      },
+    ],
+    related: ["SeekFirst.World", "IAmReborn.net", "LoveonHamilton.com"],
+  },
+
+  {
     slug: "how-to-share-your-faith-at-christmas",
     seoTitle: "How to Share Your Faith at Christmas (Without Being Awkward)",
     seoDescription:
@@ -1443,6 +1520,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { t: "h2", text: "Don't read alone forever" },
       { t: "p", text: "The Bible was written to communities and is best read in one. Find a church that teaches it plainly; [LoveonHamilton.com](https://www.loveonhamilton.com) can help you find people in Hamilton. For a structured path through these first months, [IAmReborn.net](https://www.iamreborn.net) was built for new believers, and the [first steps guide](https://www.jesusfestival.app/i-said-yes) in this app keeps it to seven simple things." },
       { t: "p", text: "Open it today. One chapter. John 1. That's enough for a start." },
+      { t: "p", text: "If you're reading this near New Year, this pairs well with [a simple spiritual reset for the year ahead](https://www.jesusfestival.app/blog/start-the-new-year-with-god)." },
     ],
     faqs: [
       {

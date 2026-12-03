@@ -33,7 +33,7 @@ export default function AdventCalendar() {
   }, []);
 
   useEffect(() => {
-    if (!today || today > 25) return;
+    if (!today || today > 25 || /^#day-\d+$/.test(window.location.hash)) return;
     // Bring today's door into view once, without animating (and only if it's off-screen).
     const el = document.getElementById(`day-${today}`);
     if (el && el.getBoundingClientRect().top > window.innerHeight) el.scrollIntoView({ block: "center", behavior: "instant" as ScrollBehavior });
@@ -51,6 +51,39 @@ export default function AdventCalendar() {
       }
       return next;
     });
+  };
+
+  const [shared, setShared] = useState<number | null>(null);
+  // Native share sheet on phones (WhatsApp, Messages, …); copy the text elsewhere.
+  const share = async (day: number) => {
+    const r = ADVENT_READINGS[day - 1];
+    const url = `https://www.jesusfestival.app/advent#day-${day}`;
+    const text = `Advent day ${day}: ${r.title} (${r.ref}). ${r.line}`;
+    try {
+      if (navigator.share) {
+        await navigator.share({ title: "The Advent Calendar", text, url });
+        return;
+      }
+      const copy = `${text}\n${url}`;
+      try {
+        await navigator.clipboard.writeText(copy);
+      } catch {
+        // Older browsers / unfocused pages: the selection-based copy still works.
+        const ta = document.createElement("textarea");
+        ta.value = copy;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+      }
+      setShared(day);
+      setTimeout(() => setShared((d) => (d === day ? null : d)), 2000);
+    } catch {
+      /* share sheet dismissed */
+    }
   };
 
   const done = read.size;
@@ -93,7 +126,7 @@ export default function AdventCalendar() {
                 <li
                   key={r.day}
                   id={`day-${r.day}`}
-                  className={`relative overflow-hidden rounded-2xl border p-4 transition ${
+                  className={`relative scroll-mt-28 overflow-hidden rounded-2xl border p-4 transition ${
                     isToday
                       ? "border-gold/70 bg-gradient-to-br from-gold/[0.16] via-purple-900/40 to-ink shadow-glow"
                       : isLast
@@ -135,6 +168,14 @@ export default function AdventCalendar() {
                           }`}
                         >
                           {isRead ? "Read ✓" : "Mark as read"}
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => share(r.day)}
+                          className="inline-flex min-h-9 items-center rounded-xl border border-white/15 bg-white/[0.05] px-3 text-[12.5px] font-bold text-white/80 hover:border-white/30"
+                          aria-label={`Share December ${r.day}'s reading`}
+                        >
+                          {shared === r.day ? "Copied ✓" : "Share"}
                         </button>
                       </div>
                     </div>
