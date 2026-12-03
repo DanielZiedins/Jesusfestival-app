@@ -4,6 +4,15 @@ export type BlogMeta = { slug: string; title: string; description: string; eyebr
 
 export const BLOG_META: BlogMeta[] = [
   {
+    "slug": "how-to-share-your-faith-at-christmas",
+    "title": "How to Share Your Faith at Christmas (Without Being Awkward)",
+    "description": "It's the one season when carols about Jesus play in the grocery store and people expect someone to mention Him. Seven natural, kind ways to share your faith this December, with family, friends and coworkers.",
+    "eyebrow": "Everyday faith",
+    "emoji": "🎁",
+    "date": "2026-12-03",
+    "readMins": 4
+  },
+  {
     "slug": "what-does-the-bible-say-about-heaven",
     "title": "What Does the Bible Say About Heaven? (And What Happens When We Die)",
     "description": "Clouds, harps and floating forever? That's mostly cartoons. Here's what Scripture actually says about death, heaven, the resurrection and the new creation, and the one question that matters most.",
@@ -325,7 +334,7 @@ export const BLOG_META: BlogMeta[] = [
     "eyebrow": "The invitation",
     "emoji": "🤝",
     "date": "2026-07-01",
-    "readMins": 1
+    "readMins": 2
   }
 ];
 

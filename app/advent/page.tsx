@@ -134,6 +134,9 @@ export default function AdventPage() {
           <Link href="/blog/the-real-christmas-story" className="inline-flex min-h-12 items-center rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 px-6 font-display text-[15px] font-extrabold text-navy-950 shadow-glow">
             The real Christmas story →
           </Link>
+          <Link href="/blog/how-to-share-your-faith-at-christmas" className="text-[13px] font-semibold text-white/75 underline decoration-white/30 underline-offset-2 hover:text-gold-400">
+            7 ways to share your faith at Christmas
+          </Link>
           <Link href="/blog/one-invitation-changes-everything" className="text-[13px] font-semibold text-white/75 underline decoration-white/30 underline-offset-2 hover:text-gold-400">
             One invitation changes everything
           </Link>
