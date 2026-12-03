@@ -5,6 +5,7 @@ import type { TabId } from "@/components/BottomNav";
 import Reveal, { Eyebrow } from "@/components/Reveal";
 import Scripture from "@/components/Scripture";
 import SearchPill from "@/components/SearchPill";
+import AdventHomeCard from "@/components/AdventHomeCard";
 import {
   ArrowRight,
   Camera,
@@ -352,6 +353,9 @@ export default function PostFestivalHome({ go, onSearch }: Props) {
           </Link>
         </Reveal>
       </section>
+
+      {/* Seasonal (Nov 20 – Jan 6): decides itself after mount. */}
+      <AdventHomeCard />
 
       {/* Beyond the weekend: where the harvest goes after Gage Park. */}
       <section className="render-later mt-6 px-4">
