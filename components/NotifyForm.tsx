@@ -80,6 +80,7 @@ export default function NotifyForm() {
               type="text"
               inputMode="text"
               autoComplete="given-name"
+              aria-label="First name"
               placeholder="First name"
               value={firstName}
               onChange={(e) => setFirstName(e.target.value)}
@@ -89,6 +90,7 @@ export default function NotifyForm() {
               type="email"
               inputMode="email"
               autoComplete="email"
+              aria-label="Email address"
               placeholder="you@email.com"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
@@ -102,6 +104,7 @@ export default function NotifyForm() {
                   <button
                     type="button"
                     key={it.id}
+                    aria-pressed={on}
                     onClick={() => toggle(it.id)}
                     className={`rounded-full border px-3.5 py-1.5 text-xs font-semibold transition ${
                       on
@@ -115,7 +118,7 @@ export default function NotifyForm() {
               })}
             </div>
 
-            {error && <p className="text-sm text-ember-400">{error}</p>}
+            {error && <p role="alert" className="text-sm text-ember-400">{error}</p>}
 
             <button
               type="submit"

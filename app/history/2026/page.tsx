@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Festival2026ArchiveExperience from "@/components/Festival2026ArchiveExperience";
 import { POST_EVENT, SITE } from "@/lib/content";
-import { breadcrumbJsonLd, FESTIVAL_EVENT_JSONLD, serializeJsonLd, webPageJsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd, serializeJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Jesus Festival 2026 Website Archive",
@@ -62,7 +62,6 @@ export default function History2026Page() {
       { name: "History", path: "/history" },
       { name: "2026 Website Archive", path: "/history/2026" },
     ]),
-    FESTIVAL_EVENT_JSONLD,
     {
       "@context": "https://schema.org",
       "@type": "CreativeWork",

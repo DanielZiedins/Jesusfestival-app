@@ -231,7 +231,6 @@ export const FESTIVAL_EVENT_JSONLD = {
   mainEntityOfPage: `${SITE.url}${FESTIVAL_GUIDE_PATH}`,
   startDate: "2026-09-04T18:00:00-04:00",
   endDate: "2026-09-05T19:00:00-04:00",
-  eventStatus: "https://schema.org/EventCompleted",
   eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
   isAccessibleForFree: true,
   inLanguage: "en-CA",
@@ -273,7 +272,6 @@ export const FESTIVAL_EVENT_JSONLD = {
       startDate: "2026-09-04T18:00:00-04:00",
       doorTime: "2026-09-04T18:00:00-04:00",
       endDate: "2026-09-04T21:00:00-04:00",
-      eventStatus: "https://schema.org/EventCompleted",
       eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
       isAccessibleForFree: true,
       description:
@@ -295,7 +293,6 @@ export const FESTIVAL_EVENT_JSONLD = {
       url: `${SITE.url}/schedule#saturday`,
       startDate: "2026-09-05T10:00:00-04:00",
       endDate: "2026-09-05T19:00:00-04:00",
-      eventStatus: "https://schema.org/EventCompleted",
       eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
       isAccessibleForFree: true,
       description:
