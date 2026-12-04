@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import Festival2026ArchiveExperience from "@/components/Festival2026ArchiveExperience";
 import { POST_EVENT, SITE } from "@/lib/content";
@@ -40,6 +41,17 @@ const FAQS = [
 ] as const;
 
 const description = metadata.description as string;
+const ARCHIVE_PHOTOS = [
+  { src: "/photos/moment-prayer.webp", alt: "People praying together at the Gage Park fountain" },
+  { src: "/photos/moment-community.webp", alt: "Festival visitors and ministries on the lawn" },
+  { src: "/photos/moment-games.webp", alt: "Families gathered for festival games" },
+] as const;
+
+const ARCHIVE_LINKS = [
+  { href: "/schedule", label: "Stage schedule", description: "Friday worship and Saturday’s artist and speaker lineup" },
+  { href: "/blog/jesus-festival-hamilton-2026-recap", label: "Read the recap", description: "Testimonies, early impact reports and a thank-you to Hamilton" },
+  { href: "/photos", label: "Festival photo wall", description: "Browse memories shared by the community" },
+] as const;
 
 export default function History2026Page() {
   const url = `${SITE.url}/history/2026`;
@@ -81,33 +93,53 @@ export default function History2026Page() {
     <main className="min-h-screen bg-ink pb-24">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(structuredData) }} />
 
-      <header className="relative overflow-hidden border-b border-white/10 px-5 pb-14 pt-10 sm:px-8 sm:pb-20 sm:pt-14">
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_20%_10%,rgba(147,51,234,0.26),transparent_32%),radial-gradient(circle_at_85%_20%,rgba(245,190,72,0.15),transparent_26%)]" />
-        <div className="relative mx-auto max-w-4xl">
+      <header className="relative overflow-hidden border-b border-white/10 px-5 pb-10 pt-10 sm:px-8 sm:pb-14 sm:pt-14">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_80%_28%,rgba(147,51,234,0.23),transparent_58%),radial-gradient(ellipse_at_12%_76%,rgba(245,190,72,0.12),transparent_55%)]" />
+        <div className="relative mx-auto max-w-6xl">
           <nav aria-label="Breadcrumb" className="text-[11px] font-black uppercase tracking-[0.18em] text-white/55">
             <Link href="/" className="hover:text-gold-300">Jesus Festival</Link><span className="px-2">/</span><Link href="/history" className="hover:text-gold-300">History</Link><span className="px-2">/</span><span aria-current="page">2026</span>
           </nav>
-          <div className="mt-12 grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
+          <div className="mt-10 grid items-center gap-9 md:grid-cols-[1.05fr_1fr] lg:gap-14">
             <div>
-              <p className="text-[10px] font-black uppercase tracking-[0.26em] text-gold-300">Digital time capsule · Hamilton</p>
-              <h1 className="mt-4 max-w-3xl font-display text-5xl font-black leading-[0.94] tracking-[-0.04em] text-white sm:text-7xl">
-                JESUS FESTIVAL{" "}
-                <br />
-                <span className="text-gradient-gold">2026 ARCHIVE.</span>
+              <p className="text-xs font-bold uppercase tracking-[0.18em] text-gold-300">September 4–5, 2026 · Gage Park, Hamilton</p>
+              <h1 className="mt-4 font-display text-[clamp(2.65rem,6vw,5rem)] font-black leading-[0.96] tracking-[-0.045em] text-white">
+                Jesus Festival{" "}
+                <span className="block text-gold-300">2026 archive</span>
               </h1>
-              <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/70">
-                The final pre-event homepage is still here. We preserved its hero, artists, schedule invitations, festival tools, photos, Scriptures, shop and movement content as a memory of how Hamilton prepared for September 4–5, 2026.
+              <p className="mt-6 max-w-lg text-base leading-relaxed text-white/80">
+                Step back into the website Hamilton used to get ready for the festival. Explore the original artwork, artist lineup, planning tools, photos and Scriptures, then catch up on the stories from the weekend.
               </p>
+              <a href="#website-archive" className="mt-7 inline-flex min-h-12 items-center rounded-2xl bg-gold-400 px-5 py-3 text-sm font-black text-navy-950 shadow-glow hover:bg-gold-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-400">
+                Enter the original homepage <span aria-hidden="true" className="ml-2">↓</span>
+              </a>
             </div>
-            <div className="grid grid-cols-2 gap-2 lg:w-64">
-              <div className="rounded-2xl border border-gold/20 bg-gold/[0.08] p-4 text-center"><p className="font-display text-2xl font-black text-gold-300">2</p><p className="text-[9px] font-black uppercase tracking-wider text-white/55">Festival days</p></div>
-              <div className="rounded-2xl border border-purple-300/20 bg-purple-400/[0.08] p-4 text-center"><p className="font-display text-2xl font-black text-purple-200">2026</p><p className="text-[9px] font-black uppercase tracking-wider text-white/55">Preserved</p></div>
-            </div>
+            <figure className="rounded-[1.75rem] border border-gold/25 bg-ink p-2 shadow-[0_20px_72px_rgba(0,0,0,0.45)]">
+              <div className="grid aspect-[5/3] grid-cols-[1.65fr_1fr] grid-rows-2 gap-2 overflow-hidden rounded-[1.25rem]">
+                {ARCHIVE_PHOTOS.map((photo, index) => (
+                  <div key={photo.src} className={index === 0 ? "relative row-span-2" : "relative"}>
+                    <Image
+                      src={photo.src}
+                      alt={photo.alt}
+                      fill
+                      sizes={index === 0 ? "(max-width: 767px) 60vw, 330px" : "(max-width: 767px) 38vw, 210px"}
+                      className="object-cover"
+                    />
+                  </div>
+                ))}
+              </div>
+              <figcaption className="px-3 pb-2 pt-3 text-xs text-white/75">Memories from past Jesus Festivals at Gage Park</figcaption>
+            </figure>
           </div>
-          <div className="mt-7 flex flex-wrap gap-3">
-            <a href="#website-archive" className="rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 px-5 py-3 text-sm font-black text-navy-950 shadow-glow">Enter the original homepage ↓</a>
-            <Link href="/blog/jesus-festival-hamilton-2026-recap" className="rounded-2xl border border-white/15 bg-white/5 px-5 py-3 text-sm font-bold text-white">Read what happened</Link>
-          </div>
+          <nav aria-label="Explore the 2026 archive" className="mt-8 grid gap-3 sm:grid-cols-3">
+            {ARCHIVE_LINKS.map((item) => (
+              <Link key={item.href} href={item.href} className="group rounded-2xl border border-white/15 bg-ink p-4 hover:border-gold/60 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold-400">
+                <span className="flex items-center justify-between gap-2 font-display text-base font-black text-white">
+                  {item.label}<span aria-hidden="true" className="text-gold-300">→</span>
+                </span>
+                <span className="mt-1 block text-sm leading-snug text-white/75">{item.description}</span>
+              </Link>
+            ))}
+          </nav>
         </div>
       </header>
 
