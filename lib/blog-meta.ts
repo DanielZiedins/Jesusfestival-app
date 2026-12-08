@@ -4,6 +4,15 @@ export type BlogMeta = { slug: string; title: string; description: string; eyebr
 
 export const BLOG_META: BlogMeta[] = [
   {
+    "slug": "what-to-expect-at-a-christmas-eve-service",
+    "title": "What to Expect at a Christmas Eve Service (A First-Timer's Guide)",
+    "description": "Someone invited you to church on Christmas Eve and you said yes, maybe a little nervously. Here's exactly what happens, how long it takes, what to wear, and what nobody will ask you to do.",
+    "eyebrow": "Everyday faith",
+    "emoji": "🕯️",
+    "date": "2026-12-08",
+    "readMins": 3
+  },
+  {
     "slug": "start-the-new-year-with-god",
     "title": "How to Start the New Year With God (A Simple Spiritual Reset)",
     "description": "Most resolutions are gone by February. Here's a better way to begin a year: look back with gratitude, let go of what you're carrying, choose one small rhythm, and hand the whole year to God.",

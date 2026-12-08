@@ -45,6 +45,100 @@ export type BlogPost = {
 export const BLOG_POSTS: BlogPost[] = [
 
   {
+    slug: "what-to-expect-at-a-christmas-eve-service",
+    seoTitle: "What to Expect at a Christmas Eve Service (First-Timer's Guide)",
+    seoDescription:
+      "Never been to church on Christmas Eve? What happens, how long it lasts, what to wear, whether to bring kids, and what nobody will ask you to do. A friendly guide.",
+    title: "What to Expect at a Christmas Eve Service (A First-Timer's Guide)",
+    description:
+      "Someone invited you to church on Christmas Eve and you said yes, maybe a little nervously. Here's exactly what happens, how long it takes, what to wear, and what nobody will ask you to do.",
+    eyebrow: "Everyday faith",
+    emoji: "🕯️",
+    date: "2026-12-08",
+    readMins: 4,
+    body: [
+      { t: "p", text: "Christmas Eve is the night more people walk into a church than any other night of the year. Many of them haven't been in years, or ever. If that's you, and a friend or family member has invited you, this is written for you. Not for the person who invited you. You." },
+      { t: "p", text: "Here's the short version: it's about an hour, it's mostly carols and candles, nobody will single you out, and you can leave whenever you like. Here's the longer version." },
+
+      { t: "h2", text: "What actually happens" },
+      { t: "p", text: "Every church does it a little differently, but most Christmas Eve services follow the same simple shape:" },
+      {
+        t: "list",
+        items: [
+          "**Carols.** The ones you already know: *O Come, All Ye Faithful*, *Hark! The Herald Angels Sing*, *Joy to the World*. The words are usually on a screen or in a printed sheet. Sing along or just listen.",
+          "**The Christmas story read aloud.** Usually from Luke 2: the census, the manger, the shepherds, the angels. Often read by different people, sometimes acted out by kids in bathrobes.",
+          "**A short message.** Ten to twenty minutes on why the birth of Jesus matters. It's not a lecture; it's usually warm, short and aimed at people exactly like you.",
+          "**Candlelight.** Many services end with the lights dimmed, everyone holding a small candle, singing *Silent Night*. Even people who've never believed anything often say it's the most beautiful moment of their year.",
+        ],
+      },
+      { t: "p", text: "Then it's over, people wish each other Merry Christmas, and you go home. Most services run between 45 minutes and an hour and a quarter." },
+
+      { t: "h2", text: "What nobody will ask you to do" },
+      {
+        t: "list",
+        items: [
+          "**Nobody will make you stand up, introduce yourself or say anything.** You can sit quietly the entire time.",
+          "**You don't have to give money.** There may be an offering. Let it pass; guests are never expected to give.",
+          "**You don't have to sing, pray out loud or raise your hands.** Watch, listen, take it in.",
+          "**You don't have to believe anything to be there.** Christmas Eve services are designed with guests in mind. You're welcome exactly as you are.",
+          "**If communion is offered** and you're not sure, it's completely fine to stay seated or let it pass.",
+        ],
+      },
+
+      { t: "h2", text: "What to wear" },
+      { t: "p", text: "Whatever you'd wear to a nice dinner with friends. Some people dress up for Christmas Eve, some come in jeans and a sweater, a few in matching family pyjamas. Nobody is checking. Wear something warm; it's a Canadian December and the parking lot can be a walk." },
+
+      { t: "h2", text: "Bringing kids" },
+      { t: "p", text: "Yes, bring them. Christmas Eve is the most kid-friendly service of the year: the story is about a baby, the candles are magical, and churches expect a bit of noise. Many offer an earlier \"family\" service designed for young children. Sit near the back or an aisle so you can step out if someone melts down. Ask an usher about the candles with little ones; some churches use battery candles for kids." },
+
+      { t: "h2", text: "Practical tips" },
+      {
+        t: "list",
+        items: [
+          "**Arrive 15–20 minutes early.** Christmas Eve is the busiest night of the year; parking and seats fill up.",
+          "**Check the time on the church's website.** Many churches hold several services on Christmas Eve (often an early family one and a later candlelight one).",
+          "**Go with the person who invited you.** Meet outside and walk in together. It makes everything easier.",
+          "**Plan something after.** Hot chocolate, a drive to see Christmas lights, dinner. It turns the evening into a memory.",
+        ],
+      },
+
+      { t: "h2", text: "Why it matters" },
+      { t: "p", text: "Underneath the candles and carols is the strangest, most hopeful claim ever made: that God became a baby. *The Word was made flesh, and dwelt among us* (John 1:14). He was born poor, in a feeding trough, announced first to shepherds working the night shift, and named Jesus because *he shall save his people from their sins* (Matthew 1:21). [Here's the real story](https://www.jesusfestival.app/blog/the-real-christmas-story), if you'd like to read it before you go." },
+      { t: "quote", text: "Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.", ref: "Luke 2:10 (KJV)" },
+      { t: "p", text: "*All people.* That includes you, whatever you believe, wherever you've been, however long it's been since you sat in a pew. Go, listen, sing if you want to. And if something stirs in you that night, you don't have to do anything about it right away. But if you'd like to know what it would mean to follow Jesus, [it's laid out plainly here](https://www.jesusfestival.app/blog/how-to-become-a-christian), with no pressure." },
+      { t: "p", text: "Need a church to go to? [Here's how to find one in Hamilton](https://www.jesusfestival.app/blog/how-to-find-a-church-in-hamilton), including churches that stood with Jesus Festival. Merry Christmas." },
+    ],
+    faqs: [
+      {
+        question: "How long is a Christmas Eve service?",
+        answer:
+          "Most Christmas Eve church services last between 45 minutes and an hour and a quarter. Many churches hold several services that evening, often an earlier family service and a later candlelight service, so check the church's website for times.",
+      },
+      {
+        question: "What happens at a Christmas Eve service?",
+        answer:
+          "Typically familiar carols, a reading of the Christmas story (often Luke 2), a short message about the birth of Jesus, and frequently a closing candlelight moment singing Silent Night. Guests can simply sit, listen and take part as much or as little as they like.",
+      },
+      {
+        question: "What should I wear to a Christmas Eve service?",
+        answer:
+          "Anything you'd wear to a nice dinner with friends. Some people dress up and others wear jeans and a sweater; there's no dress code. In Canada, dress warmly for the walk from the parking lot.",
+      },
+      {
+        question: "Can I go to church on Christmas Eve if I'm not religious?",
+        answer:
+          "Yes. Christmas Eve services are designed with guests in mind, and many people attend who don't regularly go to church or aren't sure what they believe. You won't be asked to speak, give money or participate beyond what you're comfortable with.",
+      },
+      {
+        question: "Are Christmas Eve services good for kids?",
+        answer:
+          "Yes, they're usually the most child-friendly service of the year, and many churches offer an earlier family service. Sit near the back or an aisle so you can step out if needed, and ask an usher about candles for young children.",
+      },
+    ],
+    related: ["LoveonHamilton.com", "IAmReborn.net", "JesusFestival.ca"],
+  },
+
+  {
     slug: "start-the-new-year-with-god",
     seoTitle: "How to Start the New Year With God: A Simple Spiritual Reset",
     seoDescription:
@@ -140,6 +234,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
       { t: "h2", text: "1. Invite someone to a Christmas Eve service" },
       { t: "p", text: "This is the single easiest invitation of the year. More people say yes to a Christmas Eve service than to any other Sunday, because it feels like tradition, not commitment. Candles, carols, a short message, home in an hour. Ask simply: *\"We're going to the Christmas Eve service at our church. Want to come with us?\"* Then offer a ride and grab coffee after. [Here's why one invitation matters so much](https://www.jesusfestival.app/blog/one-invitation-changes-everything)." },
+      { t: "p", text: "If the person you invite is nervous, send them [what to expect at a Christmas Eve service](https://www.jesusfestival.app/blog/what-to-expect-at-a-christmas-eve-service). It answers every question they won't want to ask." },
 
       { t: "h2", text: "2. Say the reason out loud" },
       { t: "p", text: "When someone asks what you're doing for Christmas, tell the true version: *\"We'll do presents and too much food, but the part I actually love is Christmas Eve at church. It's the one night I really stop and think about why Jesus came.\"* One honest sentence, said naturally, opens more doors than any pitch. If they ask more, keep going. If not, you've planted a seed." },
@@ -1352,6 +1447,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "**Give it three visits** before deciding. One Sunday tells you about one Sunday.",
         ],
       },
+      { t: "p", text: "Christmas Eve is a good first visit; here's [what to expect at a Christmas Eve service](https://www.jesusfestival.app/blog/what-to-expect-at-a-christmas-eve-service)." },
 
       { t: "h2", text: "Then commit" },
       { t: "p", text: "Church-shopping forever is a way of never belonging anywhere. Once you've found a place that preaches Jesus and loves people, plant yourself. Show up when you don't feel like it. Join a small group. Serve somewhere. *God setteth the solitary in families* (Psalm 68:6), and this is how He does it." },
