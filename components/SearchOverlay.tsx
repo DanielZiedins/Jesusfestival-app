@@ -150,7 +150,7 @@ export default function SearchOverlay({
               <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-8 text-center">
                 <div className="text-3xl">🔍</div>
                 <p className="mt-2 text-sm text-white/65">
-                  Nothing for &ldquo;{q}&rdquo;. Try a shorter word — or check the{" "}
+                  Nothing for &ldquo;{q}&rdquo;. Try a shorter word, or check the{" "}
                   <button
                     onClick={() => {
                       go("news");

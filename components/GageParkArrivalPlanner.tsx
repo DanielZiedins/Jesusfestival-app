@@ -168,7 +168,7 @@ export default function GageParkArrivalPlanner() {
     try {
       if (canShare) await navigator.share({ title: "Our Jesus Festival arrival plan", text, url: planUrl });
       else await navigator.clipboard.writeText(`${text}\n\n${planUrl}`);
-      setNotice(canShare ? "Arrival plan ready to share ✨" : "Arrival plan copied—send it to your people 💛");
+      setNotice(canShare ? "Arrival plan ready to share ✨" : "Arrival plan copied: send it to your people 💛");
       recordArrival("gage_park_arrival_shared", { mode: plan.mode, pace: plan.pace });
     } catch (error) {
       if (error instanceof DOMException && error.name === "AbortError") return;
@@ -210,7 +210,7 @@ export default function GageParkArrivalPlanner() {
         <div className="pointer-events-none absolute -right-16 -top-20 h-60 w-60 rounded-full bg-gold/15 blur-3xl" />
         <div className="relative">
           <div className="flex flex-wrap gap-2"><span className="rounded-full border border-gold/35 bg-gold/10 px-2.5 py-1 text-[9px] font-extrabold uppercase tracking-[0.18em] text-gold-300">Private trip planner</span><span className="rounded-full border border-emerald-300/20 bg-emerald-400/[0.08] px-2.5 py-1 text-[9px] font-extrabold uppercase tracking-[0.18em] text-emerald-200">Works offline</span></div>
-          <h2 id="arrival-planner-heading" className="mt-4 font-display text-3xl font-extrabold text-white sm:text-4xl">Know when to leave—not just where to go</h2>
+          <h2 id="arrival-planner-heading" className="mt-4 font-display text-3xl font-extrabold text-white sm:text-4xl">Know when to leave, not just where to go</h2>
           <p className="mt-3 max-w-2xl text-[14px] leading-relaxed text-white/70">Choose your trip, your festival moment and the pace your people need. We will build in parking, detour, walking and settling-in time.</p>
           {shared ? <p role="status" className="mt-4 rounded-xl border border-emerald-300/25 bg-emerald-400/10 px-4 py-3 text-[12.5px] font-bold text-emerald-100">✓ A shared arrival plan is open. Adjust it for your trip or save the departure reminder.</p> : null}
         </div>
@@ -250,7 +250,7 @@ export default function GageParkArrivalPlanner() {
               <Link href="/find-your-moments" className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.05] px-4 py-3 text-sm font-bold text-white">Plan what to see <ArrowRight width={15} height={15} /></Link>
             </div>
             <p role="status" className="mt-3 min-h-5 text-center text-[12px] font-bold text-gold-300">{notice}</p>
-            <p className="mt-1 text-center text-[10.5px] leading-relaxed text-white/60">Your choices stay on this device. Times are planning estimates—not live traffic or transit predictions.</p>
+            <p className="mt-1 text-center text-[10.5px] leading-relaxed text-white/60">Your choices stay on this device. Times are planning estimates, not live traffic or transit predictions.</p>
           </div>
         </div>
       </div>

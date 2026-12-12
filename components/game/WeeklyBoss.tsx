@@ -92,7 +92,7 @@ export default function WeeklyBoss({
           <span className="text-base">⚔️</span>
           <p className="text-[12px] leading-tight text-white/75">
             <span className="font-bold text-white">Your strikes this week: {myStrikes}</span>
-            {myStrikes === 0 ? " — land your first one below!" : myStrikes < 5 ? " — keep them coming!" : " — you're a light-bringer! 🔥"}
+            {myStrikes === 0 ? ": land your first one below!" : myStrikes < 5 ? ": keep them coming!" : ": you're a light-bringer! 🔥"}
           </p>
         </div>
 

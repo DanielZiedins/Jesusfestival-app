@@ -52,18 +52,18 @@ export default function InstallScreen() {
       { icon: "1", text: "Open JesusFestival.App in Safari" },
       { icon: "2", text: "Tap the Share button (the square with an arrow) at the bottom" },
       { icon: "3", text: "Scroll down and tap “Add to Home Screen”" },
-      { icon: "4", text: "Tap “Add” — the Jesus Festival icon appears on your home screen! 🎉" },
+      { icon: "4", text: "Tap “Add”: the Jesus Festival icon appears on your home screen! 🎉" },
     ],
     android: [
       { icon: "1", text: "Open JesusFestival.App in Chrome" },
       { icon: "2", text: "Tap the ⋮ menu (top right)" },
       { icon: "3", text: "Tap “Install app” or “Add to Home screen”" },
-      { icon: "4", text: "Confirm — it installs like a real app! 🎉" },
+      { icon: "4", text: "Confirm: it installs like a real app! 🎉" },
     ],
     desktop: [
       { icon: "1", text: "Open JesusFestival.App in Chrome or Edge" },
       { icon: "2", text: "Click the install icon (⤓) in the address bar" },
-      { icon: "3", text: "Click “Install” — it opens in its own window! 🎉" },
+      { icon: "3", text: "Click “Install”: it opens in its own window! 🎉" },
     ],
   };
 
@@ -72,7 +72,7 @@ export default function InstallScreen() {
       <ScreenHeader
         eyebrow="Take it with you"
         title="Add to Home Screen"
-        subtitle="Install Jesus Festival like a real app — full-screen, fast, and ready for notifications."
+        subtitle="Install Jesus Festival like a real app: full-screen, fast, and ready for notifications."
         icon={<Download width={22} height={22} />}
       />
 
@@ -82,7 +82,7 @@ export default function InstallScreen() {
             <span className="grid h-10 w-10 place-items-center rounded-full bg-emerald-500/20 text-emerald-200">
               <Check width={20} height={20} />
             </span>
-            <p className="text-sm font-semibold text-white">You&apos;re all set — the app is installed! 🙌</p>
+            <p className="text-sm font-semibold text-white">You&apos;re all set: the app is installed! 🙌</p>
           </div>
         </Reveal>
       ) : (
@@ -148,8 +148,8 @@ export default function InstallScreen() {
           </button>
           {offline === "error" && (
             <p role="status" className="mt-2 text-center text-[12px] font-semibold text-rose-300">
-              Couldn&apos;t save just now — install the app first, then try again.
-            </p>
+              Couldn&apos;t save just now: install the app first, then try again.
+ </p>
           )}
         </div>
       </Reveal>
@@ -158,10 +158,10 @@ export default function InstallScreen() {
         <div className="rounded-2xl border border-purple-400/25 bg-purple-500/10 p-4">
           <p className="text-sm font-semibold text-white">🔔 Why install?</p>
           <ul className="mt-2 space-y-1.5 text-[13px] leading-relaxed text-white/70">
-            <li>• Get important notifications — artist reveals, schedule drops & surprises</li>
+            <li>• Get important notifications: artist reveals, schedule drops & surprises</li>
             <li>• Milestone moments as the community revives the city</li>
             <li>• Opens full-screen &amp; loads instantly, even offline</li>
-            <li>• One tap from your home screen — no app store needed</li>
+            <li>• One tap from your home screen: no app store needed</li>
           </ul>
           <p className="mt-3 text-[11px] leading-relaxed text-white/55">
             On iPhone, notifications work once the app is added to your Home Screen.

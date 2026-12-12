@@ -61,8 +61,8 @@ export default function ClaimStation({ token }: { token: string }) {
           </p>
         ) : (
           <p className="mt-3 text-[14px] text-white/55">
-            You&apos;ve already found this one — no double points, but the verse is worth reading twice.
-          </p>
+            You&apos;ve already found this one: no double points, but the verse is worth reading twice.
+ </p>
         )}
 
         <blockquote className="mt-7 border-l-[3px] border-gold pl-5 text-left">
@@ -95,8 +95,8 @@ export default function ClaimStation({ token }: { token: string }) {
           </p>
           <p className="mt-2 text-[13.5px] leading-relaxed text-white/70">
             There are <strong className="text-white">twelve</strong> of these hidden around Gage
-            Park — six of them tucked through Vendor Row. Find them all to unlock nine shareable
-            badges and pour {TOTAL_POINTS.toLocaleString("en-CA")} Light Points into Revive the City.
+ Park: six of them tucked through Vendor Row. Find them all to unlock nine shareable
+ badges and pour {TOTAL_POINTS.toLocaleString("en-CA")} Light Points into Revive the City.
             It&apos;s free, there&apos;s nothing to sign up for, and it works even with no signal.
           </p>
         </div>

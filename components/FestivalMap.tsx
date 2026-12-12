@@ -93,7 +93,7 @@ export default function FestivalMap() {
     saveSpot(next);
     setDropping(false);
     haptic(20);
-    setToast(`Spot saved — closest to ${nearestLandmark(x, y).name} 📍`);
+    setToast(`Spot saved: closest to ${nearestLandmark(x, y).name} 📍`);
   }
 
   function locate() {
@@ -107,7 +107,7 @@ export default function FestivalMap() {
         setLocating(false);
         const p = projectToPark(pos.coords.latitude, pos.coords.longitude);
         if (!p) {
-          setToast("You're not at Gage Park yet — see you Sept 4! 💛");
+          setToast("You're not at Gage Park yet: see you Sept 4! 💛");
           return;
         }
         setMe(p);
@@ -116,7 +116,7 @@ export default function FestivalMap() {
       },
       () => {
         setLocating(false);
-        setToast("Couldn't get your location — check location permissions.");
+        setToast("Couldn't get your location: check location permissions.");
       },
       { enableHighAccuracy: true, timeout: 8000, maximumAge: 30_000 },
     );
@@ -126,7 +126,7 @@ export default function FestivalMap() {
     if (!spot) return;
     const near = nearestLandmark(spot.x, spot.y);
     const url = `https://www.jesusfestival.app/map#${encodeSpot(spot)}`;
-    const text = `Here's where we're sitting at Jesus Festival — closest to ${near.name} ${near.emoji}\n${url}`;
+    const text = `Here's where we're sitting at Jesus Festival: closest to ${near.name} ${near.emoji}\n${url}`;
     try {
       if (navigator.share) {
         await navigator.share({ text, title: "Meet me here · Jesus Festival" });
@@ -134,7 +134,7 @@ export default function FestivalMap() {
         return;
       }
       await navigator.clipboard.writeText(text);
-      setToast("Link copied — paste it to your people 💛");
+      setToast("Link copied: paste it to your people 💛");
     } catch {
       /* cancelled share sheet — stay quiet */
     }
@@ -185,7 +185,7 @@ export default function FestivalMap() {
                   setSelected(on ? null : p);
                   haptic(10);
                 }}
-                aria-label={`${p.name} — ${p.note}`}
+                aria-label={`${p.name}: ${p.note}`}
                 aria-pressed={on}
                 style={{ left: `${p.x}%`, top: `${p.y}%` }}
                 className="absolute z-10 grid h-11 w-11 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full transition active:scale-90"
@@ -242,8 +242,8 @@ export default function FestivalMap() {
         </div>
 
         <p className="border-t border-white/8 px-3 py-2 text-center text-[10px] font-medium leading-snug text-white/50">
-          Orientation guide — not to scale. Festival zones are approximate and confirmed on-site.
-        </p>
+          Orientation guide, not to scale. Festival zones are approximate and confirmed on-site.
+ </p>
 
         {/* Map actions */}
         <div className="grid grid-cols-3 gap-2 border-t border-white/8 p-2.5">
@@ -314,7 +314,7 @@ export default function FestivalMap() {
                 setSharedSpot(false);
                 saveSpot(next);
                 haptic(20);
-                setToast(`Spot set — ${selected.name} 📍`);
+                setToast(`Spot set: ${selected.name} 📍`);
               }}
               className="flex items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 py-2.5 text-[13px] font-bold text-navy-950 active:scale-95"
             >

@@ -46,7 +46,7 @@ const TRAVEL_OPTIONS: ChoiceOption[] = [
 const GROUP_GUIDANCE: Record<VisitPlan["group"], { title: string; text: string; pack: string[] }> = {
   first: {
     title: "Give yourself permission to simply be there",
-    text: "Choose a spot near the edge of the lawn, arrive with someone you know, and treat the schedule as an invitation—not an obligation. Nobody needs you to perform or have the right words.",
+    text: "Choose a spot near the edge of the lawn, arrive with someone you know, and treat the schedule as an invitation, not an obligation. Nobody needs you to perform or have the right words.",
     pack: ["Chair or blanket", "Water", "One familiar person"],
   },
   family: {

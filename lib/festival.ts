@@ -96,25 +96,25 @@ const KEY = "jf-lineup";
 const LINEUP_MIGRATIONS: Record<string, string> = {
   "sat|10:00 AM|Opening Session": "sat|11:00 AM|Stage Welcome & Prayer",
   "sat|10:00 AM|Terry Posthumus": "sat|11:15 AM|Terry Posthumus",
-  "sat|11:35 AM|I Am Second / e3 Canada": "sat|12:30 PM|I Am Second — Tanya",
-  "sat|11:50 AM|Open Heaven — Set 1": "sat|12:50 PM|Open Heaven — Set 1",
+  "sat|11:35 AM|I Am Second / e3 Canada": "sat|12:30 PM|I Am Second: Tanya",
+  "sat|11:50 AM|Open Heaven: Set 1": "sat|12:50 PM|Open Heaven: Set 1",
   "sat|12:20 PM|Joanna Adams": "sat|1:20 PM|Pastor Joanna Adams",
   "sat|12:40 PM|Shofar Blowing & Pastors on Stage": "sat|1:40 PM|Shofars & Pastors on Stage",
-  "sat|1:00 PM|Open Heaven — Set 2": "sat|2:00 PM|Open Heaven — Set 2",
+  "sat|1:00 PM|Open Heaven: Set 2": "sat|2:00 PM|Open Heaven: Set 2",
   "sat|1:20 PM|Testimony": "sat|2:20 PM|Rachel Shares",
-  "sat|1:40 PM|ACTS Kingdom Sound Worship — Set 1": "sat|2:40 PM|ACTS Kingdom Sound Worship — Set 1",
+  "sat|1:40 PM|ACTS Kingdom Sound Worship: Set 1": "sat|2:40 PM|ACTS Kingdom Sound Worship: Set 1",
   "sat|2:10 PM|Rachel's Testimony": "sat|3:10 PM|Rachel Shares",
-  "sat|2:30 PM|ACTS Kingdom Sound Worship — Set 2": "sat|3:30 PM|ACTS Kingdom Sound Worship — Set 2",
+  "sat|2:30 PM|ACTS Kingdom Sound Worship: Set 2": "sat|3:30 PM|ACTS Kingdom Sound Worship: Set 2",
   "sat|2:50 PM|Pastor Charles": "sat|3:50 PM|Pastor Charles",
-  "sat|3:10 PM|Ant Lee Jr. — Set 1": "sat|4:10 PM|Ant Lee Jr. — Set 1",
-  "sat|3:40 PM|Ant Lee Jr. — Testimony": "sat|4:40 PM|Ant Lee Jr. — Testimony",
-  "sat|4:00 PM|Ant Lee Jr. — Set 2": "sat|5:00 PM|Ant Lee Jr. — Set 2",
+  "sat|3:10 PM|Ant Lee Jr.Set 1": "sat|4:10 PM|Ant Lee Jr.Set 1",
+  "sat|3:40 PM|Ant Lee Jr.Testimony": "sat|4:40 PM|Ant Lee Jr.Testimony",
+  "sat|4:00 PM|Ant Lee Jr.Set 2": "sat|5:00 PM|Ant Lee Jr.Set 2",
   "sat|4:20 PM|Daughters of Scripture": "sat|5:20 PM|Daughters of Scripture",
-  "sat|4:40 PM|Friday Night Prayer — Set 1": "sat|5:40 PM|Friday Night Prayer — Set 1",
+  "sat|4:40 PM|Friday Night Prayer: Set 1": "sat|5:40 PM|Friday Night Prayer: Set 1",
   "sat|5:10 PM|Sons of Scripture": "sat|6:10 PM|Sons of Scripture",
-  "sat|5:30 PM|Friday Night Prayer — Set 2": "sat|6:30 PM|Friday Night Prayer — Set 2",
-  "sat|5:50 PM|Closing — Daniel & Katie": "sat|7:00 PM|Final Prayer — Daniel & Katie",
-  "sat|6:00 PM|Event Concludes": "sat|7:00 PM|Final Prayer — Daniel & Katie",
+  "sat|5:30 PM|Friday Night Prayer: Set 2": "sat|6:30 PM|Friday Night Prayer: Set 2",
+  "sat|5:50 PM|Closing: Daniel & Katie": "sat|7:00 PM|Final Prayer: Daniel & Katie",
+  "sat|6:00 PM|Event Concludes": "sat|7:00 PM|Final Prayer: Daniel & Katie",
 };
 
 /** Stable id for a slot — time + title survives reordering and re-renders. */
@@ -142,7 +142,7 @@ export function getLineup(): string[] {
  */
 export async function shareSlot(dayLabel: string, dayDate: string, s: Slot): Promise<"shared" | "copied" | null> {
   const music = s.kind === "artist" ? "♪ " : "";
-  const text = `${music}${s.title} — ${s.time}, ${dayLabel} ${dayDate} at Jesus Festival, Gage Park. Come with me! https://www.jesusfestival.app/?go=schedule`;
+  const text = `${music}${s.title}: ${s.time}, ${dayLabel} ${dayDate} at Jesus Festival, Gage Park. Come with me! https://www.jesusfestival.app/?go=schedule`;
   try {
     if (navigator.share) {
       await navigator.share({ text, title: `${s.title} · Jesus Festival` });
@@ -197,7 +197,7 @@ export function exportLineupIcs(days: { id: string; label: string; items: Slot[]
           "DTSTAMP:20260801T120000Z",
           `DTSTART:${fmt(start)}`,
           `DTEND:${fmt(end)}`,
-          `SUMMARY:${s.kind === "artist" ? "♪ " : ""}${title} — Jesus Festival`,
+          `SUMMARY:${s.kind === "artist" ? "♪ " : ""}${title}: Jesus Festival`,
           "LOCATION:Gage Park\\, 1000 Main St E\\, Hamilton\\, ON",
           `DESCRIPTION:${s.note.replace(/[,;\\]/g, " ")} · https://www.jesusfestival.app`,
           "BEGIN:VALARM",

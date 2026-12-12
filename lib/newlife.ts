@@ -41,7 +41,7 @@ export const STEPS: {
     id: "tell",
     emoji: "🗣️",
     title: "Tell one person",
-    why: "Saying it out loud makes it real — and it takes the weight of secrecy off you. One person is enough. Start with whoever is easiest.",
+    why: "Saying it out loud makes it real, and it takes the weight of secrecy off you. One person is enough. Start with whoever is easiest.",
     verse: "If you declare with your mouth, \"Jesus is Lord,\" and believe in your heart that God raised him from the dead, you will be saved.",
     ref: "Romans 10:9",
     action: "Send someone a message",
@@ -51,7 +51,7 @@ export const STEPS: {
     id: "read",
     emoji: "📖",
     title: "Meet Jesus in His own words",
-    why: "Don't start at page one of the Bible. Start with the Gospel of John — it was written for exactly this moment. Ten minutes a day is plenty.",
+    why: "Don't start at page one of the Bible. Start with the Gospel of John: it was written for exactly this moment. Ten minutes a day is plenty.",
     verse: "In him was life, and that life was the light of all mankind. The light shines in the darkness, and the darkness has not overcome it.",
     ref: "John 1:4–5",
     action: "Read John chapter 1",
@@ -62,7 +62,7 @@ export const STEPS: {
     id: "pray",
     emoji: "🙏",
     title: "Talk to God today",
-    why: "Prayer isn't a performance and there are no special words. Tell Him what's actually going on. He already knows — He just wants to hear it from you.",
+    why: "Prayer isn't a performance and there are no special words. Tell Him what's actually going on. He already knows: He just wants to hear it from you.",
     verse: "Do not be anxious about anything, but in every situation, by prayer and petition, with thanksgiving, present your requests to God.",
     ref: "Philippians 4:6",
     action: "Post a prayer on the wall",
@@ -73,7 +73,7 @@ export const STEPS: {
     id: "baptism",
     emoji: "💧",
     title: "Get baptised",
-    why: "Baptism is the public yes that follows the private one — going under the water with your old life and coming up with a new one. We celebrate baptisms right at the festival.",
+    why: "Baptism is the public yes that follows the private one: going under the water with your old life and coming up with a new one. We celebrate baptisms right at the festival.",
     verse: "Repent and be baptised, every one of you, in the name of Jesus Christ for the forgiveness of your sins.",
     ref: "Acts 2:38",
     action: "Find the baptism area",
@@ -84,7 +84,7 @@ export const STEPS: {
     id: "church",
     emoji: "⛪",
     title: "Find your people",
-    why: "Nobody grows alone. A church isn't a building you attend — it's a family who will notice when you're missing. Pick one and walk in this Sunday.",
+    why: "Nobody grows alone. A church isn't a building you attend: it's a family who will notice when you're missing. Pick one and walk in this Sunday.",
     verse: "Let us consider how we may spur one another on toward love and good deeds, not giving up meeting together.",
     ref: "Hebrews 10:24–25",
     action: "See churches near you",
@@ -105,7 +105,7 @@ export const STEPS: {
     id: "give",
     emoji: "💛",
     title: "Give it away",
-    why: "The fastest way to keep what you've been given is to hand it to someone else. You don't need to know everything — you only need to tell what happened to you.",
+    why: "The fastest way to keep what you've been given is to hand it to someone else. You don't need to know everything: you only need to tell what happened to you.",
     verse: "Go and make disciples of all nations… and surely I am with you always, to the very end of the age.",
     ref: "Matthew 28:19–20",
     action: "Map the people around you",
@@ -131,7 +131,7 @@ export const GOSPEL = [
   {
     emoji: "🪨",
     title: "Something is broken",
-    text: "Not just out there — in all of us. We've all gone our own way, and it costs us. That gap is real and we can't close it by trying harder.",
+    text: "Not just out there: in all of us. We've all gone our own way, and it costs us. That gap is real and we can't close it by trying harder.",
   },
   {
     emoji: "✝️",
@@ -141,35 +141,35 @@ export const GOSPEL = [
   {
     emoji: "🤲",
     title: "It's a gift, not a wage",
-    text: "You don't clean yourself up first. You don't earn it. You receive it — and then He starts changing you from the inside.",
+    text: "You don't clean yourself up first. You don't earn it. You receive it, and then He starts changing you from the inside.",
   },
   {
     emoji: "🕊️",
     title: "All that's left is yes",
-    text: "Not a perfect prayer, not a big feeling. Just an honest yes. If you mean it, that's enough — and today can be the day.",
+    text: "Not a perfect prayer, not a big feeling. Just an honest yes. If you mean it, that's enough, and today can be the day.",
   },
 ];
 
 export const QUESTIONS = [
   {
     q: "What if I'm not sure I believe it?",
-    a: "Then you're in good company — several of the people closest to Jesus doubted right up to the end, and He never sent them away for it. Bring the doubt with you and start honestly: \"God, if you're real, show me.\" That's a prayer He answers.",
+    a: "Then you're in good company: several of the people closest to Jesus doubted right up to the end, and He never sent them away for it. Bring the doubt with you and start honestly: \"God, if you're real, show me.\" That's a prayer He answers.",
   },
   {
     q: "What about the things I've done?",
-    a: "Every one of them was already on the cross before you got here. There is nothing in your history that Jesus hasn't already seen and already dealt with. Forgiveness isn't Him ignoring it — it's Him paying for it.",
+    a: "Every one of them was already on the cross before you got here. There is nothing in your history that Jesus hasn't already seen and already dealt with. Forgiveness isn't Him ignoring it: it's Him paying for it.",
   },
   {
     q: "Do I have to change first?",
-    a: "No. You couldn't anyway — that's rather the point. You come as you are, and He does the changing. It happens from the inside out, usually slower than you'd like and deeper than you expected.",
+    a: "No. You couldn't anyway: that's rather the point. You come as you are, and He does the changing. It happens from the inside out, usually slower than you'd like and deeper than you expected.",
   },
   {
     q: "What if I mess it up again?",
-    a: "You will. So does everyone. Following Jesus isn't a clean record, it's a direction of travel — and when you fall over, you get up and keep walking with Him. He isn't shocked and He isn't leaving.",
+    a: "You will. So does everyone. Following Jesus isn't a clean record, it's a direction of travel, and when you fall over, you get up and keep walking with Him. He isn't shocked and He isn't leaving.",
   },
   {
     q: "Do I have to be religious now?",
-    a: "This was never about religion. It's about knowing a person. Church, prayer and the Bible aren't hoops to jump through — they're how you spend time with the One who saved you.",
+    a: "This was never about religion. It's about knowing a person. Church, prayer and the Bible aren't hoops to jump through: they're how you spend time with the One who saved you.",
   },
 ];
 
@@ -249,7 +249,7 @@ export async function shareTestimony(standing: Standing): Promise<"shared" | "co
   const text =
     standing === "following"
       ? "I'm all in with Jesus. If you've ever wondered what that's actually about, start here 💛 https://www.jesusfestival.app/i-said-yes"
-      : "Something happened today — I said yes to Jesus. 🕊️ If you're curious what that means, this explains it better than I can. https://www.jesusfestival.app/i-said-yes";
+      : "Something happened today: I said yes to Jesus. 🕊️ If you're curious what that means, this explains it better than I can. https://www.jesusfestival.app/i-said-yes";
   try {
     if (navigator.share) {
       await navigator.share({ text, title: "I said yes to Jesus" });

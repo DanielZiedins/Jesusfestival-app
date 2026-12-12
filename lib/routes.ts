@@ -59,7 +59,7 @@ export const APP_ROUTE_META: Record<string, { title: string; description: string
   "/i-said-yes": {
     title: "I Said Yes to Jesus | First Steps",
     description:
-      "Said yes to Jesus? Here is what happens next — the prayer, seven first steps, honest answers, and churches in Hamilton who would love to walk with you.",
+      "Said yes to Jesus? Here is what happens next: the prayer, seven first steps, honest answers, and churches in Hamilton who would love to walk with you.",
   },
   "/prayer": {
     title: "Jesus Festival Prayer Wall",
@@ -83,11 +83,11 @@ export const APP_ROUTE_META: Record<string, { title: string; description: string
   },
   "/shop": {
     title: "Jesus Festival Shop",
-    description: "Official Jesus Festival apparel from ThyKingdom.Shop — wear the message, start conversations, and fuel the mission behind the festival.",
+    description: "Official Jesus Festival apparel from ThyKingdom.Shop: wear the message, start conversations, and fuel the mission behind the festival.",
   },
   "/photos": {
     title: "Jesus Festival Photo Wall",
-    description: "Real moments from the Jesus Festival community — and a place to share yours. Every photo is reviewed before it appears.",
+    description: "Real moments from the Jesus Festival community, and a place to share yours. Every photo is reviewed before it appears.",
   },
   "/map": {
     title: "Jesus Festival Map and Directions",

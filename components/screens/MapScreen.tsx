@@ -10,7 +10,7 @@ import { MapPin, MapIcon, ArrowRight, Sparkle } from "@/components/icons";
 
 const GETTING_HERE = [
   { emoji: "🅿️", label: "Limited park & street parking", note: "Allow extra time and follow the final event-day signs and volunteer directions" },
-  { emoji: "🚌", label: "HSR transit", note: "Main & Ottawa construction is detouring several routes—check the current stop before leaving" },
+  { emoji: "🚌", label: "HSR transit", note: "Main & Ottawa construction is detouring several routes: check the current stop before leaving" },
   { emoji: "🚲", label: "Carpool, Uber, bike or walk", note: "Easily the least stressful way in on Saturday" },
   { emoji: "♿", label: "Plan an accessible arrival", note: "Use the paved park routes and confirm any essential event-day parking, drop-off or viewing detail before travelling" },
 ];
@@ -19,12 +19,12 @@ const HELP = [
   {
     emoji: "🧒",
     title: "If you lose someone",
-    text: "Go straight to the Info & Lost Child Point on the map — it's the meeting point the whole team works from, and the first place anyone will bring a lost child.",
+    text: "Go straight to the Info & Lost Child Point on the map: it's the meeting point the whole team works from, and the first place anyone will bring a lost child.",
   },
   {
     emoji: "⛑️",
     title: "If someone is hurt",
-    text: "Call 911 first for anything serious, then send someone to First Aid beside the info tent. Don't wait to be sure — just come.",
+    text: "Call 911 first for anything serious, then send someone to First Aid beside the info tent. Don't wait to be sure, just come.",
   },
   {
     emoji: "🙏",
@@ -34,7 +34,7 @@ const HELP = [
   {
     emoji: "📵",
     title: "If your signal dies",
-    text: "It probably will — a few thousand phones in one park does that. Install this app before you come and the schedule, this map and your spot all keep working offline.",
+    text: "It probably will: a few thousand phones in one park does that. Install this app before you come and the schedule, this map and your spot all keep working offline.",
   },
 ];
 
@@ -45,7 +45,7 @@ export default function MapScreen() {
         <ScreenHeader
           eyebrow="Gage Park, Hamilton"
           title="Find Your Way"
-          subtitle="The park, the stage, the food, the help — plus a pin you can drop and text to your people."
+          subtitle="The park, the stage, the food, the help, plus a pin you can drop and text to your people."
           icon={<MapIcon width={22} height={22} />}
         />
       </div>
@@ -155,8 +155,8 @@ export default function MapScreen() {
             🚧 Check current detours &amp; calculate when to leave <ArrowRight width={15} height={15} />
           </Link>
           <p className="rounded-xl bg-white/[0.03] p-3 text-center text-[12px] italic text-white/55">
-            Free &amp; family-friendly. All are welcome — come as you are.
-          </p>
+            Free &amp; family-friendly. All are welcome: come as you are.
+ </p>
         </Reveal>
       </section>
     </div>

@@ -63,7 +63,7 @@ export default function ChurchCrew() {
 
   async function shareCode() {
     if (!crew) return;
-    const text = `Join ${crew.church} in the Revive the City mission! 🌇 Open the Jesus Festival app, go to the Game tab → Church Crew, and enter our code: ${crew.code} — https://www.jesusfestival.app`;
+    const text = `Join ${crew.church} in the Revive the City mission! 🌇 Open the Jesus Festival app, go to the Game tab → Church Crew, and enter our code: ${crew.code}: https://www.jesusfestival.app`;
     try {
       if (navigator.share) {
         await navigator.share({ title: "Join our Church Crew!", text, url: "https://www.jesusfestival.app" });
@@ -111,7 +111,7 @@ export default function ChurchCrew() {
               className="mt-3 flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 py-3 font-bold text-navy-950 shadow-glow active:scale-[0.98]"
             >
               {copied ? <Check width={17} height={17} /> : <Share width={17} height={17} />}
-              {copied ? "Invite copied!" : `Invite your church — code ${crew.code}`}
+              {copied ? "Invite copied!" : `Invite your church: code ${crew.code}`}
             </button>
             <button
               onClick={() => {
@@ -136,7 +136,7 @@ export default function ChurchCrew() {
           <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-purple-600/40 to-navy-800 text-2xl">⛪</span>
           <div>
             <h3 className="font-display text-lg font-bold text-white">Rally your church!</h3>
-            <p className="text-[12px] leading-snug text-white/60">Join with a crew code — or start one and invite your whole congregation.</p>
+            <p className="text-[12px] leading-snug text-white/60">Join with a crew code, or start one and invite your whole congregation.</p>
           </div>
         </div>
 

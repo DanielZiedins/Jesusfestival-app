@@ -37,7 +37,7 @@ export default function SettingsScreen() {
 
   function save() {
     if (hasProfanity(name) || hasProfanity(church) || hasProfanity(city)) {
-      setErr("Let's keep it friendly for all ages — please adjust your details.");
+      setErr("Let's keep it friendly for all ages: please adjust your details.");
       return;
     }
     setErr(null);

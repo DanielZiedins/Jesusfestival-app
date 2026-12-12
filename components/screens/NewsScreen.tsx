@@ -91,7 +91,7 @@ export default function NewsScreen() {
       <ScreenHeader
         eyebrow="Latest updates"
         title="The Feed"
-        subtitle="News, announcements & surprises — straight from the Jesus Festival team."
+        subtitle="News, announcements & surprises: straight from the Jesus Festival team."
         icon={<NewsIcon width={22} height={22} />}
       />
 
@@ -145,13 +145,13 @@ export default function NewsScreen() {
         </div>
       ) : posts === null ? (
         <div className="py-10 text-center">
-          <p className="text-sm text-white/60">Couldn&apos;t load updates — check your connection.</p>
+          <p className="text-sm text-white/60">Couldn&apos;t load updates: check your connection.</p>
           <button onClick={load} className="mt-4 rounded-xl bg-white/10 px-5 py-2.5 text-sm font-bold text-white active:scale-95">
             Try again
           </button>
         </div>
       ) : posts.length === 0 ? (
-        <p className="py-10 text-center text-sm text-white/50">No updates yet — check back soon!</p>
+        <p className="py-10 text-center text-sm text-white/50">No updates yet: check back soon!</p>
       ) : (
         <div className="space-y-3 pb-4">
           {posts.map((p) => (

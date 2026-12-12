@@ -28,8 +28,8 @@ export default function OfflineBanner() {
     <div role="status" className="fixed inset-x-0 top-0 z-[90] bg-gold text-navy-950 safe-top">
       <Link href="/offline" className="flex min-h-11 items-center justify-center gap-2 px-4 py-2 text-center text-[12px] font-bold">
         <span className="h-1.5 w-1.5 rounded-full bg-navy-950/60" />
-        You&apos;re offline — open saved festival essentials →
-      </Link>
+        You&apos;re offline: open saved festival essentials →
+ </Link>
     </div>
   );
 }

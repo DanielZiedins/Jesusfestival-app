@@ -124,9 +124,9 @@ const TRAVEL_DETAILS: Record<TravelMode, { label: string; brief: string }> = {
 };
 
 const MEETING_DETAILS: Record<MeetingPoint, string> = {
-  fountain: "Gage Family Fountain — choose one exact side when you arrive.",
-  bandshell: "G.R. Robinson Bandshell — choose one exact side, away from a busy pathway.",
-  custom: "Your chosen park spot — describe a permanent nearby landmark in the group note.",
+  fountain: "Gage Family Fountain: choose one exact side when you arrive.",
+  bandshell: "G.R. Robinson Bandshell: choose one exact side, away from a busy pathway.",
+  custom: "Your chosen park spot: describe a permanent nearby landmark in the group note.",
 };
 
 const ROLE_DETAILS: Record<GroupKind, string[]> = {

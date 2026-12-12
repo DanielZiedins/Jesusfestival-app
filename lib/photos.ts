@@ -52,17 +52,17 @@ export async function submitPhoto(file: File, caption: string): Promise<{ ok: bo
     if (name && hasProfanity(name)) name = null;
 
     const blob = await compress(file);
-    if (blob.size > 4 * 1024 * 1024) return { ok: false, error: "That photo is too large — try another." };
+    if (blob.size > 4 * 1024 * 1024) return { ok: false, error: "That photo is too large: try another." };
 
     const path = `${Date.now()}-${Math.random().toString(36).slice(2, 8)}.jpg`;
     const up = await (await getSupabase()).storage.from(BUCKET).upload(path, blob, { contentType: "image/jpeg" });
-    if (up.error) return { ok: false, error: "Upload failed — check your connection." };
+    if (up.error) return { ok: false, error: "Upload failed: check your connection." };
 
     const ins = await (await getSupabase()).from("jf_photos").insert({ path, name, caption: caption.trim() || null });
-    if (ins.error) return { ok: false, error: "Couldn't submit — try again." };
+    if (ins.error) return { ok: false, error: "Couldn't submit: try again." };
     return { ok: true };
   } catch {
-    return { ok: false, error: "Something went wrong — try again." };
+    return { ok: false, error: "Something went wrong: try again." };
   }
 }
 

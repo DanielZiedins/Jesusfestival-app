@@ -23,7 +23,7 @@ const JSONLD = {
   "@type": "HowTo",
   name: "How to play the Jesus Festival Light Hunt",
   description:
-    "A free scavenger hunt at Jesus Festival Hamilton. Twelve QR codes are hidden around Gage Park — six of them among the vendor booths; scanning each one lights a lamp in the festival app and adds Light Points to Revive the City.",
+    "A free scavenger hunt at Jesus Festival Hamilton. Twelve QR codes are hidden around Gage Park: six of them among the vendor booths; scanning each one lights a lamp in the festival app and adds Light Points to Revive the City.",
   totalTime: "PT60M",
   estimatedCost: { "@type": "MonetaryAmount", currency: "CAD", value: "0" },
   step: [
@@ -36,7 +36,7 @@ const JSONLD = {
     {
       "@type": "HowToStep",
       name: "Find the twelve QR codes",
-      text: "Twelve Jesus Festival QR codes are posted around Gage Park near the places people gather — the main stage, the big lawn, the kids zone, the food trucks, the baptism area, the info point, and six more tucked through Vendor Row.",
+      text: "Twelve Jesus Festival QR codes are posted around Gage Park near the places people gather: the main stage, the big lawn, the kids zone, the food trucks, the baptism area, the info point, and six more tucked through Vendor Row.",
     },
     {
       "@type": "HowToStep",
@@ -58,7 +58,7 @@ const HUNT_FAQS = [
   {
     question: "What is the Jesus Festival Light Hunt?",
     answer:
-      "A free QR-code scavenger hunt hidden around Gage Park during Jesus Festival in Hamilton. Twelve codes — six of them among the vendor booths — each carry a Bible verse, light a lamp in the festival app, and add Light Points to Revive the City.",
+      "A free QR-code scavenger hunt hidden around Gage Park during Jesus Festival in Hamilton. Twelve codes, six of them among the vendor booths, each carry a Bible verse, light a lamp in the festival app, and add Light Points to Revive the City.",
   },
   {
     question: "Do I need to download an app to play the Light Hunt?",
@@ -68,7 +68,7 @@ const HUNT_FAQS = [
   {
     question: "What do you win in the Light Hunt?",
     answer:
-      "Nine shareable digital badges — from First Light to Light Bearer for finding all twelve — plus Scripture at every station. There are no prizes or discounts; the badges are images you can post anywhere.",
+      "Nine shareable digital badges, from First Light to Light Bearer for finding all twelve, plus Scripture at every station. There are no prizes or discounts; the badges are images you can post anywhere.",
   },
   {
     question: "Will the Light Hunt happen again?",
@@ -109,8 +109,8 @@ export default function HuntPage() {
           The Light Hunt
         </h1>
         <p className="mx-auto mt-3 max-w-sm text-[15px] leading-relaxed text-white/65">
-          Twelve lights are hidden around the park — six of them through Vendor Row. Find them all,
-          collect the Scripture each one carries, unlock nine shareable badges, and pour{" "}
+          Twelve lights are hidden around the park: six of them through Vendor Row. Find them all,
+ collect the Scripture each one carries, unlock nine shareable badges, and pour{" "}
           {TOTAL_POINTS.toLocaleString("en-CA")} Light Points into Revive the City.
         </p>
       </header>
@@ -126,10 +126,10 @@ export default function HuntPage() {
         <ol className="mt-3 space-y-3">
           {[
             "Walk the park and look for Jesus Festival QR codes near the places people gather.",
-            "Point your camera at one and tap the link — a lamp lights up right here.",
+            "Point your camera at one and tap the link: a lamp lights up right here.",
             `Each light gives you a verse and ${STATIONS[0].points} Light Points for the city.`,
             "Six of the twelve are hidden through Vendor Row, so take your time in the market.",
-            "Find all twelve to unlock all nine badges — including Light Bearer — and share them anywhere.",
+            "Find all twelve to unlock all nine badges, including Light Bearer, and share them anywhere.",
           ].map((step, i) => (
             <li key={i} className="flex gap-3 text-[14px] leading-relaxed text-white/70">
               <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full bg-gold text-[12px] font-black text-navy-950">
@@ -159,7 +159,7 @@ export default function HuntPage() {
           href="/blog/the-light-hunt-gage-park-scavenger-hunt"
           className="mt-4 flex items-center justify-between gap-3 rounded-2xl border border-gold/30 bg-gold/[0.07] p-4 text-[13.5px] font-bold text-white active:scale-[0.99]"
         >
-          <span>Read the full Light Hunt guide — stations, badges and why six lights sit in Vendor Row</span>
+          <span>Read the full Light Hunt guide: stations, badges and why six lights sit in Vendor Row</span>
           <span aria-hidden className="text-gold-400">→</span>
         </Link>
         <Link href="/jesus-festival-2027" className="mt-2.5 block text-center text-[12.5px] font-semibold text-white/55 underline underline-offset-4">

@@ -42,7 +42,7 @@ const SCREENS: Hit[] = [
   { id: "s-prayer", title: "Prayer Wall", sub: "Post a prayer or praise, pray for the city", emoji: "🙏", kind: "Screen", tab: "more", moreView: "prayer", extra: "prayer request praise answered candle" },
   { id: "s-map", title: "Festival Map", sub: "The park, your spot, help & what to bring", emoji: "🗺️", kind: "Screen", tab: "more", moreView: "map", extra: "gage park directions parking washrooms first aid lost child what to bring accessible" },
   { id: "s-volunteers", title: "Volunteers", sub: "Apply to serve & find your team", emoji: "🙌", kind: "Screen", tab: "more", moreView: "volunteers", extra: "serve serving volunteer team sign up" },
-  { id: "s-photos", title: "Photo Wall", sub: "Community photos — share yours", emoji: "📸", kind: "Screen", tab: "more", moreView: "photos", extra: "pictures gallery upload photo" },
+  { id: "s-photos", title: "Photo Wall", sub: "Community photos: share yours", emoji: "📸", kind: "Screen", tab: "more", moreView: "photos", extra: "pictures gallery upload photo" },
   { id: "s-shop", title: "Festival Shop", sub: "Official apparel & Kingdom gear", emoji: "🛍️", kind: "Screen", tab: "more", moreView: "shop", extra: "merch tshirt tee hoodie buy store apparel" },
   { id: "s-give", title: "Give / Donate", sub: "Sow into the movement · tax receipt", emoji: "❤️", kind: "Screen", tab: "more", moreView: "give", extra: "donate giving offering tithe support money" },
   { id: "s-discipleship", title: "Discipleship & Partners", sub: "Churches & ministries walking this out", emoji: "🤝", kind: "Screen", tab: "more", moreView: "discipleship", extra: "church churches ministry partners keep the fire" },
@@ -72,7 +72,7 @@ export function searchIndex(): Hit[] {
       out.push({
         id: `sl-${day.id}-${s.time}-${s.title}`,
         title: s.title,
-        sub: `${day.label} ${day.date} · ${s.time} — ${s.note}`,
+        sub: `${day.label} ${day.date} · ${s.time}: ${s.note}`,
         emoji: s.kind === "artist" ? "🎵" : s.kind === "speaker" ? "🎙️" : "✨",
         kind: "Schedule",
         tab: "schedule",
@@ -85,7 +85,7 @@ export function searchIndex(): Hit[] {
     out.push({
       id: `ar-${a.name}`,
       title: a.name,
-      sub: `${a.role} — ${a.blurb}`,
+      sub: `${a.role}: ${a.blurb}`,
       emoji: "🎤",
       kind: "Artist",
       tab: "schedule",
@@ -121,7 +121,7 @@ export function searchIndex(): Hit[] {
     out.push({
       id: `ch-${c.name}`,
       title: c.name,
-      sub: "Festival partner — open their site",
+      sub: "Festival partner: open their site",
       emoji: "⛪",
       kind: "Church",
       href: c.href,
@@ -144,7 +144,7 @@ export function searchIndex(): Hit[] {
     out.push({
       id: `kn-${site.domain}`,
       title: site.name,
-      sub: `${site.tag} — ${site.blurb}`,
+      sub: `${site.tag}: ${site.blurb}`,
       emoji: site.emoji,
       kind: "Network",
       href: site.url,

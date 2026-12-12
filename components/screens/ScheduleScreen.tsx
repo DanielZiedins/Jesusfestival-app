@@ -155,7 +155,7 @@ export default function ScheduleScreen() {
               <div className="text-4xl">🗓️</div>
               <h3 className="mt-3 font-display text-2xl font-bold text-white">Schedule Coming Soon</h3>
               <p className="mx-auto mt-2 max-w-xs text-sm leading-relaxed text-white/65">
-                The full {active.label} lineup is being finalized — running <span className="font-semibold text-gold-400">{active.window}</span>. Turn on updates to be the first to know!
+                The full {active.label} lineup is being finalized: running <span className="font-semibold text-gold-400">{active.window}</span>. Turn on updates to be the first to know!
               </p>
             </div>
           ) : (
@@ -253,7 +253,7 @@ export default function ScheduleScreen() {
                             <button
                               onClick={async () => {
                                 const r = await shareSlot(active.label, active.date, it);
-                                if (r) setToast(r === "shared" ? "Shared 🎉" : "Copied — paste it to a friend 💛");
+                                if (r) setToast(r === "shared" ? "Shared 🎉" : "Copied: paste it to a friend 💛");
                               }}
                               aria-label={`Share ${it.title}`}
                               className="-mt-0.5 shrink-0 rounded-full p-1.5 text-white/55 transition hover:text-white/50 active:scale-90"
@@ -291,7 +291,7 @@ export default function ScheduleScreen() {
               {onlyMine && shown.length === 0 && (
                 <div className="rounded-2xl border border-white/10 bg-white/5 p-8 text-center">
                   <div className="text-3xl">⭐</div>
-                  <p className="mt-2 text-sm text-white/65">Nothing starred for {active.label} yet — tap ☆ on any set to build your lineup.</p>
+                  <p className="mt-2 text-sm text-white/65">Nothing starred for {active.label} yet: tap ☆ on any set to build your lineup.</p>
                 </div>
               )}
 

@@ -124,8 +124,8 @@ export default function HuntBoard({ highlight }: { highlight?: string }) {
           {complete
             ? "Every lamp is lit. You carried light across this whole park today. 🎉"
             : count === 0
-              ? `Twelve QR codes are hidden around Gage Park — six of them through Vendor Row. Find them all to become a Light Bearer and pour ${TOTAL_POINTS.toLocaleString("en-CA")} Light Points into Revive the City.`
-              : `${STATIONS.length - count} to go. Keep your eyes open — they're near the places people gather.`}
+              ? `Twelve QR codes are hidden around Gage Park: six of them through Vendor Row. Find them all to become a Light Bearer and pour ${TOTAL_POINTS.toLocaleString("en-CA")} Light Points into Revive the City.`
+              : `${STATIONS.length - count} to go. Keep your eyes open: they're near the places people gather.`}
         </p>
       </div>
 
@@ -137,8 +137,8 @@ export default function HuntBoard({ highlight }: { highlight?: string }) {
           <h2 className="mt-1.5 font-display text-2xl font-extrabold text-white">You found all twelve ✨</h2>
           <p className="mx-auto mt-2 max-w-xs text-[14px] leading-relaxed text-white/70">
             &ldquo;Let your light shine before others, that they may see your good deeds and glorify your
-            Father in heaven.&rdquo; — Matthew 5:16
-          </p>
+ Father in heaven.&rdquo; (Matthew 5:16)
+ </p>
           <button
             onClick={async () => {
               haptic(18);
@@ -151,9 +151,8 @@ export default function HuntBoard({ highlight }: { highlight?: string }) {
             <Share width={16} height={16} /> Share your badge
           </button>
           <p className="mt-3 text-[12px] leading-relaxed text-white/50">
-            All nine badges are yours to keep and post anywhere. Show this screen to a volunteer —
-            they&apos;ll want to celebrate with you.
-          </p>
+            All nine badges are yours to keep and post anywhere. Show this screen to a volunteer: they&apos;ll want to celebrate with you.
+ </p>
         </div>
       )}
 
@@ -183,7 +182,7 @@ export default function HuntBoard({ highlight }: { highlight?: string }) {
                   if (r === "shared") setNote(`${b.emoji} Shared!`);
                   if (r === "downloaded") setNote(`${b.emoji} Saved to your photos 💛`);
                 }}
-                aria-label={got ? `Share your ${b.name} badge` : `${b.name} — locked. ${b.hint}`}
+                aria-label={got ? `Share your ${b.name} badge` : `${b.name}: locked. ${b.hint}`}
                 className={`flex flex-col items-center gap-1 rounded-2xl border p-3 text-center transition active:scale-95 ${
                   got
                     ? "border-gold/40 bg-gradient-to-br from-gold/15 to-transparent"
@@ -240,7 +239,7 @@ export default function HuntBoard({ highlight }: { highlight?: string }) {
                       haptic(8);
                       setOpen(s);
                     }}
-                    aria-label={on ? `${s.name} — found` : `Not found yet — look near ${s.where}`}
+                    aria-label={on ? `${s.name}: found` : `Not found yet: look near ${s.where}`}
                     className={`relative flex aspect-square flex-col items-center justify-center gap-1 rounded-2xl border p-2 text-center transition ${
                       on
                         ? "border-gold/50 bg-gradient-to-br from-gold/20 to-transparent shadow-glow"
@@ -280,9 +279,9 @@ export default function HuntBoard({ highlight }: { highlight?: string }) {
       </Link>
 
       <p className="mt-3 text-center text-[11px] leading-relaxed text-white/55">
-        Works with no signal — your lamps are saved on this phone and your points reach the city
-        the moment you reconnect.
-      </p>
+        Works with no signal: your lamps are saved on this phone and your points reach the city
+ the moment you reconnect.
+ </p>
 
       {/* Detail sheet */}
       {open && (

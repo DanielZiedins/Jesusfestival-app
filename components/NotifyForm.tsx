@@ -63,9 +63,9 @@ export default function NotifyForm() {
             </div>
             <h3 className="mt-4 font-display text-xl font-bold text-white">You&apos;re in!</h3>
             <p className="mt-1.5 max-w-xs text-sm text-white/65">
-              We&apos;ll keep you posted on the next Jesus Festival — dates, artists and ways to
-              serve — plus the stories still coming out of 2026.
-            </p>
+              We&apos;ll keep you posted on the next Jesus Festival, dates, artists and ways to
+ serve, plus the stories still coming out of 2026.
+ </p>
           </div>
         ) : (
           <form key="form" onSubmit={submit} className="space-y-3.5">

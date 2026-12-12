@@ -29,11 +29,11 @@ export const metadata: Metadata = {
 };
 
 const SOURCES = [
-  { name: "City of Hamilton — Main & Ottawa Construction", url: "https://www.hamilton.ca/city-council/news-notices/news-releases/bus-news-fall-2026" },
-  { name: "City of Hamilton — Current HSR Schedules and Detours", url: "https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/schedules-detours" },
-  { name: "City of Hamilton — Gage Park Event Location", url: "https://www.hamilton.ca/things-do/venues-facilities-bookings/event-planning-information/event-locations" },
-  { name: "City of Hamilton — Current HSR Fares", url: "https://www.hamilton.ca/home-neighbourhood/hsr/fares/fares-photo-ids" },
-  { name: "City of Hamilton — Bike Parking and Fix-It Stations", url: "https://www.hamilton.ca/home-neighbourhood/getting-around/biking-cyclists/bike-parking" },
+  { name: "City of Hamilton: Main & Ottawa Construction", url: "https://www.hamilton.ca/city-council/news-notices/news-releases/bus-news-fall-2026" },
+  { name: "City of Hamilton: Current HSR Schedules and Detours", url: "https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/schedules-detours" },
+  { name: "City of Hamilton: Gage Park Event Location", url: "https://www.hamilton.ca/things-do/venues-facilities-bookings/event-planning-information/event-locations" },
+  { name: "City of Hamilton: Current HSR Fares", url: "https://www.hamilton.ca/home-neighbourhood/hsr/fares/fares-photo-ids" },
+  { name: "City of Hamilton: Bike Parking and Fix-It Stations", url: "https://www.hamilton.ca/home-neighbourhood/getting-around/biking-cyclists/bike-parking" },
 ] as const;
 
 const FAQS = [
@@ -117,7 +117,7 @@ export default function GettingToGageParkPage() {
             <nav aria-label="Breadcrumb" className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/90"><Link href="/" className="hover:text-gold-400">Jesus Festival</Link><span className="px-2">/</span><span aria-current="page">Getting to Gage Park</span></nav>
             <p className="mt-6 text-[11px] font-extrabold uppercase tracking-[0.24em] text-emerald-200">Hamilton 2026 arrival guide</p>
             <h1 className="mx-auto mt-4 max-w-4xl font-display text-4xl font-extrabold leading-[0.98] sm:text-6xl">Get to Gage Park <span className="text-gradient-gold">without the guesswork.</span></h1>
-            <p className="arrival-answer-summary mx-auto mt-5 max-w-2xl text-[17px] leading-relaxed text-white/80 sm:text-xl">Current construction and transit guidance, honest parking facts, live map links—and a personal leave-by time for your festival plan.</p>
+            <p className="arrival-answer-summary mx-auto mt-5 max-w-2xl text-[17px] leading-relaxed text-white/80 sm:text-xl">Current construction and transit guidance, honest parking facts, live map links, and a personal leave-by time for your festival plan.</p>
             <div className="mt-7 flex flex-wrap justify-center gap-3"><a href="#arrival-planner" className="rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 px-6 py-3.5 font-display text-sm font-extrabold text-navy-950 shadow-glow">Calculate when to leave</a><a href={`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(SITE.address)}`} target="_blank" rel="noopener noreferrer" className="rounded-2xl border border-white/20 bg-ink/45 px-6 py-3.5 text-sm font-bold text-white backdrop-blur">Open live directions</a></div>
             <p className="mt-5 text-[11px] text-white/55">Reviewed August 26, 2026 · Official City sources linked below</p>
           </div>

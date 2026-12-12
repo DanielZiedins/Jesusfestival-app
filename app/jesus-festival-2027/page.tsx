@@ -71,7 +71,7 @@ const FAQS = [
 ];
 
 const STORY = [
-  { year: "2024", title: "The first yes", text: "Jesus Festival began in Hamilton — worship, Gospel hope, and a city gathering around the name of Jesus." },
+  { year: "2024", title: "The first yes", text: "Jesus Festival began in Hamilton: worship, Gospel hope, and a city gathering around the name of Jesus." },
   { year: "2025", title: "The fruit multiplied", text: "It returned with growing unity, baptisms, outreach, family joy, and testimonies pointing to Jesus." },
   { year: "2026", title: "A record weekend", text: "September 4–5 at Gage Park: early reports of 70+ salvations, 50+ baptisms, and a record turnout." },
 ];

@@ -63,7 +63,7 @@ export default function NewLifeScreen({ go }: { go?: (view: string) => void }) {
 
   async function share() {
     const r = await shareTestimony(state?.standing ?? "new");
-    if (r) setToast(r === "shared" ? "Sent 💛" : "Copied — paste it wherever you like 💛");
+    if (r) setToast(r === "shared" ? "Sent 💛" : "Copied: paste it wherever you like 💛");
   }
 
   function runAction(step: (typeof STEPS)[number]) {
@@ -99,7 +99,7 @@ export default function NewLifeScreen({ go }: { go?: (view: string) => void }) {
           onReset={() => {
             clearNewLife();
             setState(null);
-            setToast("Cleared — this is your phone, your call. 💛");
+            setToast("Cleared: this is your phone, your call. 💛");
           }}
           go={go}
         />
@@ -194,9 +194,9 @@ function Invitation({
               <Eyebrow>If you&apos;re ready</Eyebrow>
               <h2 className="mt-2 font-display text-2xl font-extrabold text-white">Pray this with me</h2>
               <p className="mx-auto mt-2 max-w-xs text-[12.5px] leading-relaxed text-white/55">
-                Out loud if you can. There are no magic words — God is listening for your heart, not your
-                grammar.
-              </p>
+                Out loud if you can. There are no magic words: God is listening for your heart, not your
+ grammar.
+ </p>
             </div>
             <div className="relative mt-5 space-y-3">
               {PRAYER.map((line, i) => (
@@ -240,8 +240,8 @@ function Invitation({
             </button>
           </div>
           <p className="pt-1 text-center text-[11.5px] leading-relaxed text-white/55">
-            Not ready? That is completely okay. Read on — and know that you are welcome here either way.
-          </p>
+            Not ready? That is completely okay. Read on, and know that you are welcome here either way.
+ </p>
         </Reveal>
       </section>
 
@@ -374,7 +374,7 @@ function Journey({
         <p className="relative mt-2 text-[13px] text-white/60">
           {following ? "You marked this on " : "It started on "}
           <span className="font-semibold text-white/80">{prettyDate(state.date)}</span>
-          {!following && " — remember that date."}
+          {!following && ": remember that date."}
         </p>
 
         {/* Progress */}
@@ -397,7 +397,7 @@ function Journey({
             {done === 0
               ? "Take them in any order, at any speed. There's no deadline."
               : done === STEPS.length
-                ? "All seven. Now keep walking — this was only the on-ramp. 💛"
+                ? "All seven. Now keep walking: this was only the on-ramp. 💛"
                 : "No rush. One step is a good week's work."}
           </p>
         </div>
@@ -507,8 +507,8 @@ function Journey({
           </div>
           <p className="mt-1 text-[12.5px] leading-snug text-white/50">
             These churches are part of the festival and they are genuinely glad you exist. Walk in, or send
-            them a message first — whatever is less terrifying.
-          </p>
+ them a message first: whatever is less terrifying.
+ </p>
         </Reveal>
         <div className="mx-auto max-w-md space-y-2">
           {DISCIPLESHIP.churches.map((c) => (
@@ -587,7 +587,7 @@ const REJOICE: Record<Standing, { eyebrow: string; title: string; body: string }
   returning: {
     eyebrow: "He never took the light off the porch",
     title: "Welcome home.",
-    body: "There was no lecture waiting for you. The father in the story didn't wait for the speech — he ran. That's what just happened.",
+    body: "There was no lecture waiting for you. The father in the story didn't wait for the speech: he ran. That's what just happened.",
   },
   following: {
     eyebrow: "Marked and remembered",

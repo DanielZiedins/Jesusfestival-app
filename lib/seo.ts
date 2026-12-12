@@ -123,7 +123,7 @@ export const FESTIVAL_FAQS = [
   {
     question: "What happens if it rains?",
     answer:
-      "Gage Park is an open-air venue, so dress for the forecast — a light rain jacket packs down smaller than an umbrella and blocks nobody's view. The app shows the Gage Park forecast on the home screen from about two weeks out. If severe weather ever required a change to the plan, the News tab and app notifications are where it would be announced first, so turning on notifications is the simplest way to know.",
+      "Gage Park is an open-air venue, so dress for the forecast: a light rain jacket packs down smaller than an umbrella and blocks nobody's view. The app shows the Gage Park forecast on the home screen from about two weeks out. If severe weather ever required a change to the plan, the News tab and app notifications are where it would be announced first, so turning on notifications is the simplest way to know.",
   },
   {
     question: "Who is behind Jesus Festival?",
@@ -143,7 +143,7 @@ export const FESTIVAL_FAQS = [
   {
     question: "Will someone try to convert me?",
     answer:
-      "Nobody will single you out, put you on the spot or corner you. There is no altar call you have to stand up for, no moment where visitors are asked to identify themselves, and no collection. Speakers will talk openly about Jesus from the stage — that is genuinely what the weekend is — and you are free to listen, eat, chat with friends or leave at any point. If you ever want to talk or be prayed for, the Prayer Tent is there and you go to it, not the other way around.",
+      "Nobody will single you out, put you on the spot or corner you. There is no altar call you have to stand up for, no moment where visitors are asked to identify themselves, and no collection. Speakers will talk openly about Jesus from the stage, that is genuinely what the weekend is, and you are free to listen, eat, chat with friends or leave at any point. If you ever want to talk or be prayed for, the Prayer Tent is there and you go to it, not the other way around.",
   },
   {
     question: "Is Gage Park wheelchair accessible?",
@@ -153,12 +153,12 @@ export const FESTIVAL_FAQS = [
   {
     question: "Can I bring my own food, drinks or a picnic?",
     answer:
-      "Gage Park is a public city park, so bringing your own food, snacks and a refillable water bottle is completely fine. There are food trucks on site if you would rather buy something, and drinking fountains in the park for refills. Bringing a little cash is wise — card machines and park signal do not always cooperate once a few thousand phones arrive.",
+      "Gage Park is a public city park, so bringing your own food, snacks and a refillable water bottle is completely fine. There are food trucks on site if you would rather buy something, and drinking fountains in the park for refills. Bringing a little cash is wise: card machines and park signal do not always cooperate once a few thousand phones arrive.",
   },
   {
     question: "Can I bring my dog?",
     answer:
-      "Gage Park is a public park and the City of Hamilton's normal park and leash rules apply to the festival weekend as on any other day. If you do bring a dog, the areas away from the stage are far more comfortable for them — amplified music, crowds and early September heat are a lot for an animal. Bring water and shade, and check the City of Hamilton park rules for anything specific.",
+      "Gage Park is a public park and the City of Hamilton's normal park and leash rules apply to the festival weekend as on any other day. If you do bring a dog, the areas away from the stage are far more comfortable for them: amplified music, crowds and early September heat are a lot for an animal. Bring water and shade, and check the City of Hamilton park rules for anything specific.",
   },
   {
     question: "What time should I arrive?",
@@ -267,7 +267,7 @@ export const FESTIVAL_EVENT_JSONLD = {
     {
       "@type": "MusicEvent",
       "@id": `${SITE.url}/#pure-worship-night-2026`,
-      name: "Pure Worship Night — Jesus Festival Hamilton 2026",
+      name: "Pure Worship Night: Jesus Festival Hamilton 2026",
       url: `${SITE.url}/schedule#friday`,
       startDate: "2026-09-04T18:00:00-04:00",
       doorTime: "2026-09-04T18:00:00-04:00",
@@ -289,7 +289,7 @@ export const FESTIVAL_EVENT_JSONLD = {
     {
       "@type": "Festival",
       "@id": `${SITE.url}/#family-festival-day-2026`,
-      name: "Family Festival Day — Jesus Festival Hamilton 2026",
+      name: "Family Festival Day: Jesus Festival Hamilton 2026",
       url: `${SITE.url}/schedule#saturday`,
       startDate: "2026-09-05T10:00:00-04:00",
       endDate: "2026-09-05T19:00:00-04:00",
@@ -477,7 +477,7 @@ export function newBelieverJsonLd() {
       "@id": `${url}#first-steps`,
       name: "First steps after saying yes to Jesus",
       description:
-        "Seven concrete first steps for someone who has just decided to follow Jesus — telling one person, reading the Gospel of John, praying, baptism, finding a church, understanding what changed, and passing it on.",
+        "Seven concrete first steps for someone who has just decided to follow Jesus: telling one person, reading the Gospel of John, praying, baptism, finding a church, understanding what changed, and passing it on.",
       inLanguage: "en-CA",
       isAccessibleForFree: true,
       totalTime: "P7D",

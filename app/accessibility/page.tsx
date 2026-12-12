@@ -67,27 +67,27 @@ const FAQS = [
 
 const SOURCES = [
   {
-    name: "City of Hamilton — Gage Park Features and Event Services",
+    name: "City of Hamilton: Gage Park Features and Event Services",
     url: "https://www.hamilton.ca/things-do/venues-facilities-bookings/event-planning-information/event-locations",
   },
   {
-    name: "City of Hamilton — Gage Park Improvements",
+    name: "City of Hamilton: Gage Park Improvements",
     url: "https://www.hamilton.ca/things-do/parks-green-space/creating-improving-parks/park-projects/gage-park",
   },
   {
-    name: "City of Hamilton — Event Accessibility",
+    name: "City of Hamilton: Event Accessibility",
     url: "https://www.hamilton.ca/things-do/venues-facilities-bookings/event-planning-information/event-accessibility",
   },
   {
-    name: "City of Hamilton — Using HSR",
+    name: "City of Hamilton: Using HSR",
     url: "https://www.hamilton.ca/home-neighbourhood/hsr/riding-hsr/using-hsr",
   },
   {
-    name: "City of Hamilton — Accessible Low Floor Buses",
+    name: "City of Hamilton: Accessible Low Floor Buses",
     url: "https://www.hamilton.ca/home-neighbourhood/hsr/accessible-transit/accessible-low-floor-buses",
   },
   {
-    name: "Ontario — Accessibility in Ontario",
+    name: "Ontario: Accessibility in Ontario",
     url: "https://www.ontario.ca/page/accessibility-ontario-what-you-need-to-know",
   },
 ] as const;
@@ -157,8 +157,8 @@ export default function AccessibilityPage() {
               Accessible Jesus Festival <span className="text-gradient-gold">Hamilton 2026</span>
             </h1>
             <p className="accessibility-summary mx-auto mt-5 max-w-2xl text-[17px] leading-relaxed text-white/75 sm:text-xl">
-              A practical guide to mobility, transit, washrooms, sensory comfort, service animals, support people—and the details worth confirming before Gage Park.
-            </p>
+              A practical guide to mobility, transit, washrooms, sensory comfort, service animals, support people, and the details worth confirming before Gage Park.
+ </p>
             <div className="mt-7 flex flex-wrap justify-center gap-3">
               <a href="#comfort-plan" className="rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 px-6 py-3.5 font-display text-sm font-extrabold text-navy-950 shadow-glow">Build my Comfort Plan</a>
               <a href={`mailto:${SITE.email}?subject=Jesus%20Festival%20accessibility%20question`} className="rounded-2xl border border-white/20 bg-white/[0.05] px-6 py-3.5 text-sm font-bold text-white">Ask an access question</a>
@@ -172,7 +172,7 @@ export default function AccessibilityPage() {
             <div className="rounded-3xl border border-emerald-300/25 bg-navy-900/95 p-5 shadow-card backdrop-blur">
               <p className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-emerald-300">Confirmed from City sources</p>
               <h2 id="truth-heading" className="mt-2 font-display text-xl font-extrabold">Permanent park and transit facts</h2>
-              <p className="mt-2 text-[13px] leading-relaxed text-white/65">Gage Park’s location, walkways, parking count, washroom locations and water points—plus HSR vehicle accessibility.</p>
+              <p className="mt-2 text-[13px] leading-relaxed text-white/65">Gage Park’s location, walkways, parking count, washroom locations and water points, plus HSR vehicle accessibility.</p>
             </div>
             <div className="rounded-3xl border border-amber-300/20 bg-navy-900/95 p-5 shadow-card backdrop-blur">
               <p className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-amber-300">Confirm before travelling</p>
@@ -238,7 +238,7 @@ export default function AccessibilityPage() {
             <p className="mt-4 max-w-3xl text-[15px] leading-relaxed text-white/70">
               The public information reviewed for this guide does not yet confirm the final accessible viewing zone, reserved accessible parking layout, event-provided accessible toilets, ASL or captioning, a quiet space, refrigeration, charging or individualized support. The City’s event guidance identifies these as important accessibility considerations, but guidance is not the same as a confirmed festival service.
             </p>
-            <p className="mt-4 text-[14px] leading-relaxed text-white/65">If one of these determines whether you can attend, email <a href={`mailto:${SITE.email}`} className="font-bold text-gold-400 underline underline-offset-2">{SITE.email}</a> before travelling. Describe the barrier and the practical support you need—you do not need to disclose a diagnosis.</p>
+            <p className="mt-4 text-[14px] leading-relaxed text-white/65">If one of these determines whether you can attend, email <a href={`mailto:${SITE.email}`} className="font-bold text-gold-400 underline underline-offset-2">{SITE.email}</a> before travelling. Describe the barrier and the practical support you need: you do not need to disclose a diagnosis.</p>
           </section>
 
           <section className="accessibility-faqs render-later mt-16" aria-labelledby="faq-heading">

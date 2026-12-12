@@ -44,7 +44,7 @@ export function ShareArticle({ title, url }: { title: string; url: string }) {
   }, [note]);
 
   async function share() {
-    const text = `${title} — from the Jesus Festival blog`;
+    const text = `${title}: from the Jesus Festival blog`;
     try {
       if (navigator.share) {
         await navigator.share({ title, text, url });

@@ -169,7 +169,7 @@ export const STATIONS: Station[] = [
     emoji: "🧭",
     points: 150,
     verse: { text: "I am the way and the truth and the life.", ref: "John 14:6" },
-    word: "If today feels like you're lost — that's not a problem to hide. That's the whole invitation.",
+    word: "If today feels like you're lost: that's not a problem to hide. That's the whole invitation.",
     clue: "The place you'd go if you had a question about anything.",
   },
 ];
@@ -287,7 +287,7 @@ export const BADGES: Badge[] = [
     id: "park-explorer",
     name: "Park Explorer",
     emoji: "🗺️",
-    blurb: "Stage, lawn, kids, food, water, info — you covered the whole park.",
+    blurb: "Stage, lawn, kids, food, water, info: you covered the whole park.",
     hint: "Find all 6 lights outside Vendor Row",
     needs: 6,
     extra: (p) => hasAll(p, PARK_STATIONS),

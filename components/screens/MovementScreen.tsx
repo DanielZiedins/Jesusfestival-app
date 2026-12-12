@@ -173,7 +173,7 @@ export default function MovementScreen() {
             &ldquo;{MOVEMENT.scripture.text}&rdquo;
           </p>
           <p className="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">
-            — {MOVEMENT.scripture.ref}
+            :{MOVEMENT.scripture.ref}
           </p>
         </Reveal>
       </section>

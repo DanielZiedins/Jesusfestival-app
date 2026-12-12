@@ -5,7 +5,7 @@ import { KINGDOM_SITES, SITE } from "@/lib/content";
 export const metadata: Metadata = {
   title: "The Kingdom Network",
   description:
-    "Jesus Festival is one part of a wider family of Kingdom projects — city outreach, global missions, discipleship, disaster relief and Kingdom business.",
+    "Jesus Festival is one part of a wider family of Kingdom projects: city outreach, global missions, discipleship, disaster relief and Kingdom business.",
   alternates: { canonical: "/network" },
   openGraph: {
     title: "The Kingdom Network | Jesus Festival",
@@ -25,7 +25,7 @@ const GROUPS: { id: "movement" | "growth" | "business"; title: string; blurb: st
   {
     id: "growth",
     title: "Growing in faith",
-    blurb: "Where a first yes becomes a lasting walk — and where you learn to reach the people around you.",
+    blurb: "Where a first yes becomes a lasting walk, and where you learn to reach the people around you.",
   },
   {
     id: "business",
@@ -41,7 +41,7 @@ const JSONLD = {
   name: "The Kingdom Network",
   url: `${SITE.url}/network`,
   description:
-    "The family of Kingdom projects connected to Jesus Festival Hamilton — outreach, missions, discipleship tools and Kingdom businesses.",
+    "The family of Kingdom projects connected to Jesus Festival Hamilton: outreach, missions, discipleship tools and Kingdom businesses.",
   mainEntity: {
     "@type": "ItemList",
     numberOfItems: KINGDOM_SITES.length,
@@ -68,8 +68,8 @@ export default function NetworkPage() {
           The <span className="text-gradient-gold">Kingdom Network</span>
         </h1>
         <p className="mx-auto mt-4 max-w-lg text-[16px] leading-relaxed text-white/65">
-          Jesus Festival isn&apos;t a standalone event — it&apos;s one expression of a wider family of
-          projects, all aimed at the same thing: <span className="text-white/85">Love God. Love People. Change the World.</span>
+          Jesus Festival isn&apos;t a standalone event: it&apos;s one expression of a wider family of
+ projects, all aimed at the same thing: <span className="text-white/85">Love God. Love People. Change the World.</span>
         </p>
         <p className="mt-3 text-[13px] text-white/60">
           How they fit together, in one read:{" "}
@@ -116,8 +116,8 @@ export default function NetworkPage() {
       <section className="mt-14 rounded-3xl border border-gold/25 bg-gradient-to-br from-gold/10 to-transparent p-7 text-center">
         <h2 className="font-display text-2xl font-bold text-white">Start where you are</h2>
         <p className="mx-auto mt-2 max-w-md text-[15px] leading-relaxed text-white/65">
-          You don&apos;t need all of it. Pick the one door that fits the season you&apos;re in — and walk through it.
-        </p>
+          You don&apos;t need all of it. Pick the one door that fits the season you&apos;re in, and walk through it.
+ </p>
         <div className="mt-5 flex flex-wrap justify-center gap-2.5">
           <Link
             href="/blog"

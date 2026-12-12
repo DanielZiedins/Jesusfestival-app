@@ -6,7 +6,7 @@ import { track } from "@vercel/analytics";
 export const READINESS_STORAGE_KEY = "jf-readiness-v1";
 
 export const READINESS_ITEMS = [
-  { id: "chair", emoji: "🪑", label: "Lawn chair or blanket", note: "The lawn fills quickly—claim a comfortable spot." },
+  { id: "chair", emoji: "🪑", label: "Lawn chair or blanket", note: "The lawn fills quickly: claim a comfortable spot." },
   { id: "water", emoji: "💧", label: "Refillable water bottle", note: "Stay hydrated throughout Saturday." },
   { id: "sun", emoji: "🧴", label: "Sunscreen and a hat", note: "Saturday now runs 10–7 in the open air." },
   { id: "layer", emoji: "🧥", label: "A layer for Friday night", note: "It can cool down after sunset." },

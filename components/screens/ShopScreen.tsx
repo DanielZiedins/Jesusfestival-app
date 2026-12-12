@@ -39,7 +39,7 @@ export default function ShopScreen({ initialData }: { initialData?: ShopData }) 
   const shareCollection = async () => {
     const shareData = {
       title: "Jesus Festival Shop",
-      text: "Wear the message — explore the official Jesus Festival collection.",
+      text: "Wear the message: explore the official Jesus Festival collection.",
       url: SHOP_JF_COLLECTION_URL,
     };
     try {
@@ -61,7 +61,7 @@ export default function ShopScreen({ initialData }: { initialData?: ShopData }) 
       <ScreenHeader
         eyebrow="Wear the message"
         title="Festival Shop"
-        subtitle="Official Jesus Festival apparel from our Kingdom Shop — every order helps fuel the mission."
+        subtitle="Official Jesus Festival apparel from our Kingdom Shop: every order helps fuel the mission."
         icon={<Sparkle width={22} height={22} />}
       />
 
@@ -194,9 +194,9 @@ export default function ShopScreen({ initialData }: { initialData?: ShopData }) 
                   <Heart width={14} height={14} /> More than merch
                 </div>
                 <p className="relative mt-2.5 text-[14px] leading-relaxed text-white/75">
-                  Every piece is designed to open a conversation — and every order sows back into the Kingdom work behind this festival.
-                  Wear it, and be ready when someone asks.
-                </p>
+                  Every piece is designed to open a conversation, and every order sows back into the Kingdom work behind this festival.
+ Wear it, and be ready when someone asks.
+ </p>
                 <a
                   href={`${SHOP_URL}?utm_source=jesusfestival.app&utm_medium=app&utm_campaign=festival_shop`}
                   target="_blank"

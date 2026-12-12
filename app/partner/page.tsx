@@ -19,7 +19,7 @@ const KD_SITE_URL = "https://www.kd-ziedins.com/";
 export const metadata: Metadata = {
   title: "Partner with Daniel & Katie Ziedins",
   description:
-    "A quiet invitation to prayerfully partner with Daniel & Katie Ziedins — serving with e3 Canada and I Am Second — in the work of reaching cities with the love of Jesus.",
+    "A quiet invitation to prayerfully partner with Daniel & Katie Ziedins, serving with e3 Canada and I Am Second, in the work of reaching cities with the love of Jesus.",
   alternates: { canonical: PATH },
   // Deliberately unlisted: reachable, shareable, but never competing in search.
   robots: { index: false, follow: true },
@@ -36,26 +36,26 @@ const WAYS = [
     icon: Heart,
     title: "Pray first",
     body:
-      "Truly first. Before anything else on this page, would you ask the Lord how He wants you to be part of what He is doing in Hamilton and beyond? Prayer is not the consolation prize of partnership — it is the engine of it. Some of the most important partners in this work have never given a dollar.",
+      "Truly first. Before anything else on this page, would you ask the Lord how He wants you to be part of what He is doing in Hamilton and beyond? Prayer is not the consolation prize of partnership: it is the engine of it. Some of the most important partners in this work have never given a dollar.",
   },
   {
     icon: Users,
     title: "Walk with us",
     body:
-      "Ministry is long obedience, and it is not meant to be walked alone. Follow the journey, celebrate the testimonies, show up to an outreach, tell a friend what God is doing. Their site shares real stories from the streets about once a month — the kind that remind you the Book of Acts never really ended.",
+      "Ministry is long obedience, and it is not meant to be walked alone. Follow the journey, celebrate the testimonies, show up to an outreach, tell a friend what God is doing. Their site shares real stories from the streets about once a month: the kind that remind you the Book of Acts never really ended.",
   },
   {
     icon: Globe,
     title: "Give, if He leads",
     body:
-      "Daniel & Katie serve with e3 Canada in collaboration with I Am Second, and financial partnership is handled securely through their official e3 Canada staff page. Monthly partners are the quiet backbone of full-time ministry — they turn a calling into a sustainable sending.",
+      "Daniel & Katie serve with e3 Canada in collaboration with I Am Second, and financial partnership is handled securely through their official e3 Canada staff page. Monthly partners are the quiet backbone of full-time ministry: they turn a calling into a sustainable sending.",
   },
 ];
 
 const FRUIT = [
-  { stat: "A decade+", label: "of saying yes — one simple yes that became a life of ministry" },
+  { stat: "A decade+", label: "of saying yes: one simple yes that became a life of ministry" },
   { stat: "20+", label: "weekly outreach teams grown from one small beginning" },
-  { stat: "Every place", label: "streets, malls, hospitals, campuses, festivals — no place off the map" },
+  { stat: "Every place", label: "streets, malls, hospitals, campuses, festivals: no place off the map" },
   { stat: "One goal", label: "100 multiplying outreach groups, anywhere and everywhere" },
 ];
 
@@ -80,10 +80,10 @@ export default function PartnerPage() {
         </h1>
         <p className="mx-auto mt-4 max-w-sm text-[15px] leading-relaxed text-white/70">
           You found a page we don&apos;t advertise. Jesus Festival, the weekly outreaches, the
-          training, the quiet hospital hallways — all of it flows from one family&apos;s decision to
-          keep saying yes to Jesus. This page exists for one reason: to give you a way to
-          prayerfully say yes alongside them.
-        </p>
+ training, the quiet hospital hallways: all of it flows from one family&apos;s decision to
+ keep saying yes to Jesus. This page exists for one reason: to give you a way to
+ prayerfully say yes alongside them.
+ </p>
       </header>
 
       {/* ── Scripture ── */}
@@ -105,17 +105,17 @@ export default function PartnerPage() {
         <div className="mt-3 space-y-4 text-[14.5px] leading-relaxed text-white/70">
           <p>
             More than a decade ago, Daniel &amp; Katie Ziedins said a simple yes to Jesus. That yes
-            became <strong className="text-white">Love Overflow</strong> — and one small outreach
-            grew into <strong className="text-white">more than twenty weekly outreach teams</strong>{" "}
+            became <strong className="text-white">Love Overflow</strong> and one small outreach
+ grew into <strong className="text-white">more than twenty weekly outreach teams</strong>{" "}
             carrying the Gospel through streets, malls, hospitals and campuses. It became training
-            that turns ordinary believers into confident, everyday witnesses. And once a year, it
-            becomes the festival this app was built for — thousands in Gage Park hearing that Jesus
-            is alive and that He loves this city.
-          </p>
+ that turns ordinary believers into confident, everyday witnesses. And once a year, it
+ becomes the festival this app was built for: thousands in Gage Park hearing that Jesus
+ is alive and that He loves this city.
+ </p>
           <p>
             None of it runs on hype. It runs on prayer, obedience, and a handful of people who
-            decided this work shouldn&apos;t have to fight for survival — people the Bible simply
-            calls <em className="text-white/90">partners</em>.
+ decided this work shouldn&apos;t have to fight for survival: people the Bible simply
+ calls <em className="text-white/90">partners</em>.
           </p>
         </div>
 
@@ -163,9 +163,9 @@ export default function PartnerPage() {
         </h2>
         <p className="mx-auto mt-2 max-w-xs text-[13.5px] leading-relaxed text-white/70">
           If the Lord is nudging you toward financial partnership, it happens securely through
-          Daniel &amp; Katie&apos;s official page with e3 Canada — monthly or one-time, any amount,
-          all of it sending the Gospel out.
-        </p>
+ Daniel &amp; Katie&apos;s official page with e3 Canada: monthly or one-time, any amount,
+ all of it sending the Gospel out.
+ </p>
         <a
           href={E3_PARTNER_URL}
           target="_blank"
@@ -184,8 +184,8 @@ export default function PartnerPage() {
         </a>
         <p className="mt-4 text-[12px] leading-relaxed text-white/50">
           No pressure lives on this page. If all you ever do is pray for this work, you are a true
-          partner in it — and we mean that.
-        </p>
+ partner in it, and we mean that.
+ </p>
       </section>
 
       {/* ── The longer read ── */}

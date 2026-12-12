@@ -60,7 +60,7 @@ export default function Countdown({ targetISO }: { targetISO: string }) {
       <div className="jf-pop relative overflow-hidden rounded-2xl border border-gold/40 bg-gradient-to-r from-gold/20 via-ember/15 to-purple-600/20 px-4 py-5 text-center">
         <span aria-hidden className="jf-sheen pointer-events-none absolute inset-y-0 w-16 bg-white/20 blur-md" />
         <p className="font-display text-2xl font-extrabold text-white">It&apos;s festival weekend! 🎉</p>
-        <p className="mt-1 text-sm font-semibold text-gold-400">See you at Gage Park — bring a friend!</p>
+        <p className="mt-1 text-sm font-semibold text-gold-400">See you at Gage Park: bring a friend!</p>
       </div>
     );
   }

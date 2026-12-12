@@ -64,8 +64,8 @@ export default function UnsubscribePage() {
               {first ? `You're unsubscribed, ${first}.` : "You're unsubscribed."}
             </h1>
             <p className="mt-3 text-sm leading-relaxed text-white/65">
-              We&apos;ve stopped the encouragement emails — no hard feelings. 💛 You&apos;re still fully part of the app, and you can rejoin the emails anytime.
-            </p>
+              We&apos;ve stopped the encouragement emails: no hard feelings. 💛 You&apos;re still fully part of the app, and you can rejoin the emails anytime.
+ </p>
             <figure className="mt-5 rounded-2xl border border-white/10 bg-purple-900/20 p-4">
               <blockquote className="text-sm italic text-white/85">&ldquo;The Lord bless you and keep you; the Lord make his face shine on you.&rdquo;</blockquote>
               <figcaption className="mt-2 text-[11px] font-bold uppercase tracking-widest text-gold-400">Numbers 6:24–25</figcaption>
@@ -87,8 +87,8 @@ export default function UnsubscribePage() {
           <>
             <h1 className="font-display text-2xl font-extrabold text-white">You&apos;re back in! 🎉</h1>
             <p className="mt-3 text-sm leading-relaxed text-white/65">
-              So glad to keep encouraging you. We&apos;ll see you in your inbox — and at Gage Park, Sept 4–5. 💛
-            </p>
+              So glad to keep encouraging you. We&apos;ll see you in your inbox, and at Gage Park, Sept 4–5. 💛
+ </p>
             <a
               href="https://www.jesusfestival.app"
               className="mt-6 inline-block w-full rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 py-3.5 font-bold text-navy-950 shadow-glow active:scale-95"

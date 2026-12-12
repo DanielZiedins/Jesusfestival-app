@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     "Plan Jesus Festival Hamilton 2026 at Gage Park: September 4–5 dates and times, free admission, full lineup, schedule, parking, transit, Kids Zone and what to bring.",
   alternates: { canonical: FESTIVAL_GUIDE_PATH },
   openGraph: {
-    title: "Jesus Festival Hamilton 2026 — The Complete Festival Guide",
+    title: "Jesus Festival Hamilton 2026: The Complete Festival Guide",
     description: "Free admission · September 4–5 · Gage Park · Worship, family fun, food trucks and baptisms.",
     url: FESTIVAL_GUIDE_PATH,
     type: "article",
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jesus Festival Hamilton 2026 — Free Festival Guide",
+    title: "Jesus Festival Hamilton 2026: Free Festival Guide",
     description: "Dates, times, lineup, parking, family activities and everything to know before Gage Park.",
     images: ["/brand/banner.png"],
   },
@@ -43,7 +43,7 @@ const QUICK_FACTS = [
 export default function FestivalGuidePage() {
   const pageJsonLd = webPageJsonLd({
     path: FESTIVAL_GUIDE_PATH,
-    name: "Jesus Festival Hamilton 2026 — Complete Festival Guide",
+    name: "Jesus Festival Hamilton 2026: Complete Festival Guide",
     description: metadata.description as string,
     about: { "@id": `${SITE.url}/#festival-2026` },
   });

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description: "The Jesus Festival before-you-go checklist: Friday and Saturday times, Gage Park forecast, packing, detours, the offline app and a meeting point.",
   alternates: { canonical: PATH },
   openGraph: {
-    title: "Jesus Festival Before You Go — Your Final Go Bag",
+    title: "Jesus Festival Before You Go: Your Final Go Bag",
     description: "Finish five things before Gage Park: save the app offline, pack, plan your route, choose a meeting spot and star your sets.",
     url: PATH,
     type: "website",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Jesus Festival Before You Go — Final Checklist",
+    title: "Jesus Festival Before You Go: Final Checklist",
     description: "Friday opens at 6 PM. Get the live forecast, packing, directions, offline save and final checklist.",
     images: ["/brand/banner.png"],
   },
@@ -34,10 +34,10 @@ const FAQS = [
 ] as const;
 
 const SOURCES = [
-  { name: "Jesus Festival — Official Hamilton 2026 Information", url: "https://www.jesusfestival.ca/" },
-  { name: "City of Hamilton — Gage Park Features and Services", url: "https://www.hamilton.ca/things-do/venues-facilities-bookings/event-planning-information/event-locations" },
-  { name: "City of Hamilton — Current HSR Schedules and Detours", url: "https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/schedules-detours" },
-  { name: "Open-Meteo — Live Gage Park Forecast", url: "https://open-meteo.com/" },
+  { name: "Jesus Festival: Official Hamilton 2026 Information", url: "https://www.jesusfestival.ca/" },
+  { name: "City of Hamilton: Gage Park Features and Services", url: "https://www.hamilton.ca/things-do/venues-facilities-bookings/event-planning-information/event-locations" },
+  { name: "City of Hamilton: Current HSR Schedules and Detours", url: "https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/schedules-detours" },
+  { name: "Open-Meteo: Live Gage Park Forecast", url: "https://open-meteo.com/" },
 ] as const;
 
 export default function BeforeYouGoPage() {

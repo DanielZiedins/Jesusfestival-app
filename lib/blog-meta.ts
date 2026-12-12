@@ -212,7 +212,7 @@ export const BLOG_META: BlogMeta[] = [
   },
   {
     "slug": "jesus-festival-hamilton-2026-recap",
-    "title": "Jesus Festival Hamilton 2026: Thank You—and All Glory to God",
+    "title": "Jesus Festival Hamilton 2026: Thank You, and All Glory to God",
     "description": "Jesus Festival Hamilton 2026 has ended. Read the early report of 70+ salvations, 50+ baptisms, 3,000+ hot dogs and drinks shared, a record turnout, heartfelt thanks and practical ways to keep the fire burning.",
     "eyebrow": "Jesus Festival 2026 recap",
     "emoji": "🙌",
@@ -240,7 +240,7 @@ export const BLOG_META: BlogMeta[] = [
   {
     "slug": "free-things-to-do-hamilton-september-2026",
     "title": "Free Things to Do in Hamilton in September 2026",
-    "description": "A practical, date-checked guide to free Hamilton events in September 2026—including Jesus Festival, Supercrawl, Open Streets and a great day at Gage Park.",
+    "description": "A practical, date-checked guide to free Hamilton events in September 2026: including Jesus Festival, Supercrawl, Open Streets and a great day at Gage Park.",
     "eyebrow": "Hamilton weekend guide",
     "emoji": "🌆",
     "date": "2026-08-17",
@@ -249,7 +249,7 @@ export const BLOG_META: BlogMeta[] = [
   {
     "slug": "bringing-the-kids-to-jesus-festival",
     "title": "Bringing the Kids: A Parent's Survival Guide",
-    "description": "A free outdoor festival with thousands of people and a toddler who has opinions. What to pack, where to sit, what to do when someone wanders off — and why it's worth the effort.",
+    "description": "A free outdoor festival with thousands of people and a toddler who has opinions. What to pack, where to sit, what to do when someone wanders off, and why it's worth the effort.",
     "eyebrow": "For parents",
     "emoji": "🎈",
     "date": "2026-08-14",
@@ -262,12 +262,12 @@ export const BLOG_META: BlogMeta[] = [
     "eyebrow": "For the first-timer",
     "emoji": "🫂",
     "date": "2026-08-13",
-    "readMins": 5
+    "readMins": 4
   },
   {
     "slug": "how-to-pray-for-your-city",
     "title": "How to Pray for a City (When It Feels Too Big)",
-    "description": "Praying for a whole city sounds enormous and vague. Scripture makes it surprisingly concrete — five biblical patterns for praying over the streets you actually live on.",
+    "description": "Praying for a whole city sounds enormous and vague. Scripture makes it surprisingly concrete: five biblical patterns for praying over the streets you actually live on.",
     "eyebrow": "Prayer",
     "emoji": "🏙️",
     "date": "2026-08-11",
@@ -285,7 +285,7 @@ export const BLOG_META: BlogMeta[] = [
   {
     "slug": "the-light-hunt-gage-park-scavenger-hunt",
     "title": "The Light Hunt: a Free Scavenger Hunt Hidden Inside Jesus Festival",
-    "description": "Twelve QR codes are hidden around Gage Park at Jesus Festival Hamilton — each one carries Scripture, lights a lamp on your phone, and unlocks shareable badges. Here's how to play.",
+    "description": "Twelve QR codes are hidden around Gage Park at Jesus Festival Hamilton: each one carries Scripture, lights a lamp on your phone, and unlocks shareable badges. Here's how to play.",
     "eyebrow": "Play the festival",
     "emoji": "🔦",
     "date": "2026-08-29",
@@ -294,7 +294,7 @@ export const BLOG_META: BlogMeta[] = [
   {
     "slug": "wear-the-message",
     "title": "What You Wear Can Start the Conversation",
-    "description": "Most Gospel conversations don't start with a sermon — they start with a question. On faith-worn-out-loud, the new Kingdom Shop, and the official Jesus Festival collection.",
+    "description": "Most Gospel conversations don't start with a sermon: they start with a question. On faith-worn-out-loud, the new Kingdom Shop, and the official Jesus Festival collection.",
     "eyebrow": "Wear the message",
     "emoji": "🛍️",
     "date": "2026-08-05",
@@ -303,7 +303,7 @@ export const BLOG_META: BlogMeta[] = [
   {
     "slug": "why-a-free-festival",
     "title": "Why We Give a Whole City a Free Festival",
-    "description": "No tickets, no barriers, no one turned away. The story behind why Jesus Festival Hamilton is completely free — and what that decision has cost and produced.",
+    "description": "No tickets, no barriers, no one turned away. The story behind why Jesus Festival Hamilton is completely free, and what that decision has cost and produced.",
     "eyebrow": "The heart behind it",
     "emoji": "🎪",
     "date": "2026-08-02",
@@ -321,7 +321,7 @@ export const BLOG_META: BlogMeta[] = [
   {
     "slug": "what-happens-after-you-say-yes",
     "title": "What Happens After You Say Yes to Jesus",
-    "description": "Nobody hands you a manual the moment you believe. Here's an honest, gentle guide to the first weeks of following Jesus — what changes, what doesn't, and what to do next.",
+    "description": "Nobody hands you a manual the moment you believe. Here's an honest, gentle guide to the first weeks of following Jesus: what changes, what doesn't, and what to do next.",
     "eyebrow": "New life",
     "emoji": "🕊️",
     "date": "2026-07-22",
@@ -330,7 +330,7 @@ export const BLOG_META: BlogMeta[] = [
   {
     "slug": "how-to-love-your-city",
     "title": "How to Actually Love a City",
-    "description": "Loving your city sounds noble and vague. Here's what it looks like in practice — small, repeatable, unglamorous things that genuinely change a neighbourhood.",
+    "description": "Loving your city sounds noble and vague. Here's what it looks like in practice: small, repeatable, unglamorous things that genuinely change a neighbourhood.",
     "eyebrow": "Loving your city",
     "emoji": "🏙️",
     "date": "2026-07-15",
@@ -339,7 +339,7 @@ export const BLOG_META: BlogMeta[] = [
   {
     "slug": "faith-at-work-kingdom-business",
     "title": "Your Job Is Not a Distraction From Your Calling",
-    "description": "Most Christians spend more waking hours at work than anywhere else — and quietly assume it's spiritually neutral territory. It isn't.",
+    "description": "Most Christians spend more waking hours at work than anywhere else, and quietly assume it's spiritually neutral territory. It isn't.",
     "eyebrow": "Faith at work",
     "emoji": "🦁",
     "date": "2026-07-08",
@@ -348,7 +348,7 @@ export const BLOG_META: BlogMeta[] = [
   {
     "slug": "one-invitation-changes-everything",
     "title": "The Most Underrated Thing You Can Do This Year",
-    "description": "Not a program. Not a platform. Just one honest invitation to one person — and why it's still how almost everyone finds their way in.",
+    "description": "Not a program. Not a platform. Just one honest invitation to one person, and why it's still how almost everyone finds their way in.",
     "eyebrow": "The invitation",
     "emoji": "🤝",
     "date": "2026-07-01",

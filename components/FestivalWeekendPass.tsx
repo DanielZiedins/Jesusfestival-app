@@ -59,7 +59,7 @@ export default function FestivalWeekendPass({ compact = false }: { compact?: boo
     } catch {
       // Keep the in-memory state useful even if persistence is blocked.
     }
-    setNotice(next ? "Your weekend is saved — see you at Gage Park!" : "Removed from My Festival Weekend.");
+    setNotice(next ? "Your weekend is saved: see you at Gage Park!" : "Removed from My Festival Weekend.");
     record(next ? "festival_weekend_saved" : "festival_weekend_removed");
   };
 
@@ -67,7 +67,7 @@ export default function FestivalWeekendPass({ compact = false }: { compact?: boo
     const url = `${window.location.origin}/jesus-festival-hamilton`;
     const data = {
       title: "Jesus Festival Hamilton 2026",
-      text: "Come with me to Jesus Festival — a free, all-ages weekend at Gage Park, September 4–5!",
+      text: "Come with me to Jesus Festival: a free, all-ages weekend at Gage Park, September 4–5!",
       url,
     };
     try {
@@ -125,7 +125,7 @@ export default function FestivalWeekendPass({ compact = false }: { compact?: boo
         disabled={!ready}
         className={`mt-4 w-full rounded-2xl px-4 py-3.5 font-display text-sm font-extrabold transition active:scale-[0.98] disabled:opacity-70 ${attending ? "border border-emerald-300/30 bg-emerald-400/15 text-emerald-100" : "bg-gradient-to-r from-gold-400 to-gold-600 text-navy-950 shadow-glow"}`}
       >
-        {attending ? "✓ Weekend saved" : "I’m coming — save my weekend"}
+        {attending ? "✓ Weekend saved" : "I’m coming: save my weekend"}
       </button>
 
       <div className="mt-2 grid grid-cols-3 gap-2">

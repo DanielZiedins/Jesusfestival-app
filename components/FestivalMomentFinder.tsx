@@ -275,7 +275,7 @@ export default function FestivalMomentFinder() {
   const shareMatch = async () => {
     const text = [
       `My Jesus Festival match: ${matchTitle}`,
-      ...moments.map((moment) => `${moment.day.label} ${moment.slot.time} — ${moment.slot.title}`),
+      ...moments.map((moment) => `${moment.day.label} ${moment.slot.time}: ${moment.slot.title}`),
     ].join("\n");
     try {
       if (navigator.share) {
@@ -283,7 +283,7 @@ export default function FestivalMomentFinder() {
         setNotice("Your festival match is ready to share ✨");
       } else {
         await navigator.clipboard.writeText(`${text}\n\n${matchUrl}`);
-        setNotice("Match copied—paste it to your crew 💛");
+        setNotice("Match copied: paste it to your crew 💛");
       }
       recordFinder("festival_moment_match_shared", { audience: match.audience, focus: match.focus });
     } catch (error) {

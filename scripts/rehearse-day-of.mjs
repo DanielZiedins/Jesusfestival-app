@@ -22,7 +22,7 @@ await build({
 const CASES = [
   ["2026-09-03T12:00:00-04:00", "before", (text) => text.includes("until Gage Park opens") && !text.includes("Live ·")],
   ["2026-09-04T22:15:00-04:00", "between", (text) => text.includes("until Saturday opens") && text.includes("Saturday activities open at 10 AM")],
-  ["2026-09-05T18:35:00-04:00", "sat-live", (text) => text.includes("Friday Night Prayer — Set 2") && text.includes("7:00 PM · Final Prayer — Daniel & Katie")],
+  ["2026-09-05T18:35:00-04:00", "sat-live", (text) => text.includes("Friday Night Prayer: Set 2") && text.includes("7:00 PM · Final Prayer: Daniel & Katie")],
   ["2026-09-07T10:00:00-04:00", "after", (text) => text.includes("Thank you, Hamilton") && text.includes("The movement continues")],
 ];
 

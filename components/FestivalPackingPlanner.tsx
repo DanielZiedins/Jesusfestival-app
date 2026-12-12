@@ -121,7 +121,7 @@ export default function FestivalPackingPlanner() {
     setDay(isDay(sharedDay) ? sharedDay : isDay(stored?.day ?? null) ? stored!.day : "both");
     setAddOns(new Set(hasSharedPlan ? validAddOns(sharedAddOns) : validAddOns(stored?.addOns)));
     setChecked(new Set(Array.isArray(stored?.checked) ? stored.checked.filter((id): id is string => typeof id === "string") : []));
-    if (hasSharedPlan) setNotice("Shared packing profile loaded — your private progress stays on this device.");
+    if (hasSharedPlan) setNotice("Shared packing profile loaded: your private progress stays on this device.");
     setReady(true);
   }, []);
 
@@ -222,7 +222,7 @@ export default function FestivalPackingPlanner() {
 
   const download = () => {
     const lines = [
-      "JESUS FESTIVAL HAMILTON 2026 — WHAT TO BRING",
+      "JESUS FESTIVAL HAMILTON 2026: WHAT TO BRING",
       "September 4–5 · Gage Park · Free · All ages",
       "",
       `Plan: ${DAY_OPTIONS.find((option) => option.id === day)?.label}`,
@@ -230,7 +230,7 @@ export default function FestivalPackingPlanner() {
       "",
       ...CATEGORIES.flatMap((category) => {
         const categoryItems = items.filter((item) => item.category === category);
-        return categoryItems.length ? [category.toUpperCase(), ...categoryItems.map((item) => `${checked.has(item.id) ? "[x]" : "[ ]"} ${item.label} — ${item.note}`), ""] : [];
+        return categoryItems.length ? [category.toUpperCase(), ...categoryItems.map((item) => `${checked.has(item.id) ? "[x]" : "[ ]"} ${item.label}: ${item.note}`), ""] : [];
       }),
       "Before leaving: check the forecast, current travel conditions and official festival updates.",
       `${SITE.url}/festival-weekend`,
@@ -306,7 +306,7 @@ export default function FestivalPackingPlanner() {
             <button type="button" onClick={share} className="flex min-h-12 items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3 text-sm font-bold text-white"><Share width={17} height={17} /> Share packing profile</button>
           </div>
           <p role="status" className="mt-3 min-h-5 text-center text-[12px] font-bold text-gold-300">{notice}</p>
-          <p className="mt-1 text-center text-[10.5px] leading-relaxed text-white/55">Progress stays on this device. Shared links contain only your selected day and general add-ons—not checked items or personal details.</p>
+          <p className="mt-1 text-center text-[10.5px] leading-relaxed text-white/55">Progress stays on this device. Shared links contain only your selected day and general add-ons, not checked items or personal details.</p>
         </section>
 
         <div className="grid gap-2 sm:grid-cols-2">

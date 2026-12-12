@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     type: "website",
     url: "/history",
     title: "Jesus Festival History | Hamilton 2024–2026",
-    description: "Remember the gatherings, the people, the worship and the stories—and explore the preserved Jesus Festival 2026 website.",
+    description: "Remember the gatherings, the people, the worship and the stories, and explore the preserved Jesus Festival 2026 website.",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Jesus Festival Hamilton history" }],
   },
   twitter: {
@@ -106,8 +106,8 @@ export default function HistoryPage() {
               <span className="text-gradient-gold">SO FAR.</span>
             </h1>
             <p className="mt-6 max-w-xl text-base font-medium leading-relaxed text-white/75 sm:text-lg">
-              A growing archive of Jesus Festival in Hamilton—the prayers, people, worship, outreach, memories and digital experiences that helped tell each year&apos;s story.
-            </p>
+              A growing archive of Jesus Festival in Hamilton: the prayers, people, worship, outreach, memories and digital experiences that helped tell each year&apos;s story.
+ </p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link href="/history/2026" className="rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 px-5 py-3 text-sm font-black text-navy-950 shadow-glow">Explore the 2026 archive</Link>
               <Link href="/blog/jesus-festival-hamilton-2026-recap" className="rounded-2xl border border-white/20 bg-white/[0.07] px-5 py-3 text-sm font-bold text-white backdrop-blur">Read the 2026 recap</Link>

@@ -23,8 +23,8 @@ export default function NotFound() {
         This page wandered off
       </h1>
       <p className="mx-auto mt-3 max-w-sm text-[16px] leading-relaxed text-white/60">
-        We couldn&apos;t find what you were looking for — but you&apos;re still very welcome here.
-      </p>
+        We couldn&apos;t find what you were looking for, but you&apos;re still very welcome here.
+ </p>
 
       <div className="mt-8 space-y-2.5 text-left">
         {LINKS.map((l) => (

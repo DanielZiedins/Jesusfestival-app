@@ -41,7 +41,7 @@ export default function Onboarding({ onDone }: { onDone: () => void }) {
       return;
     }
     if (hasProfanity(name) || hasProfanity(church) || hasProfanity(city)) {
-      setError("Let's keep it friendly for all ages — please adjust your details.");
+      setError("Let's keep it friendly for all ages: please adjust your details.");
       return;
     }
     setBusy(true);
@@ -58,7 +58,7 @@ export default function Onboarding({ onDone }: { onDone: () => void }) {
     }
     const res = await joinFestival({ full_name: name, email, phone, church, country, city, lat, lng });
     if (!res.ok) {
-      setError("We couldn't save that — check your connection and try again.");
+      setError("We couldn't save that: check your connection and try again.");
       setBusy(false);
       return;
     }

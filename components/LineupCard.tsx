@@ -103,7 +103,7 @@ export default function LineupCard({ go }: { go: (t: TabId, sub?: string) => voi
         <button
           onClick={() => {
             const n = exportLineupIcs(SCHEDULE.days as { id: string; label: string; items: Slot[] }[]);
-            setNote(n ? `${n} set${n === 1 ? "" : "s"} sent to your calendar — with 15-min reminders ⏰` : "Couldn't export — try again");
+            setNote(n ? `${n} set${n === 1 ? "" : "s"} sent to your calendar: with 15-min reminders ⏰` : "Couldn't export: try again");
           }}
           className="flex items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 py-2.5 text-[13px] font-bold text-navy-950 shadow-glow active:scale-[0.98]"
         >

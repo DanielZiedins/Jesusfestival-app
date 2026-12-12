@@ -10,7 +10,7 @@ const LAST_REVIEWED = "2026-08-29";
 
 export const metadata: Metadata = {
   title: "What to Bring to Jesus Festival Hamilton",
-  description: "Build a personalized Jesus Festival packing checklist for Gage Park—with weather, family, accessibility, volunteer and offline-ready festival essentials.",
+  description: "Build a personalized Jesus Festival packing checklist for Gage Park: with weather, family, accessibility, volunteer and offline-ready festival essentials.",
   alternates: { canonical: PATH },
   openGraph: {
     title: "What to Bring to Jesus Festival at Gage Park",
@@ -40,10 +40,10 @@ const FAQS = [
 ] as const;
 
 const SOURCES = [
-  { name: "Jesus Festival — Official Hamilton 2026 Information", url: "https://www.jesusfestival.ca/" },
-  { name: "City of Hamilton — Sun Safety", url: "https://www.hamilton.ca/people-programs/public-health/environmental-health-hazards/sun-safety" },
-  { name: "City of Hamilton — Heat Warnings and Heat-Related Illness", url: "https://www.hamilton.ca/people-programs/public-health/environmental-health-hazards/heat-warnings-heat-related-illness" },
-  { name: "City of Hamilton — Gage Park Event Location", url: "https://www.hamilton.ca/things-do/venues-facilities-bookings/event-planning-information/event-locations" },
+  { name: "Jesus Festival: Official Hamilton 2026 Information", url: "https://www.jesusfestival.ca/" },
+  { name: "City of Hamilton: Sun Safety", url: "https://www.hamilton.ca/people-programs/public-health/environmental-health-hazards/sun-safety" },
+  { name: "City of Hamilton: Heat Warnings and Heat-Related Illness", url: "https://www.hamilton.ca/people-programs/public-health/environmental-health-hazards/heat-warnings-heat-related-illness" },
+  { name: "City of Hamilton: Gage Park Event Location", url: "https://www.hamilton.ca/things-do/venues-facilities-bookings/event-planning-information/event-locations" },
 ] as const;
 
 export default function WhatToBringPage() {
@@ -81,7 +81,7 @@ export default function WhatToBringPage() {
             <nav aria-label="Breadcrumb" className="text-[11px] font-bold uppercase tracking-[0.18em] text-white/90"><Link href="/" className="hover:text-gold-400">Jesus Festival</Link><span className="px-2">/</span><span aria-current="page">What to Bring</span></nav>
             <p className="mt-6 text-[11px] font-extrabold uppercase tracking-[0.24em] text-emerald-200">September 4–5 · Gage Park</p>
             <h1 className="mx-auto mt-4 max-w-4xl font-display text-4xl font-extrabold leading-[0.98] sm:text-6xl">Pack less guesswork. <span className="text-gradient-gold">Bring what matters.</span></h1>
-            <p className="packing-answer-summary mx-auto mt-5 max-w-2xl text-[17px] leading-relaxed text-white/80 sm:text-xl">The direct answer: bring seating, water, comfortable shoes, a charged phone, Saturday sun protection and a Friday evening layer—then personalize the rest for your actual visit.</p>
+            <p className="packing-answer-summary mx-auto mt-5 max-w-2xl text-[17px] leading-relaxed text-white/80 sm:text-xl">The direct answer: bring seating, water, comfortable shoes, a charged phone, Saturday sun protection and a Friday evening layer, then personalize the rest for your actual visit.</p>
             <div className="mt-7 flex flex-wrap justify-center gap-3"><a href="#packing-planner" className="rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 px-6 py-3.5 font-display text-sm font-extrabold text-navy-950 shadow-glow">Build my packing list</a><Link href="/festival-weekend" className="rounded-2xl border border-white/20 bg-ink/45 px-6 py-3.5 text-sm font-bold text-white backdrop-blur">Open weekend hub</Link></div>
             <p className="mt-5 text-[11px] text-white/55">Reviewed August 29, 2026 · Practical guidance and current public-health sources</p>
           </div>
@@ -97,7 +97,7 @@ export default function WhatToBringPage() {
           <section className="render-later mt-16" aria-labelledby="why-these-items-heading">
             <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-gold-400">Why these items make the cut</p>
             <h2 id="why-these-items-heading" className="mt-2 font-display text-3xl font-extrabold sm:text-4xl">Comfort creates room to be present</h2>
-            <p className="mt-4 max-w-3xl text-[15px] leading-relaxed text-white/65">The best packing list is not the longest. It removes the predictable distractions—sun, thirst, dead batteries, uncomfortable seating and unclear meeting plans—so you can worship, listen, welcome people and enjoy the park.</p>
+            <p className="mt-4 max-w-3xl text-[15px] leading-relaxed text-white/65">The best packing list is not the longest. It removes the predictable distractions, sun, thirst, dead batteries, uncomfortable seating and unclear meeting plans, so you can worship, listen, welcome people and enjoy the park.</p>
             <div className="mt-7 grid gap-4 md:grid-cols-3">
               {[
                 ["☀️", "Protect the Saturday hours", "Hamilton Public Health recommends checking the UV index, seeking shade, drinking water and using broad-spectrum, water-resistant SPF 30+ outdoors."],

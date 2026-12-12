@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: PATH },
   openGraph: {
     title: "Bring Your Crew to Jesus Festival Hamilton 2026",
-    description: "One clear plan for your church, youth group, family or friends at Gage Park — free, private and shareable.",
+    description: "One clear plan for your church, youth group, family or friends at Gage Park: free, private and shareable.",
     url: PATH,
     type: "article",
     images: [{ url: "/brand/banner.png", width: 1200, height: 600, alt: "Jesus Festival Hamilton 2026" }],
@@ -76,8 +76,8 @@ const FAQS = [
 ] as const;
 
 const SOURCES = [
-  { name: "Jesus Festival — Official Hamilton 2026 Information", url: "https://www.jesusfestival.ca/" },
-  { name: "City of Hamilton — Gage Park Features and Services", url: "https://www.hamilton.ca/things-do/venues-facilities-bookings/event-planning-information/event-locations" },
+  { name: "Jesus Festival: Official Hamilton 2026 Information", url: "https://www.jesusfestival.ca/" },
+  { name: "City of Hamilton: Gage Park Features and Services", url: "https://www.hamilton.ca/things-do/venues-facilities-bookings/event-planning-information/event-locations" },
 ] as const;
 
 const LEADER_STEPS = [
@@ -85,7 +85,7 @@ const LEADER_STEPS = [
   ["02", "Choose the moment you are protecting", "Friday worship, Saturday opening, a specific artist or a shorter family window can all work. Star must-see sets, then build arrival time backwards."],
   ["03", "Reduce the travel variables", "Match riders to drivers, send the HSR planning link, or set a realistic arrival window for separate arrivals. Parking is limited, so margin matters."],
   ["04", "Make regrouping unmistakable", "Choose a permanent landmark, one exact side and a time. Share a backup instruction for anyone whose phone loses service."],
-  ["05", "Ask about care privately", "Accessibility, medication, allergies, sensory needs and safeguarding information belong with the responsible person—not in a public group chat or shared link."],
+  ["05", "Ask about care privately", "Accessibility, medication, allergies, sensory needs and safeguarding information belong with the responsible person, not in a public group chat or shared link."],
   ["06", "Send one final brief", "Share the same plan the day before, print a copy if useful, and ask everyone to open the app online before arriving at Gage Park."],
 ] as const;
 
@@ -160,8 +160,8 @@ export default function BringAGroupPage() {
               Don&apos;t just come. <span className="text-gradient-gold">Bring your people.</span>
             </h1>
             <p className="group-answer-summary mx-auto mt-5 max-w-2xl text-[17px] leading-relaxed text-white/80 sm:text-xl">
-              Build a private, shareable festival brief for your church, youth group, family or friends—day, arrival, travel, meeting point, roles and all.
-            </p>
+              Build a private, shareable festival brief for your church, youth group, family or friends: day, arrival, travel, meeting point, roles and all.
+ </p>
             <div className="mt-7 flex flex-wrap justify-center gap-3">
               <a href="#group-planner" className="rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 px-6 py-3.5 font-display text-sm font-extrabold text-navy-950 shadow-glow">Build our crew plan</a>
               <Link href="/schedule" className="rounded-2xl border border-white/20 bg-ink/45 px-6 py-3.5 text-sm font-bold text-white backdrop-blur">Choose must-see moments</Link>

@@ -12,7 +12,7 @@ const FLOWS: { group: string; items: { id: string; label: string }[] }[] = [
     group: "Announcements",
     items: [
       { id: "schedule", label: "🎪 Full schedule is here" },
-      { id: "bethel", label: "🎶 Bethel — Friday headliner" },
+      { id: "bethel", label: "🎶 Bethel: Friday headliner" },
       { id: "lineup", label: "🎤 Lineup update" },
       { id: "launch", label: "🎉 The app leveled up" },
       { id: "shop", label: "🛍️ The Kingdom Shop is open" },
@@ -32,8 +32,8 @@ const FLOWS: { group: string; items: { id: string; label: string }[] }[] = [
   {
     group: "Festival days",
     items: [
-      { id: "festival-fri", label: "🌟 Friday — it's tonight" },
-      { id: "festival-sat", label: "🎉 Saturday — it's today" },
+      { id: "festival-fri", label: "🌟 Friday: it's tonight" },
+      { id: "festival-sat", label: "🎉 Saturday: it's today" },
       { id: "postfest", label: "🔥 Thank you, Hamilton" },
     ],
   },
@@ -42,9 +42,9 @@ const FLOWS: { group: string; items: { id: string; label: string }[] }[] = [
     items: [
       { id: "welcome", label: "Welcome (app member)" },
       { id: "welcome-site", label: "Welcome (website)" },
-      { id: "story", label: "Day 2 — our story" },
-      { id: "getinvolved", label: "Day 5 — get involved" },
-      { id: "invite", label: "Day 9 — invite one" },
+      { id: "story", label: "Day 2: our story" },
+      { id: "getinvolved", label: "Day 5: get involved" },
+      { id: "invite", label: "Day 9: invite one" },
       { id: "weekly", label: "Weekly encouragement" },
     ],
   },
@@ -117,8 +117,8 @@ export default function EmailPanel({ passcode }: { passcode: string }) {
     <section className="rounded-2xl border border-white/10 bg-white/5 p-5">
       <h2 className="mb-1 font-display text-lg font-bold">Email flows</h2>
       <p className="mb-4 text-xs text-white/50">
-        Preview any email, count exactly who it would reach, and send yourself a test — before anything goes to the real list.
-      </p>
+        Preview any email, count exactly who it would reach, and send yourself a test: before anything goes to the real list.
+ </p>
 
       <label className="mb-1.5 block text-[11px] font-bold uppercase tracking-wider text-white/50">Flow</label>
       <select
@@ -224,9 +224,9 @@ export default function EmailPanel({ passcode }: { passcode: string }) {
       {msg && <p className="mt-3 text-center text-xs font-semibold text-white/70">{msg}</p>}
 
       <p className="mt-4 rounded-xl bg-white/[0.03] p-3 text-[11px] leading-relaxed text-white/55">
-        Broadcasts to the whole list stay on their scheduled cron jobs on purpose — this panel is for previewing and testing, so no
-        real send ever happens by accident from a phone.
-      </p>
+        Broadcasts to the whole list stay on their scheduled cron jobs on purpose: this panel is for previewing and testing, so no
+ real send ever happens by accident from a phone.
+ </p>
     </section>
   );
 }

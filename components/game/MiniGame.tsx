@@ -95,7 +95,7 @@ const WIN_LINES = [
   "That's what happens when we play our part!",
   "Light is spreading across the city because of you!",
   "You + the whole community are reviving Hamilton together!",
-  "Small acts, big impact — keep the light going!",
+  "Small acts, big impact: keep the light going!",
 ];
 
 // ---- Star ratings: reward skill, give everyone a reason to play again ----
@@ -408,7 +408,7 @@ function CatchFruit({ def, onWin }: { def: MiniGameDef; onWin: (p: number, stars
   return (
     <div className="flex flex-1 flex-col pb-6">
       <HUD score={score} goal={GOAL} combo={combo} label="fruit caught" />
-      <p className="px-4 pt-1 text-center text-xs text-white/50">Catch the fruit of the Spirit — skip the {BAD_FRUIT.join(" ")} distractions!</p>
+      <p className="px-4 pt-1 text-center text-xs text-white/50">Catch the fruit of the Spirit: skip the {BAD_FRUIT.join(" ")} distractions!</p>
       <div ref={areaRef} className="relative mx-4 mt-3 flex-1 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-sky-500/10 to-navy-900/40">
         <AnimatePresence>
           {!won &&
@@ -557,7 +557,7 @@ function HelpNeighbor({ def, onWin }: { def: MiniGameDef; onWin: (p: number, sta
                   >
                     {opt}
                     {isPick && right && " ✅"}
-                    {isPick && !right && " — try kindness 💛"}
+                    {isPick && !right && ": try kindness 💛"}
                   </button>
                 );
               })}
@@ -696,7 +696,7 @@ function RiverOfLife({ def, onWin }: { def: MiniGameDef; onWin: (p: number, star
   return (
     <div className="flex flex-1 flex-col pb-6">
       <HUD score={score} goal={ROCKS} combo={combo} label="rocks cleared" />
-      <p className="px-4 pt-1 text-center text-xs text-white/50">Tap the rocks to clear the river — big boulders take two taps! 💧</p>
+      <p className="px-4 pt-1 text-center text-xs text-white/50">Tap the rocks to clear the river: big boulders take two taps! 💧</p>
       <div className="relative mx-4 mt-3 flex-1 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-b from-[#243447] to-[#16222e]">
         {/* rising water */}
         <motion.div

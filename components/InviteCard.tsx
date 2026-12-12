@@ -153,7 +153,7 @@ async function drawCard(name: string | null): Promise<Blob | null> {
     ctx.fillText(label, cx, 1136);
   }
 
-  center("Join me — get the free app", first ? 1234 : 1150, "600 30px -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif", "rgba(231,224,245,0.75)");
+  center("Join me: get the free app", first ? 1234 : 1150, "600 30px -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif", "rgba(231,224,245,0.75)");
   center("jesusfestival.app", first ? 1288 : 1204, "800 40px -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif", "#F5A623");
 
   return await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/png"));
@@ -170,7 +170,7 @@ export async function shareInviteCard(): Promise<"shared" | "downloaded" | null>
   const blob = await drawCard(name);
   if (!blob) return null;
   const file = new File([blob], "jesus-festival-invite.png", { type: "image/png" });
-  const text = "I'll be at Jesus Festival — Sept 4–5 at Gage Park, Hamilton! Join me 🙌 https://www.jesusfestival.app";
+  const text = "I'll be at Jesus Festival: Sept 4–5 at Gage Park, Hamilton! Join me 🙌 https://www.jesusfestival.app";
   if (navigator.canShare && navigator.canShare({ files: [file] })) {
     await navigator.share({ files: [file], text, title: "Jesus Festival 2026" });
     return "shared";
@@ -224,8 +224,8 @@ export default function InviteCard() {
       <p className="relative text-[11px] font-bold uppercase tracking-[0.26em] text-gold-400">📸 Spread the word</p>
       <h3 className="relative mt-2 font-display text-2xl font-extrabold text-white">Create your invite card</h3>
       <p className="relative mx-auto mt-1.5 max-w-xs text-[13px] leading-relaxed text-white/65">
-        One tap makes a beautiful &ldquo;I&apos;ll be there&rdquo; picture with your name — perfect for your story, group chats & feeds.
-      </p>
+        One tap makes a beautiful &ldquo;I&apos;ll be there&rdquo; picture with your name: perfect for your story, group chats & feeds.
+ </p>
       <span className="relative mt-4 inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 px-6 py-3 font-display text-sm font-bold text-navy-950 shadow-glow transition group-active:scale-95">
         {done ? <Check width={16} height={16} /> : <Share width={16} height={16} />}
         {busy ? "Creating…" : done === "shared" ? "Shared! 🎉" : done === "downloaded" ? "Saved! Caption copied 📋" : "Make my card"}

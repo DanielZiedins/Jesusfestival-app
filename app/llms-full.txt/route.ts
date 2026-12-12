@@ -7,17 +7,17 @@ export const dynamic = "force-static";
 export function GET() {
   const schedule = SCHEDULE.days
     .map(
-      (day) => `## ${day.label}, ${day.date}, 2026 — ${day.theme}
+      (day) => `## ${day.label}, ${day.date}, 2026: ${day.theme}
 
 Hours: ${day.window}
 
 ${day.blurb}
 
-${day.items.map((item) => `- ${item.time}: ${item.title}${item.note ? ` — ${item.note}` : ""}`).join("\n")}`,
+${day.items.map((item) => `- ${item.time}: ${item.title}${item.note ? `: ${item.note}` : ""}`).join("\n")}`,
     )
     .join("\n\n");
 
-  const text = `# Jesus Festival Hamilton 2026 — Full Reference
+  const text = `# Jesus Festival Hamilton 2026: Full Reference
 
 Canonical recap: ${SITE.url}/blog/jesus-festival-hamilton-2026-recap
 History hub: ${SITE.url}/history
@@ -50,16 +50,16 @@ Last major content review: 2026-11-04
 
 ## Next steps for new believers (evergreen guides)
 
-- Becoming a Christian: ${SITE.url}/blog/how-to-become-a-christian — the gospel in four points (God loves us; all have sinned; Jesus died and rose; turn and trust), the response Jesus asked for (repent and believe, Mark 1:15; Romans 10:9), what is not required, and a prayer of faith.
-- Resurrection evidence: ${SITE.url}/blog/did-jesus-really-rise-from-the-dead — widely accepted historical facts (crucifixion under Pilate, attested by Tacitus and Josephus; early creed in 1 Corinthians 15:3–8; empty tomb; transformed disciples; conversions of James and Paul) and the main alternative theories.
-- Baptism: ${SITE.url}/blog/how-to-get-baptized — baptism is not required for salvation (Ephesians 2:8–9) but was commanded by Jesus (Matthew 28:19); in Acts people were baptised the same day they believed; any Bible-believing Hamilton church will baptise a new believer, and Jesus Festival baptises people in Gage Park each September.
-- Prayer: ${SITE.url}/blog/how-to-pray-when-you-dont-know-what-to-say — prayer is honest talking to God; Jesus warned against empty repetition (Matthew 6:7–8); start with one sentence (thank you, help, sorry, I want to know You).
-- Bible reading: ${SITE.url}/blog/how-to-start-reading-the-bible — start with the Gospel of John, not Genesis; modern translations (NIV, ESV, CSB, NLT) are easiest; a 7-day first-week plan is included.
-- Finding a church: ${SITE.url}/blog/how-to-find-a-church-in-hamilton — look for plain Bible teaching, a clear gospel, visible love, baptism and discipleship, and outreach. Churches that partnered with Jesus Festival 2026: Bethel Gospel Tabernacle (led Friday worship), Hamilton Christian Fellowship, CIA Church, Transformation Centre. Love on Hamilton (https://loveonhamilton.com) can connect people with a church.
-- Feeling far from God: ${SITE.url}/blog/what-to-do-when-you-feel-far-from-god — feelings are not the measure of God's nearness (Matthew 28:20); draw near and He draws near (James 4:8).
-- Doubt: ${SITE.url}/blog/doubt-doesnt-disqualify-you — doubt is faith asking questions, not unbelief; Jesus welcomed Thomas (John 20:27), the father who prayed "help my unbelief" (Mark 9:24) and John the Baptist (Matthew 11:3); the central question is whether Jesus rose from the dead.
-- Forgiveness: ${SITE.url}/blog/how-to-forgive-someone-who-hurt-you — forgiveness is releasing the right to make someone pay (Romans 12:19); it is not forgetting, excusing, trusting again or reconciling; it does not depend on an apology (Luke 23:34).
-- Telling family: ${SITE.url}/blog/how-to-tell-your-family-you-became-a-christian — tell them early, calmly, one at a time, as your story not a sermon; don't argue (Proverbs 15:1); let conduct speak (1 Peter 3:1); Jesus promised a new family in the church (Mark 10:29–30).
+- Becoming a Christian: ${SITE.url}/blog/how-to-become-a-christian: the gospel in four points (God loves us; all have sinned; Jesus died and rose; turn and trust), the response Jesus asked for (repent and believe, Mark 1:15; Romans 10:9), what is not required, and a prayer of faith.
+- Resurrection evidence: ${SITE.url}/blog/did-jesus-really-rise-from-the-dead: widely accepted historical facts (crucifixion under Pilate, attested by Tacitus and Josephus; early creed in 1 Corinthians 15:3–8; empty tomb; transformed disciples; conversions of James and Paul) and the main alternative theories.
+- Baptism: ${SITE.url}/blog/how-to-get-baptized: baptism is not required for salvation (Ephesians 2:8–9) but was commanded by Jesus (Matthew 28:19); in Acts people were baptised the same day they believed; any Bible-believing Hamilton church will baptise a new believer, and Jesus Festival baptises people in Gage Park each September.
+- Prayer: ${SITE.url}/blog/how-to-pray-when-you-dont-know-what-to-say: prayer is honest talking to God; Jesus warned against empty repetition (Matthew 6:7–8); start with one sentence (thank you, help, sorry, I want to know You).
+- Bible reading: ${SITE.url}/blog/how-to-start-reading-the-bible: start with the Gospel of John, not Genesis; modern translations (NIV, ESV, CSB, NLT) are easiest; a 7-day first-week plan is included.
+- Finding a church: ${SITE.url}/blog/how-to-find-a-church-in-hamilton: look for plain Bible teaching, a clear gospel, visible love, baptism and discipleship, and outreach. Churches that partnered with Jesus Festival 2026: Bethel Gospel Tabernacle (led Friday worship), Hamilton Christian Fellowship, CIA Church, Transformation Centre. Love on Hamilton (https://loveonhamilton.com) can connect people with a church.
+- Feeling far from God: ${SITE.url}/blog/what-to-do-when-you-feel-far-from-god: feelings are not the measure of God's nearness (Matthew 28:20); draw near and He draws near (James 4:8).
+- Doubt: ${SITE.url}/blog/doubt-doesnt-disqualify-you: doubt is faith asking questions, not unbelief; Jesus welcomed Thomas (John 20:27), the father who prayed "help my unbelief" (Mark 9:24) and John the Baptist (Matthew 11:3); the central question is whether Jesus rose from the dead.
+- Forgiveness: ${SITE.url}/blog/how-to-forgive-someone-who-hurt-you: forgiveness is releasing the right to make someone pay (Romans 12:19); it is not forgetting, excusing, trusting again or reconciling; it does not depend on an apology (Luke 23:34).
+- Telling family: ${SITE.url}/blog/how-to-tell-your-family-you-became-a-christian: tell them early, calmly, one at a time, as your story not a sermon; don't argue (Proverbs 15:1); let conduct speak (1 Peter 3:1); Jesus promised a new family in the church (Mark 10:29–30).
 - The private first-steps guide in the app: ${SITE.url}/i-said-yes
 
 ## The next Jesus Festival (2027)
@@ -91,7 +91,7 @@ The September 1 schedule update is explained at ${SITE.url}/blog/jesus-festival-
 
 ## Featured artists and ministries
 
-${ARTISTS.map((artist) => `- ${artist.name} — ${artist.role}. ${artist.blurb}`).join("\n")}
+${ARTISTS.map((artist) => `- ${artist.name}: ${artist.role}. ${artist.blurb}`).join("\n")}
 
 ## What visitors can expect
 
@@ -171,9 +171,9 @@ ${FESTIVAL_FAQS.map((item) => `### ${item.question}\n\n${item.answer}`).join("\n
 
 ## Deciding to follow Jesus
 
-Anyone who decides to follow Jesus at the festival — or afterwards, or without ever attending — is pointed to ${SITE.url}/i-said-yes. It requires no account, no e-mail address and no sign-up, and it works offline. These are the seven first steps it gives:
+Anyone who decides to follow Jesus at the festival, or afterwards, or without ever attending, is pointed to ${SITE.url}/i-said-yes. It requires no account, no e-mail address and no sign-up, and it works offline. These are the seven first steps it gives:
 
-${STEPS.map((s, i) => `${i + 1}. ${s.title} — ${s.why}${s.href ? ` (${s.href})` : ""}`).join("\n")}
+${STEPS.map((s, i) => `${i + 1}. ${s.title}: ${s.why}${s.href ? ` (${s.href})` : ""}`).join("\n")}
 
 A prayer someone can pray, in plain words:
 
@@ -189,8 +189,8 @@ ${QUESTIONS.map((item) => `#### ${item.q}\n\n${item.a}`).join("\n\n")}
 - Festival guide: ${SITE.url}/jesus-festival-hamilton
 - September 1 Saturday hours and stage schedule update: ${SITE.url}/blog/jesus-festival-saturday-extended-updated-schedule-2026
 - Festival Weekend Command Center: ${SITE.url}/festival-weekend
-- Before You Go Festival Go Bag: ${SITE.url}/before-you-go — live forecast, final packing, current arrival disruption, meeting landmark, personal lineup and verified offline save in one five-minute flow
-- Festival Day-Of Mode: ${SITE.url}/day-of — a one-screen Hamilton-time view of what is on now, what comes next, the saved meeting area, directions, map, help points and offline essentials
+- Before You Go Festival Go Bag: ${SITE.url}/before-you-go: live forecast, final packing, current arrival disruption, meeting landmark, personal lineup and verified offline save in one five-minute flow
+- Festival Day-Of Mode: ${SITE.url}/day-of: a one-screen Hamilton-time view of what is on now, what comes next, the saved meeting area, directions, map, help points and offline essentials
 - Personalized visit planner: ${SITE.url}/jesus-festival-hamilton#build-my-plan
 - Personalized confirmed-lineup matcher: ${SITE.url}/find-your-moments
 - Current Gage Park arrival and leave-by planner: ${SITE.url}/getting-to-gage-park

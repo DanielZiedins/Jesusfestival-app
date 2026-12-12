@@ -146,7 +146,7 @@ export default function PrayerWallScreen() {
     setBusy(true);
     const res = await prayerAdd(me.name, me.church, body, kind);
     setBusy(false);
-    if (!res.ok || !res.prayer) return setErr(res.error || "Couldn't post — try again.");
+    if (!res.ok || !res.prayer) return setErr(res.error || "Couldn't post: try again.");
     haptic(16);
     setPrayers((prev) => [res.prayer!, ...prev]);
     setMine((prev) => new Set(prev).add(res.prayer!.id));
@@ -179,7 +179,7 @@ export default function PrayerWallScreen() {
 
   async function share(p: Prayer) {
     const verb = p.answered ? "See how God answered a prayer" : "Pray with us";
-    const msg = `${verb}: “${p.body}” — join the Jesus Festival Prayer Wall 🙏`;
+    const msg = `${verb}: “${p.body}”: join the Jesus Festival Prayer Wall 🙏`;
     try {
       if (navigator.share) return void (await navigator.share({ title: "Jesus Festival Prayer Wall", text: msg, url: "https://www.jesusfestival.app" }));
       await navigator.clipboard.writeText(`${msg} https://www.jesusfestival.app`);
@@ -252,7 +252,7 @@ export default function PrayerWallScreen() {
             >
               {totalLifted.toLocaleString()}
             </motion.p>
-            <p className="mt-2 text-[11px] italic text-white/55">&ldquo;The prayer of a righteous person has great power.&rdquo; — James 5:16</p>
+            <p className="mt-2 text-[11px] italic text-white/55">&ldquo;The prayer of a righteous person has great power.&rdquo; (James 5:16)</p>
           </div>
 
           <Link href="/blog/how-to-pray-when-you-dont-know-what-to-say" className="mt-3 inline-block text-[12px] font-semibold text-white/65 underline decoration-white/25 underline-offset-2 hover:text-gold-400">
@@ -361,7 +361,7 @@ export default function PrayerWallScreen() {
             <button onClick={loadPrayers} className="mt-3 rounded-xl bg-white/10 px-5 py-2.5 text-sm font-bold text-white active:scale-95">Try again</button>
           </div>
         )}
-        {visible.length === 0 && loaded && !loadError && <p className="py-10 text-center text-sm text-white/55">Nothing here yet — be the first to lift one up. 💛</p>}
+        {visible.length === 0 && loaded && !loadError && <p className="py-10 text-center text-sm text-white/55">Nothing here yet: be the first to lift one up. 💛</p>}
       </div>
 
       {/* ===== Amen footer ===== */}
@@ -549,7 +549,7 @@ function PrayerJourney({
                   </span>
                   <p className="mx-auto mt-4 max-w-md font-display text-2xl font-bold leading-snug text-white">{p.body}</p>
                   <p className="mt-3 text-[13px] text-white/50">
-                    — {p.name || "Someone"}
+                    :{p.name || "Someone"}
                     {p.church ? ` · ${p.church}` : ""}
                   </p>
                 </div>
@@ -569,7 +569,7 @@ function PrayerJourney({
               {queue.length === 0 ? "Every prayer is lifted 💛" : `You lifted up ${lifted} ${lifted === 1 ? "person" : "people"}!`}
             </h3>
             <p className="mt-2 max-w-xs text-sm text-white/70">Heaven heard every one. Thank you for standing with your city in prayer.</p>
-            <p className="mt-4 max-w-xs text-[13px] italic text-white/60">&ldquo;How good and pleasant it is when God&apos;s people live together in unity!&rdquo; — Psalm 133:1</p>
+            <p className="mt-4 max-w-xs text-[13px] italic text-white/60">&ldquo;How good and pleasant it is when God&apos;s people live together in unity!&rdquo; (Psalm 133:1)</p>
             <button onClick={onClose} className="mt-8 rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 px-8 py-3.5 font-extrabold text-navy-950 shadow-glow active:scale-95">
               Amen 🙏
             </button>

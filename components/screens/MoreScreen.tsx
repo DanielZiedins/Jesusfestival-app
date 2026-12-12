@@ -44,10 +44,10 @@ import type { ShopData } from "@/lib/shop";
 type View = "hub" | MoreView;
 
 const CARDS: { id: View; title: string; sub: string; Icon: React.ComponentType<{ width?: number; height?: number }>; emoji: string }[] = [
-  { id: "photos", title: "Photo Wall", sub: "Real moments from the community — share yours", Icon: Camera, emoji: "📸" },
-  { id: "shop", title: "Festival Shop", sub: "Official apparel — wear the message", Icon: Sparkle, emoji: "🛍️" },
+  { id: "photos", title: "Photo Wall", sub: "Real moments from the community: share yours", Icon: Camera, emoji: "📸" },
+  { id: "shop", title: "Festival Shop", sub: "Official apparel: wear the message", Icon: Sparkle, emoji: "🛍️" },
   { id: "connect", title: "Connect", sub: "See where the movement is spreading & get involved", Icon: BellIcon, emoji: "🌍" },
-  { id: "movement", title: "The Movement", sub: "More than a festival — a movement that remains", Icon: FlameIcon, emoji: "🔥" },
+  { id: "movement", title: "The Movement", sub: "More than a festival: a movement that remains", Icon: FlameIcon, emoji: "🔥" },
   { id: "discipleship", title: "Discipleship & Partners", sub: "Keep the fire burning · churches & ministries", Icon: Users, emoji: "🤝" },
   { id: "give", title: "Give / Donate", sub: "Sow into good ground · tax receipt provided", Icon: Heart, emoji: "❤️" },
   { id: "map", title: "Festival Map", sub: "Getting to Gage Park & finding your way", Icon: MapIcon, emoji: "🗺️" },
@@ -113,8 +113,8 @@ export default function MoreScreen({
                   </span>
                   <span className="block font-display text-xl font-extrabold text-white">I said yes to Jesus</span>
                   <span className="block text-xs leading-snug text-white/70">
-                    What just happened, and the first steps — no sign-up, no email
-                  </span>
+                    What just happened, and the first steps: no sign-up, no email
+ </span>
                 </span>
                 <ArrowRight width={18} height={18} className="relative shrink-0 text-gold-400 transition group-hover:translate-x-0.5" />
               </button>
@@ -150,7 +150,7 @@ export default function MoreScreen({
                 <span className="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-emerald-500/25 to-gold/20 text-3xl">🙌</span>
                 <span className="relative min-w-0 flex-1">
                   <span className="block font-display text-xl font-extrabold text-white">Volunteer Family</span>
-                  <span className="block text-xs text-white/65">Thank you—you helped make Jesus Festival 2026 happen. We love you guys!</span>
+                  <span className="block text-xs text-white/65">Thank you: you helped make Jesus Festival 2026 happen. We love you guys!</span>
                 </span>
                 <ArrowRight width={18} height={18} className="relative shrink-0 text-emerald-300 transition group-hover:translate-x-0.5" />
               </button>

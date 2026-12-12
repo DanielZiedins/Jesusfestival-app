@@ -10,9 +10,9 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "/",
-    title: "Jesus Festival 2026: Thank You, Hamilton—All Glory to God",
+    title: "Jesus Festival 2026: Thank You, Hamilton: All Glory to God",
     description: SITE.description,
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Jesus Festival 2026 — All glory to God" }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Jesus Festival 2026: All glory to God" }],
   },
   twitter: {
     card: "summary_large_image",

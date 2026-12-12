@@ -84,8 +84,8 @@ export default function DiscipleshipScreen() {
         <Eyebrow>Better together</Eyebrow>
         <h2 className="mt-2 font-display text-2xl font-bold text-white">Our Partners in the City</h2>
         <p className="mx-auto mt-2 max-w-xs text-sm text-white/60">
-          Churches & ministries graciously walking this out with us — plug in and stay connected.
-        </p>
+          Churches & ministries graciously walking this out with us: plug in and stay connected.
+ </p>
       </Reveal>
 
       <div className="space-y-6 pb-4">

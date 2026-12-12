@@ -34,7 +34,7 @@ export const PARK_PINS: Pin[] = [
   {
     id: "stage",
     name: "Main Stage",
-    note: "The George R. Robinson Bandshell — worship, testimonies and the Gospel. Everything on the schedule happens here.",
+    note: "The George R. Robinson Bandshell: worship, testimonies and the Gospel. Everything on the schedule happens here.",
     emoji: "🎤",
     x: 50,
     y: 33,
@@ -43,7 +43,7 @@ export const PARK_PINS: Pin[] = [
   {
     id: "lawn",
     name: "The Great Lawn",
-    note: "The open grass in front of the bandshell. This is where you set your chair or blanket down — it fills from the front, so come early.",
+    note: "The open grass in front of the bandshell. This is where you set your chair or blanket down: it fills from the front, so come early.",
     emoji: "🪑",
     x: 50,
     y: 47,
@@ -53,7 +53,7 @@ export const PARK_PINS: Pin[] = [
   {
     id: "prayer",
     name: "Prayer Tent",
-    note: "Someone is here to pray with you all day — for healing, for family, for whatever you're carrying. No appointment, no cost, no judgement.",
+    note: "Someone is here to pray with you all day: for healing, for family, for whatever you're carrying. No appointment, no cost, no judgement.",
     emoji: "🙏",
     x: 33,
     y: 36,
@@ -63,7 +63,7 @@ export const PARK_PINS: Pin[] = [
   {
     id: "baptism",
     name: "Baptisms",
-    note: "New life celebrated publicly. Said yes to Jesus today? Come here — the team will walk you through it.",
+    note: "New life celebrated publicly. Said yes to Jesus today? Come here: the team will walk you through it.",
     emoji: "💧",
     x: 68,
     y: 43,
@@ -73,7 +73,7 @@ export const PARK_PINS: Pin[] = [
   {
     id: "food",
     name: "Food Trucks",
-    note: "Meals, snacks, coffee and cold drinks along the main path. Bring cash as a backup — card machines and park signal don't always agree.",
+    note: "Meals, snacks, coffee and cold drinks along the main path. Bring cash as a backup: card machines and park signal don't always agree.",
     emoji: "🌮",
     x: 37,
     y: 66,
@@ -83,7 +83,7 @@ export const PARK_PINS: Pin[] = [
   {
     id: "vendors",
     name: "Vendor Village",
-    note: "Christian businesses, churches and ministries. Say hello — many of them are the reason this weekend is free.",
+    note: "Christian businesses, churches and ministries. Say hello: many of them are the reason this weekend is free.",
     emoji: "🛍️",
     x: 62,
     y: 60,
@@ -103,7 +103,7 @@ export const PARK_PINS: Pin[] = [
   {
     id: "info",
     name: "Info & Lost Child Point",
-    note: "Start here. Lost person, lost phone, lost child, questions, volunteers — this is the meeting point the whole team works from.",
+    note: "Start here. Lost person, lost phone, lost child, questions, volunteers: this is the meeting point the whole team works from.",
     emoji: "ℹ️",
     x: 47,
     y: 74,
@@ -134,7 +134,7 @@ export const PARK_PINS: Pin[] = [
   {
     id: "gardens",
     name: "Rose Gardens & Greenhouse",
-    note: "The Memorial Rose Gardens and Tropical Greenhouse in the heart of the park — worth the walk, and shady.",
+    note: "The Memorial Rose Gardens and Tropical Greenhouse in the heart of the park: worth the walk, and shady.",
     emoji: "🌹",
     x: 66,
     y: 30,
@@ -143,7 +143,7 @@ export const PARK_PINS: Pin[] = [
   {
     id: "splash",
     name: "Spray Pad & Playground",
-    note: "The city spray pad and play structure. Free, and a very good idea on a hot Saturday — bring a towel.",
+    note: "The city spray pad and play structure. Free, and a very good idea on a hot Saturday: bring a towel.",
     emoji: "💦",
     x: 27,
     y: 45,
@@ -170,7 +170,7 @@ export const PARK_PINS: Pin[] = [
   {
     id: "courts",
     name: "Tennis & Lawn Bowling",
-    note: "Rosedale Tennis Club and Roselawn Lawn Bowling off Lawrence Road — club grounds, not festival space.",
+    note: "Rosedale Tennis Club and Roselawn Lawn Bowling off Lawrence Road: club grounds, not festival space.",
     emoji: "🎾",
     x: 30,
     y: 15,
@@ -190,7 +190,7 @@ export const PARK_PINS: Pin[] = [
   {
     id: "entrance-main",
     name: "Main Entrance",
-    note: "Gage Avenue at Main Street East — the formal entrance, with a paved fountain walk into the park. Confirm any essential event-day accessible drop-off or viewing detail before travelling.",
+    note: "Gage Avenue at Main Street East: the formal entrance, with a paved fountain walk into the park. Confirm any essential event-day accessible drop-off or viewing detail before travelling.",
     emoji: "🚶",
     x: 25,
     y: 88,

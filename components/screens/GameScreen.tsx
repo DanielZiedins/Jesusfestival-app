@@ -72,7 +72,7 @@ const CAPTAIN_LINES = [
   "No mission is too small when it's done with love.",
   "Invite someone to church and help them find a family that cares.",
   "Great job! God's Word is getting stronger in your heart!",
-  "Remember — real goodness comes from following Jesus. 🙌",
+  "Remember: real goodness comes from following Jesus. 🙌",
 ];
 
 const addArr = (arr: string[], v: string) => (arr.includes(v) ? arr : [...arr, v]);
@@ -228,7 +228,7 @@ export default function GameScreen() {
       setCelebrate({ label: top.label, verse: top.verse });
     } else if (newLevel > prevLevel) {
       haptic([60, 40, 60]);
-      setCelebrate({ label: `Captain Goodness reached Level ${newLevel}! 🦸`, subtitle: "The whole community leveled him up — his light shines brighter!" });
+      setCelebrate({ label: `Captain Goodness reached Level ${newLevel}! 🦸`, subtitle: "The whole community leveled him up: his light shines brighter!" });
     }
   }
 
@@ -256,7 +256,7 @@ export default function GameScreen() {
     persist(next);
     setBests(setGameBest(game.id, stars));
     react("celebrate");
-    say(stars === 3 ? "Three stars — flawless! ⭐ The city shines brighter!" : fruitId ? "The fruit of the Spirit grows in you! 🌿" : "You brought more light to the city! ✨");
+    say(stars === 3 ? "Three stars: flawless! ⭐ The city shines brighter!" : fruitId ? "The fruit of the Spirit grows in you! 🌿" : "You brought more light to the city! ✨");
     community(total, 0, fruitId ?? "goodness");
     setGameCtx(null);
   }
@@ -277,7 +277,7 @@ export default function GameScreen() {
     haptic(16);
     persist({ ...state, points: state.points + q.points, badges: addArr(state.badges, badge) });
     react("celebrate");
-    say("You know your Bible — amazing! 📖🎉");
+    say("You know your Bible: amazing! 📖🎉");
     community(q.points, 0, "faithfulness");
     setQuizOpen(null);
   }
@@ -291,7 +291,7 @@ export default function GameScreen() {
     const newCount = await doDaily();
     dailyBusy.current = false;
     if (newCount == null) {
-      say("Hmm — I couldn't reach the city. Check your connection and try again! 📶");
+      say("Hmm: I couldn't reach the city. Check your connection and try again! 📶");
       return;
     }
     haptic(18);
@@ -304,7 +304,7 @@ export default function GameScreen() {
     }
     setDaily(newCount);
     react("celebrate");
-    say("Thank you for doing today's mission — the whole city moves forward! 🌇");
+    say("Thank you for doing today's mission: the whole city moves forward! 🌇");
     community(120, 1, dm.fruit);
     spotlightPost(dm.text.toLowerCase());
     if (prevDaily < DAILY_GOAL && newCount >= DAILY_GOAL) {
@@ -416,20 +416,20 @@ export default function GameScreen() {
           <p className="mt-3 text-xs text-white/60">
             {nextMilestone ? <>Next unlock: <span className="text-white/85">{nextMilestone.label}</span> at {nextMilestone.pct}%</> : <>The whole city is revived! 🎉</>}
           </p>
-          {city && <p className="mt-1 text-[11px] text-gold-400">🙌 {city.missions.toLocaleString()} Kingdom acts by the community — you have a part to play!</p>}
+          {city && <p className="mt-1 text-[11px] text-gold-400">🙌 {city.missions.toLocaleString()} Kingdom acts by the community: you have a part to play!</p>}
         </div>
 
         {/* What we unlock together */}
         <div className="relative mt-3">
-          <p className="mb-2 text-center text-[11px] font-bold uppercase tracking-[0.2em] text-white/55">The journey ahead — unlocked together</p>
+          <p className="mb-2 text-center text-[11px] font-bold uppercase tracking-[0.2em] text-white/55">The journey ahead: unlocked together</p>
           <MilestoneJourney pct={pct} />
         </div>
 
         <div className="relative mt-4">
           <CityScene pct={pct} />
           <p className="mt-2 px-2 text-center text-[12px] leading-relaxed text-white/55">
-            This is <span className="font-semibold text-white/80">Hamilton</span>. Every act of love turns the lights on, grows the gardens, and lifts the cross higher — until the whole city shines. 🌆
-          </p>
+            This is <span className="font-semibold text-white/80">Hamilton</span>. Every act of love turns the lights on, grows the gardens, and lifts the cross higher: until the whole city shines. 🌆
+ </p>
         </div>
 
         {/* Community heartbeat — live proof we're moving together */}
@@ -447,7 +447,7 @@ export default function GameScreen() {
 
       {/* Captain Goodness — community level */}
       <Reveal className="mt-8">
-        <SectionIntro emoji="🦸" title="Meet Captain Goodness" text="Your cheerful guide! The whole community levels him up — every good deed makes his light shine brighter." />
+        <SectionIntro emoji="🦸" title="Meet Captain Goodness" text="Your cheerful guide! The whole community levels him up: every good deed makes his light shine brighter." />
         <CaptainLevel level={cap.level} pct={cap.pct} toNext={cap.toNext} line={line} reaction={reaction} />
       </Reveal>
 
@@ -460,7 +460,7 @@ export default function GameScreen() {
 
       {/* Daily global mission */}
       <Reveal className="mt-12">
-        <SectionIntro emoji="🌟" title="Today's Global Mission" text="One simple mission for everyone, every day. Do it in real life, then tap the button — and watch the whole community's progress grow!" />
+        <SectionIntro emoji="🌟" title="Today's Global Mission" text="One simple mission for everyone, every day. Do it in real life, then tap the button, and watch the whole community's progress grow!" />
         <DailyMission mission={dm} count={daily} goal={DAILY_GOAL} done={dailyDone} onDo={doDailyMission} />
       </Reveal>
 
@@ -468,7 +468,7 @@ export default function GameScreen() {
 
       {/* Weekly Kingdom challenge */}
       <Reveal className="mt-12">
-        <SectionIntro emoji="⚔️" title="This Week's Challenge" text="Each week we face one challenge together — like Fear or Discouragement. Every mission, game, and prayer pushes it back until light wins!" />
+        <SectionIntro emoji="⚔️" title="This Week's Challenge" text="Each week we face one challenge together, like Fear or Discouragement. Every mission, game, and prayer pushes it back until light wins!" />
         <WeeklyBoss boss={bossMeta} progress={boss} goal={BOSS_GOAL} myStrikes={myStrikes} onStrike={strike} />
       </Reveal>
 
@@ -482,7 +482,7 @@ export default function GameScreen() {
       </Reveal>
 
       {/* Daily missions */}
-      <Section id="section-missions" emoji="🙌" title="Your Missions Today" text="Three simple, real-life missions — pray, encourage, invite. Do one out in the real world, then come back and tap “I did it!”">
+      <Section id="section-missions" emoji="🙌" title="Your Missions Today" text="Three simple, real-life missions: pray, encourage, invite. Do one out in the real world, then come back and tap “I did it!”">
         <div className="space-y-2.5">
           {missions.map((m) => {
             const done = state.missions.includes(missionKey(m.id));
@@ -503,10 +503,10 @@ export default function GameScreen() {
         </div>
       </Section>
 
-      <Motivate text="🔥 Every mission matters. No act of love is ever too small — keep going, hero!" />
+      <Motivate text="🔥 Every mission matters. No act of love is ever too small: keep going, hero!" />
 
       {/* Mini-games */}
-      <Section id="section-games" emoji="🎮" title="Play a Mini-Game" text="Nine quick, colorful games for all ages. Earn up to ⭐⭐⭐ for a flawless run — replay to beat your best and add extra light to the city!">
+      <Section id="section-games" emoji="🎮" title="Play a Mini-Game" text="Nine quick, colorful games for all ages. Earn up to ⭐⭐⭐ for a flawless run: replay to beat your best and add extra light to the city!">
         <div className="grid grid-cols-2 gap-3">
           {MINI_GAMES.map((g) => {
             const best = bests[g.id] ?? 0;
@@ -538,7 +538,7 @@ export default function GameScreen() {
       </Section>
 
       {/* Fruit journey */}
-      <Section emoji="🍇" title="Fruit of the Spirit Journey" text="Nine beautiful qualities from Galatians 5:22–23 — like Love, Joy & Kindness. Tap one to get a mission, a verse, and a game — and earn its badge!">
+      <Section emoji="🍇" title="Fruit of the Spirit Journey" text="Nine beautiful qualities from Galatians 5:22–23, like Love, Joy & Kindness. Tap one to get a mission, a verse, and a game, and earn its badge!">
         <div className="grid grid-cols-3 gap-2.5">
           {FRUITS.map((f) => {
             const earned = state.fruit.includes(f.id);
@@ -558,11 +558,11 @@ export default function GameScreen() {
       </Section>
 
       {/* Community fruit meters */}
-      <Section emoji="🌳" title="The City's Fruit" text="Watch the fruit of the Spirit grow across the whole city — every prayer grows Peace, every kind act grows Kindness. We grow it together!">
+      <Section emoji="🌳" title="The City's Fruit" text="Watch the fruit of the Spirit grow across the whole city: every prayer grows Peace, every kind act grows Kindness. We grow it together!">
         <FruitMeters meters={fruits} />
       </Section>
 
-      <Motivate text="🌆 “Let your light shine before others…” — Matthew 5:16. Hamilton gets brighter with every act!" />
+      <Motivate text="🌆 “Let your light shine before others…” (Matthew 5:16). Hamilton gets brighter with every act!" />
 
       {/* Verse challenges */}
       <Section id="section-verses" emoji="📖" title="Bible Verse Challenges" text={`Fun little puzzles that plant God's Word in your heart (${BIBLE_TRANSLATION}). Solve them to earn points and badges!`}>
@@ -585,12 +585,12 @@ export default function GameScreen() {
       </Section>
 
       {/* Bible quizzes */}
-      <Section emoji="🧠" title="Bible Quiz" text="Three levels of fun Bible trivia — start easy, work up to Kingdom Champion! Get all 5 right to earn big Light Points. No losing, just learning!">
+      <Section emoji="🧠" title="Bible Quiz" text="Three levels of fun Bible trivia: start easy, work up to Kingdom Champion! Get all 5 right to earn big Light Points. No losing, just learning!">
         <QuizList done={state.badges.filter((b) => b.startsWith("quiz:")).map((b) => b.slice(5))} onOpen={(q) => setQuizOpen(q)} />
       </Section>
 
       {/* Spread the word */}
-      <Section emoji="📣" title="Spread the Word" text="The easiest mission of all — share the app or the festival with your friends on social media. Every share brings more people into the light!">
+      <Section emoji="📣" title="Spread the Word" text="The easiest mission of all: share the app or the festival with your friends on social media. Every share brings more people into the light!">
         <ShareMissions
           done={state.badges.filter((b) => b.startsWith("share-"))}
           onShared={(id, points) => {
@@ -598,26 +598,26 @@ export default function GameScreen() {
             haptic(16);
             persist({ ...state, points: state.points + points, badges: addArr(state.badges, id) });
             react("celebrate");
-            say("You're spreading the light — thank you! 📣✨");
+            say("You're spreading the light: thank you! 📣✨");
             community(points, 0, "love");
           }}
         />
       </Section>
 
       {/* Church Crew */}
-      <Section emoji="⛪" title="Church Crew" text="Rally your congregation! Join your church's crew with a code — or start one and share it. Every Kingdom act you do counts for your church family too. Celebrated together, never ranked!">
+      <Section emoji="⛪" title="Church Crew" text="Rally your congregation! Join your church's crew with a code, or start one and share it. Every Kingdom act you do counts for your church family too. Celebrated together, never ranked!">
         <ChurchCrew />
       </Section>
 
-      <Section emoji="🌟" title="Kingdom Spotlight" text="A rotating celebration of real people doing real good — never a competition, just encouragement. Add your first name & church to join in!">
+      <Section emoji="🌟" title="Kingdom Spotlight" text="A rotating celebration of real people doing real good: never a competition, just encouragement. Add your first name & church to join in!">
         <KingdomSpotlight entries={spotlight} optIn={optIn} onToggleOptIn={toggleOptIn} />
       </Section>
 
-      <Motivate text="🙏 We're not building an app — we're building unity. Fix your eyes on Jesus, and let's revive this city together. All for His glory!" />
+      <Motivate text="🙏 We're not building an app: we're building unity. Fix your eyes on Jesus, and let's revive this city together. All for His glory!" />
 
       <p className="mt-8 text-center text-[11px] leading-relaxed text-white/55">
-        The city transformation is symbolic — a picture of hope. Real goodness comes from following Jesus. 💛
-      </p>
+        The city transformation is symbolic: a picture of hope. Real goodness comes from following Jesus. 💛
+ </p>
 
       {/* ===== Modals ===== */}
       <AnimatePresence>
@@ -739,8 +739,8 @@ function ShareMissions({ done, onShared }: { done: string[]; onShared: (id: stri
   const [cardBusy, setCardBusy] = useState(false);
   const items = [
     { id: "share-card", emoji: "📸", title: "Post your invite card", text: "Make your personalized “I'll be there” picture & post it.", card: true, points: 150 },
-    { id: "share-app", emoji: "📲", title: "Share the app with a friend", text: "Send JesusFestival.App to someone who'd love this.", url: "https://www.jesusfestival.app", msg: "Join me on the Jesus Festival app — we're reviving Hamilton together! 🌆", points: 100 },
-    { id: "share-site", emoji: "🌐", title: "Share JesusFestival.ca", text: "Post the festival site so your friends can discover it.", url: "https://www.jesusfestival.ca", msg: "Jesus Festival is coming to Hamilton Sept 4–5 — free festival at Gage Park! 🙌", points: 100 },
+    { id: "share-app", emoji: "📲", title: "Share the app with a friend", text: "Send JesusFestival.App to someone who'd love this.", url: "https://www.jesusfestival.app", msg: "Join me on the Jesus Festival app: we're reviving Hamilton together! 🌆", points: 100 },
+    { id: "share-site", emoji: "🌐", title: "Share JesusFestival.ca", text: "Post the festival site so your friends can discover it.", url: "https://www.jesusfestival.ca", msg: "Jesus Festival is coming to Hamilton Sept 4–5: free festival at Gage Park! 🙌", points: 100 },
   ];
 
   async function share(it: (typeof items)[number]) {
@@ -766,7 +766,7 @@ function ShareMissions({ done, onShared }: { done: string[]; onShared: (id: stri
       } else {
         await navigator.clipboard.writeText(`${it.msg} ${it.url}`);
         shared = true;
-        alert("Link copied — paste it anywhere! 📋");
+        alert("Link copied: paste it anywhere! 📋");
       }
     } catch {
       /* user cancelled the share sheet */
@@ -911,7 +911,7 @@ function VerseChallengeModal({ v, done, onComplete, onClose }: { v: VC; done: bo
               </div>
             </>
           )}
-          {wrong && <p className="mt-3 text-center text-xs font-semibold text-gold-400">Not quite — give it another try! 💛</p>}
+          {wrong && <p className="mt-3 text-center text-xs font-semibold text-gold-400">Not quite: give it another try! 💛</p>}
         </div>
       ) : (
         <div className="mt-6 flex flex-col items-center text-center">

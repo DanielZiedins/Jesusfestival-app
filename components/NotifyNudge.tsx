@@ -78,8 +78,8 @@ export default function NotifyNudge() {
                   <h3 className="font-display text-lg font-extrabold text-white">Never miss a moment</h3>
                   <p className="mt-0.5 text-[13px] leading-relaxed text-white/70">
                     Get a gentle ping for <span className="font-semibold text-white">artist reveals</span>, set times, and when the community hits a
-                    milestone together. No spam — just the good stuff.
-                  </p>
+ milestone together. No spam, just the good stuff.
+ </p>
                   {err && <p className="mt-2 text-[12px] font-medium text-rose-300">{err}</p>}
                   <div className="mt-3 flex items-center gap-2">
                     <button

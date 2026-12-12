@@ -36,10 +36,10 @@ export default function HuntSeasonNotice() {
         The 2026 hunt is complete
       </p>
       <p className="mx-auto mt-2 max-w-sm text-[13.5px] leading-relaxed text-white/70">
-        The twelve codes have come home for the year — so there&apos;s no need to go looking around
-        the park. Every lamp you lit and every badge you earned stays right here on your phone,
-        and they&apos;re still yours to share. The lights will hide again at the next festival.
-      </p>
+        The twelve codes have come home for the year, so there&apos;s no need to go looking around
+ the park. Every lamp you lit and every badge you earned stays right here on your phone,
+ and they&apos;re still yours to share. The lights will hide again at the next festival.
+ </p>
     </div>
   );
 }

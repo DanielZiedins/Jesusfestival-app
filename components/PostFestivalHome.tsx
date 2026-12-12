@@ -60,7 +60,7 @@ const NEXT_STEPS = [
   {
     eyebrow: "Anywhere in the world",
     title: "Join or start an outreach",
-    text: "Find a group—or begin one in your own city—through Love on The World.",
+    text: "Find a group, or begin one in your own city, through Love on The World.",
     href: "https://loveontheworld.com",
     label: "Love on The World",
     icon: Globe,
@@ -115,8 +115,8 @@ export default function PostFestivalHome({ go, onSearch }: Props) {
             <span className="text-gradient-gold animate-shimmer">TO GOD.</span>
           </h1>
           <p className="jf-rise mx-auto mt-5 max-w-sm text-[16px] font-medium leading-relaxed text-white/85">
-            Jesus Festival 2026 has ended—and it was absolutely amazing. Thank you to every person who prayed, served, shared and showed up.
-          </p>
+            Jesus Festival 2026 has ended, and it was absolutely amazing. Thank you to every person who prayed, served, shared and showed up.
+ </p>
 
           <div role="group" className="jf-rise mt-6 grid w-full max-w-sm grid-cols-3 gap-2" aria-label="Early Jesus Festival 2026 impact report">
             {POST_EVENT.impact.slice(0, 3).map((item) => (
@@ -175,8 +175,8 @@ export default function PostFestivalHome({ go, onSearch }: Props) {
               <span className="text-gradient-gold">Lord has done.</span>
             </h2>
             <p className="mx-auto mt-4 max-w-sm text-[14px] leading-relaxed text-white/70">
-              Testimonies are continuing to arrive. These are the early numbers reported by the Jesus Festival team so far—never a scoreboard, always people loved by God.
-            </p>
+              Testimonies are continuing to arrive. These are the early numbers reported by the Jesus Festival team so far: never a scoreboard, always people loved by God.
+ </p>
           </div>
 
           <div className="mt-7 grid grid-cols-2 gap-3">
@@ -221,7 +221,7 @@ export default function PostFestivalHome({ go, onSearch }: Props) {
       <section className="render-later mt-16 px-4">
         <Reveal className="mx-auto max-w-md text-center">
           <Eyebrow>This happened because you said yes</Eyebrow>
-          <h2 className="mt-3 font-display text-3xl font-black text-white">From the bottom of our hearts—thank you.</h2>
+          <h2 className="mt-3 font-display text-3xl font-black text-white">From the bottom of our hearts: thank you.</h2>
           <p className="mx-auto mt-3 max-w-sm text-sm leading-relaxed text-white/65">
             So many people poured in prayer, work, generosity and love long before the first person walked into Gage Park.
           </p>
@@ -251,8 +251,8 @@ export default function PostFestivalHome({ go, onSearch }: Props) {
             <p className="relative mt-4 text-[10px] font-black uppercase tracking-[0.22em] text-fuchsia-200">Photos · videos · testimonies</p>
             <h2 className="relative mt-2 font-display text-3xl font-black text-white">See what happened.</h2>
             <p className="relative mx-auto mt-3 max-w-xs text-[13px] leading-relaxed text-white/70">
-              Follow Jesus Festival as moments and testimonies from the weekend are shared—and keep supporting the artists, ministries and vendors featured there.
-            </p>
+              Follow Jesus Festival as moments and testimonies from the weekend are shared, and keep supporting the artists, ministries and vendors featured there.
+ </p>
             <div className="relative mt-5 grid grid-cols-2 gap-2.5">
               <a href={LINKS.instagram} target="_blank" rel="noopener noreferrer" className="rounded-2xl bg-gradient-to-r from-fuchsia-600 via-purple-600 to-orange-700 px-3 py-3 text-sm font-black text-white active:scale-[0.98]">
                 Instagram ↗

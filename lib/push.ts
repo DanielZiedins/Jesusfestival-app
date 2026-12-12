@@ -31,7 +31,7 @@ export async function subscribeToPush(): Promise<{ ok: boolean; error?: string }
       navigator.serviceWorker.ready,
       new Promise<null>((resolve) => setTimeout(() => resolve(null), 6000)),
     ]);
-    if (!reg) return { ok: false, error: "Notifications aren't available right now — try reloading the app." };
+    if (!reg) return { ok: false, error: "Notifications aren't available right now: try reloading the app." };
     let sub = await reg.pushManager.getSubscription();
     if (!sub) {
       sub = await reg.pushManager.subscribe({
@@ -46,7 +46,7 @@ export async function subscribeToPush(): Promise<{ ok: boolean; error?: string }
     // every subscriber's push endpoint. This route stores the subscription
     // without granting anyone read access.
     const { error } = await (await getSupabase()).rpc("push_subscribe", { p_endpoint: json.endpoint, p_sub: json });
-    if (error) return { ok: false, error: "Couldn't save your subscription — check your connection and try again." };
+    if (error) return { ok: false, error: "Couldn't save your subscription: check your connection and try again." };
     try {
       localStorage.setItem("jf-push", "1");
     } catch {

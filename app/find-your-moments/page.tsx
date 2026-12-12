@@ -10,7 +10,7 @@ const PATH = "/find-your-moments";
 export const metadata: Metadata = {
   title: "Lineup Matcher & Schedule Planner",
   description:
-    "Find your best Jesus Festival Hamilton 2026 moments by who you are coming with, what you want to experience and when you can attend—then save them to My Lineup.",
+    "Find your best Jesus Festival Hamilton 2026 moments by who you are coming with, what you want to experience and when you can attend, then save them to My Lineup.",
   alternates: { canonical: PATH },
   openGraph: {
     title: "Find Your Jesus Festival Moments",
@@ -71,13 +71,13 @@ const FAQS = [
   {
     question: "Does the lineup matcher collect personal information?",
     answer:
-      "No. Your choices and starred moments are stored on your device. A shared match link contains only the selected audience, experience type and time window—no name, email address, account or private profile.",
+      "No. Your choices and starred moments are stored on your device. A shared match link contains only the selected audience, experience type and time window: no name, email address, account or private profile.",
   },
 ] as const;
 
 const SOURCES = [
-  { name: "Jesus Festival — Official Hamilton 2026 Information and Artists", url: "https://www.jesusfestival.ca/" },
-  { name: "Jesus Festival App — Complete 2026 Schedule", url: `${SITE.url}/schedule` },
+  { name: "Jesus Festival: Official Hamilton 2026 Information and Artists", url: "https://www.jesusfestival.ca/" },
+  { name: "Jesus Festival App: Complete 2026 Schedule", url: `${SITE.url}/schedule` },
 ] as const;
 
 const ARTIST_GUIDE = [

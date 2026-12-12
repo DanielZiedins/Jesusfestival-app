@@ -7,7 +7,7 @@ import PostArt from "@/components/blog/PostArt";
 export const metadata: Metadata = {
   title: "The Jesus Festival Blog",
   description:
-    "Encouragement, practical faith and the story behind Jesus Festival Hamilton — loving your city, reaching the people closest to you, and life after yes.",
+    "Encouragement, practical faith and the story behind Jesus Festival Hamilton: loving your city, reaching the people closest to you, and life after yes.",
   alternates: { canonical: "/blog" },
   openGraph: {
     title: "The Jesus Festival Blog",

@@ -169,7 +169,7 @@ export async function shareBadge(badge: Badge, found: number): Promise<"shared" 
 
   try {
     if (navigator.canShare?.({ files: [file] })) {
-      await navigator.share({ files: [file], text, title: `${badge.name} — Jesus Festival` });
+      await navigator.share({ files: [file], text, title: `${badge.name}: Jesus Festival` });
       return "shared";
     }
   } catch {

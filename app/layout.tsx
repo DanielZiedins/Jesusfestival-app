@@ -85,9 +85,9 @@ export const metadata: Metadata = {
     locale: "en_CA",
     url: SITE.url,
     siteName: SITE.name,
-    title: "Jesus Festival 2026: Thank You, Hamilton—All Glory to God",
+    title: "Jesus Festival 2026: Thank You, Hamilton: All Glory to God",
     description: SITE.description,
-    images: [{ url: "/brand/banner.png", width: 1200, height: 600, alt: "Jesus Festival — Love God. Love People. Change the World." }],
+    images: [{ url: "/brand/banner.png", width: 1200, height: 600, alt: "Jesus Festival: Love God. Love People. Change the World." }],
   },
   twitter: {
     card: "summary_large_image",

@@ -73,7 +73,7 @@ const NEEDS: Need[] = [
     label: "Medical or medication plan",
     note: "Medication, temperature, power and breaks",
     checklist: [
-      "Carry required medication and emergency information with you—not in a parked vehicle.",
+      "Carry required medication and emergency information with you, not in a parked vehicle.",
       "Plan food, water, shade and breaks around your normal needs.",
       "Confirm any refrigeration, electrical or medical-support requirement in advance.",
     ],
@@ -188,8 +188,8 @@ export default function FestivalComfortPlan() {
           </div>
           <h2 id="comfort-plan-heading" className="mt-3 font-display text-3xl font-extrabold text-white sm:text-4xl">Build my Comfort Plan</h2>
           <p className="mt-2 max-w-2xl text-[14px] leading-relaxed text-white/70">
-            Select anything that would make the weekend easier. Nothing is sent to us or stored in an account—your choices stay on this device.
-          </p>
+            Select anything that would make the weekend easier. Nothing is sent to us or stored in an account: your choices stay on this device.
+ </p>
         </div>
       </div>
 

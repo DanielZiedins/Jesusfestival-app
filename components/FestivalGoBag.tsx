@@ -168,7 +168,7 @@ export default function FestivalGoBag() {
 
   const shareGuide = async () => {
     const data = {
-      title: "Jesus Festival — Before You Go",
+      title: "Jesus Festival: Before You Go",
       text: "Jesus Festival starts Friday at 6 PM at Gage Park! Here is the final schedule, forecast, packing, arrival and offline checklist.",
       url: `${SITE.url}/before-you-go`,
     };

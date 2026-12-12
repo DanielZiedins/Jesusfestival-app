@@ -27,7 +27,7 @@ export default function ConnectScreen() {
 
   const share = async () => {
     const data = {
-      title: "Jesus Festival — Hamilton 2026",
+      title: "Jesus Festival: Hamilton 2026",
       text: "Come celebrate what God is doing in Hamilton! Sept 4–5 at Gage Park.",
       url: SITE.url,
     };
@@ -67,8 +67,8 @@ export default function ConnectScreen() {
           <Eyebrow>One family, many places</Eyebrow>
           <h2 className="mt-2 font-display text-2xl font-bold text-white">The movement is spreading</h2>
           <p className="mx-auto mt-2 max-w-xs text-sm text-white/60">
-            Every dot is a life joining in — roughly where our community is signing up from.
-          </p>
+            Every dot is a life joining in: roughly where our community is signing up from.
+ </p>
         </Reveal>
         <Reveal className="mx-auto max-w-md">
           <div className="rounded-3xl border border-white/10 bg-gradient-to-b from-navy-900/60 to-ink/40 p-4">
@@ -83,8 +83,8 @@ export default function ConnectScreen() {
         </Reveal>
         <Reveal className="mx-auto mt-4 max-w-md">
           <p className="rounded-2xl border border-white/10 bg-white/[0.04] p-4 text-center text-[13px] leading-relaxed text-white/70">
-            There is something powerful when God&apos;s people move as <span className="font-semibold text-white">one</span>. When we lay down our differences, fix our eyes on <span className="font-semibold text-gold-400">Jesus</span>, and love our city together — heaven touches earth. You&apos;re not just a name on a list; you&apos;re part of what God is doing across this city and beyond. 🙌
-          </p>
+            There is something powerful when God&apos;s people move as <span className="font-semibold text-white">one</span>. When we lay down our differences, fix our eyes on <span className="font-semibold text-gold-400">Jesus</span>, and love our city together: heaven touches earth. You&apos;re not just a name on a list; you&apos;re part of what God is doing across this city and beyond. 🙌
+ </p>
         </Reveal>
       </section>
 

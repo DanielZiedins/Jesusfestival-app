@@ -131,7 +131,7 @@ export default function KingdomSpotlight({
           </div>
         )}
       </div>
-      <p className="text-center text-[10px] text-white/50">No rankings, no competition — just celebrating what God is doing through His people. 🙌</p>
+      <p className="text-center text-[10px] text-white/50">No rankings, no competition, just celebrating what God is doing through His people. 🙌</p>
     </div>
   );
 }

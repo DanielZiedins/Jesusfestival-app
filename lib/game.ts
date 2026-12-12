@@ -144,7 +144,7 @@ export const QUIZZES: Quiz[] = [
     level: "Challenge",
     emoji: "🌳",
     title: "Kingdom Champion",
-    blurb: "The big one — can you get all 5?",
+    blurb: "The big one: can you get all 5?",
     points: 200,
     questions: [
       { q: "On which road did Saul meet Jesus?", options: ["Road to Emmaus", "Road to Damascus", "Road to Jericho"], answer: 1 },
@@ -162,8 +162,8 @@ export type MiniGame = { id: string; name: string; blurb: string; emoji: string;
 export const MINI_GAMES: MiniGame[] = [
   { id: "light", name: "Light the City", emoji: "💡", blurb: "Tap the dark windows to bring the whole skyline to life.", points: 80 },
   { id: "plant", name: "Plant Hope", emoji: "🌱", blurb: "Tap the soil to plant trees and flowers across the park.", points: 80 },
-  { id: "fruit", name: "Catch the Fruit", emoji: "🍎", blurb: "Catch the fruit of the Spirit — dodge the distractions!", points: 90 },
-  { id: "rhythm", name: "Worship Rhythm", emoji: "🎵", blurb: "Tap the notes as they reach the glow — feel the beat of worship!", points: 90 },
+  { id: "fruit", name: "Catch the Fruit", emoji: "🍎", blurb: "Catch the fruit of the Spirit: dodge the distractions!", points: 90 },
+  { id: "rhythm", name: "Worship Rhythm", emoji: "🎵", blurb: "Tap the notes as they reach the glow: feel the beat of worship!", points: 90 },
   { id: "river", name: "River of Life", emoji: "💧", blurb: "Clear the rocks so bright water can flow through the city.", points: 80 },
   { id: "build", name: "Build the Church", emoji: "🏗️", blurb: "Stack the pieces in the right order and raise the cross!", points: 90 },
   { id: "encourage", name: "Encourage the Crowd", emoji: "💛", blurb: "Tap someone who looks discouraged and send them hope.", points: 80 },
@@ -494,11 +494,11 @@ export function leaveCrew() {
 export async function crewCreate(church: string): Promise<{ ok: boolean; crew?: Crew; error?: string }> {
   try {
     const { data, error } = await (await getSupabase()).rpc("crew_create", { p_church: church });
-    if (error || !data?.ok) return { ok: false, error: data?.error || "Couldn't create the crew — try again." };
+    if (error || !data?.ok) return { ok: false, error: data?.error || "Couldn't create the crew: try again." };
     saveCrew(data.code, data.church);
     return { ok: true, crew: { code: data.code, church: data.church, members: 1, acts: 0 } };
   } catch {
-    return { ok: false, error: "Couldn't create the crew — check your connection." };
+    return { ok: false, error: "Couldn't create the crew: check your connection." };
   }
 }
 
@@ -509,7 +509,7 @@ export async function crewJoin(code: string): Promise<{ ok: boolean; crew?: Crew
     saveCrew(data.code, data.church);
     return { ok: true, crew: { code: data.code, church: data.church, members: Number(data.members), acts: Number(data.acts) } };
   } catch {
-    return { ok: false, error: "Couldn't join — check your connection." };
+    return { ok: false, error: "Couldn't join: check your connection." };
   }
 }
 
@@ -602,14 +602,14 @@ function getPrayerToken(id: string): string | null {
 export async function prayerAdd(name: string | null, church: string | null, body: string, kind: "prayer" | "praise"): Promise<{ ok: boolean; prayer?: Prayer; error?: string }> {
   try {
     const { data, error } = await (await getSupabase()).rpc("prayer_add", { p_name: name, p_church: church, p_body: body, p_kind: kind });
-    if (error || !data?.ok) return { ok: false, error: data?.error || "Couldn't post right now — try again." };
+    if (error || !data?.ok) return { ok: false, error: data?.error || "Couldn't post right now: try again." };
     markMyPrayer(data.id);
     if (data.token) savePrayerToken(data.id, data.token);
     const prayer = { ...data } as Prayer & { token?: string };
     delete prayer.token;
     return { ok: true, prayer: { ...prayer, answered: Boolean(data.answered) } as Prayer };
   } catch {
-    return { ok: false, error: "Couldn't post — check your connection." };
+    return { ok: false, error: "Couldn't post: check your connection." };
   }
 }
 

@@ -246,16 +246,16 @@ export default function HomeScreen({
                 What a weekend. Now it begins.
               </h2>
               <p className="mx-auto mt-2 max-w-xs text-[13.5px] leading-relaxed text-white/70">
-                The festival is over — the movement isn&apos;t. If something happened in you at
-                Gage Park, don&apos;t let it stay at Gage Park.
-              </p>
+                The festival is over: the movement isn&apos;t. If something happened in you at
+ Gage Park, don&apos;t let it stay at Gage Park.
+ </p>
               <div className="mt-5 grid gap-2.5">
                 <button
                   onClick={() => go("more", "yes")}
                   className="flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 py-3 font-display text-sm font-bold text-navy-950 shadow-glow active:scale-95"
                 >
-                  🕊️ I said yes — what now?
-                </button>
+                  🕊️ I said yes: what now?
+ </button>
                 <div className="grid grid-cols-2 gap-2.5">
                   <button
                     onClick={() => go("more", "photos")}
@@ -344,7 +344,7 @@ export default function HomeScreen({
               <h2 className="truncate font-display text-xl font-extrabold text-white">
                 {firstName ? `Welcome back, ${firstName}! 👋` : "Jump right in 👇"}
               </h2>
-              <p className="mt-0.5 text-[13px] text-white/55">The city&apos;s coming alive — here&apos;s your next step.</p>
+              <p className="mt-0.5 text-[13px] text-white/55">The city&apos;s coming alive: here&apos;s your next step.</p>
             </div>
             {streak > 0 && (
               <span className="shrink-0 rounded-full border border-gold/30 bg-gold/10 px-3 py-1.5 text-[12px] font-bold text-gold-400">
@@ -524,14 +524,14 @@ export default function HomeScreen({
           <div className="mt-3 text-center">
             <button
               onClick={async () => {
-                const text = `"${verseOfDay.text}" — ${verseOfDay.ref}\n\nShared from the Jesus Festival app 💛 https://www.jesusfestival.app`;
+                const text = `"${verseOfDay.text}": ${verseOfDay.ref}\n\nShared from the Jesus Festival app 💛 https://www.jesusfestival.app`;
                 try {
                   if (navigator.share) {
                     await navigator.share({ text, title: verseOfDay.ref });
                     setVerseNote("Shared 🎉");
                   } else {
                     await navigator.clipboard.writeText(text);
-                    setVerseNote("Copied — send it to someone 💛");
+                    setVerseNote("Copied: send it to someone 💛");
                   }
                 } catch {
                   /* cancelled share sheet — stay quiet */
@@ -610,7 +610,7 @@ export default function HomeScreen({
                 both days
               </h3>
               <p className="relative mx-auto mt-2 max-w-xs text-[13px] leading-relaxed text-white/70">
-                Friday worship with Bethel Gospel Tabernacle, then a full Saturday of worship sets, testimonies & the Gospel — hosted by {SCHEDULE.hosts}.
+                Friday worship with Bethel Gospel Tabernacle, then a full Saturday of worship sets, testimonies & the Gospel: hosted by {SCHEDULE.hosts}.
               </p>
               <span className="relative mt-4 inline-flex items-center gap-1.5 rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 px-5 py-2.5 text-[13px] font-extrabold text-navy-950 shadow-glow transition group-active:scale-95">
                 See the schedule <ArrowRight width={14} height={14} />
@@ -645,8 +645,8 @@ export default function HomeScreen({
             <span className="min-w-0 flex-1">
               <span className="block font-display text-base font-bold text-white">The Festival Shop is open!</span>
               <span className="mt-0.5 block text-[13px] leading-snug text-white/60">
-                Official Jesus Festival tees &amp; Kingdom apparel — wear the message.
-              </span>
+                Official Jesus Festival tees &amp; Kingdom apparel: wear the message.
+ </span>
             </span>
             <ArrowRight width={18} height={18} className="shrink-0 text-gold-400" />
           </button>
@@ -694,9 +694,8 @@ export default function HomeScreen({
               Said yes to Jesus?
             </h3>
             <p className="relative mt-1.5 max-w-xs text-sm leading-relaxed text-white/75">
-              Or thinking about it? Here&apos;s what actually happened, the prayer, and seven first steps —
-              with no sign-up, no email, and nobody chasing you.
-            </p>
+              Or thinking about it? Here&apos;s what actually happened, the prayer, and seven first steps: with no sign-up, no email, and nobody chasing you.
+ </p>
             <span className="relative mt-4 inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 px-5 py-2.5 text-[13px] font-extrabold text-navy-950 shadow-glow group-active:scale-95">
               Start here <ArrowRight width={14} height={14} />
             </span>
@@ -894,8 +893,8 @@ export default function HomeScreen({
             &ldquo;Oh give thanks to the Lord, for He is good, for His steadfast love endures forever.&rdquo;
           </p>
           <p className="mt-2 text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">
-            — Psalm 107:1
-          </p>
+            Psalm 107:1
+ </p>
         </Reveal>
       </section>
     </div>

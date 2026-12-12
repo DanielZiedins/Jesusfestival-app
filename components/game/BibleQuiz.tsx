@@ -117,7 +117,7 @@ export function QuizModal({ quiz, done, onComplete, onClose }: { quiz: Quiz; don
                         >
                           {opt}
                           {isPick && right && " ✅"}
-                          {isPick && !right && " — try again! 💛"}
+                          {isPick && !right && ": try again! 💛"}
                         </button>
                       );
                     })}
@@ -129,8 +129,8 @@ export function QuizModal({ quiz, done, onComplete, onClose }: { quiz: Quiz; don
               <CaptainGoodness size={104} reaction="celebrate" />
               <h3 className="mt-2 font-display text-2xl font-extrabold text-white">All 5 correct! 🎉</h3>
               <p className="mt-1 max-w-xs text-sm text-white/70">
-                &ldquo;Your word is a lamp for my feet, a light on my path.&rdquo; — Psalm 119:105
-              </p>
+                &ldquo;Your word is a lamp for my feet, a light on my path.&rdquo; (Psalm 119:105)
+ </p>
               {!done ? (
                 <button onClick={claim} disabled={claimed} className="mt-6 rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 px-7 py-3.5 font-extrabold text-navy-950 shadow-glow active:scale-95 disabled:opacity-60">
                   {claimed ? "Claimed! ✨" : `Claim +${quiz.points} Light Points`}

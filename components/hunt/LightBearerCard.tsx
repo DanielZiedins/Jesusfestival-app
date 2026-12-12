@@ -144,11 +144,11 @@ export async function shareLightBearerCard(): Promise<"shared" | "downloaded" | 
 
   const file = new File([blob], "jesus-festival-light-bearer.png", { type: "image/png" });
   const text =
-    `I found all ${STATIONS.length} lights at Jesus Festival 🏆✨ Let your light shine before others. — Matthew 5:16  https://www.jesusfestival.app/hunt`;
+    `I found all ${STATIONS.length} lights at Jesus Festival 🏆✨ Let your light shine before others.Matthew 5:16 https://www.jesusfestival.app/hunt`;
 
   try {
     if (navigator.canShare?.({ files: [file] })) {
-      await navigator.share({ files: [file], text, title: "Light Bearer — Jesus Festival" });
+      await navigator.share({ files: [file], text, title: "Light Bearer: Jesus Festival" });
       return "shared";
     }
   } catch {

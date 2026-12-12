@@ -70,9 +70,9 @@ const FAQS = [
 ] as const;
 
 const SOURCES = [
-  { name: "Jesus Festival — Official Hamilton 2026 Information", url: "https://www.jesusfestival.ca/" },
-  { name: "City of Hamilton — Gage Park Features and Services", url: "https://www.hamilton.ca/things-do/venues-facilities-bookings/event-planning-information/event-locations" },
-  { name: "City of Hamilton — Current HSR Schedules and Detours", url: "https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/schedules-detours" },
+  { name: "Jesus Festival: Official Hamilton 2026 Information", url: "https://www.jesusfestival.ca/" },
+  { name: "City of Hamilton: Gage Park Features and Services", url: "https://www.hamilton.ca/things-do/venues-facilities-bookings/event-planning-information/event-locations" },
+  { name: "City of Hamilton: Current HSR Schedules and Detours", url: "https://www.hamilton.ca/home-neighbourhood/hsr/schedule-route-tools/schedules-detours" },
 ] as const;
 
 export default function FestivalWeekendPage() {

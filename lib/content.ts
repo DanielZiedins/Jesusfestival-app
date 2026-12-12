@@ -81,13 +81,13 @@ export const SCHEDULE = {
       theme: "Pure Worship Night",
       window: "6:00 PM – 9:00 PM",
       blurb:
-        "A focused night of worship, prayer, and hearts lifted to Jesus — led by Bethel Gospel Tabernacle. Come early to find your spot; worship begins at 6:30 PM.",
+        "A focused night of worship, prayer, and hearts lifted to Jesus: led by Bethel Gospel Tabernacle. Come early to find your spot; worship begins at 6:30 PM.",
       accent: "ember",
       comingSoon: false,
       items: [
-        { time: "6:00 PM", title: "Come Early & Find Your Spot", note: "Gates open — arrive at 6:00 PM (or earlier!) to settle in before worship", kind: "moment" },
+        { time: "6:00 PM", title: "Come Early & Find Your Spot", note: "Gates open: arrive at 6:00 PM (or earlier!) to settle in before worship", kind: "moment" },
         { time: "6:30 PM", title: "Worship with Bethel Gospel Tabernacle", note: "Our Friday headliner leads the whole city in worship as the sun sets over Gage Park.", kind: "artist", featured: true, href: "https://bethelhamilton.com/" },
-        { time: "9:00 PM", title: "Event Concludes", note: "Goodnight, Hamilton — see you tomorrow for Family Festival Day!", kind: "moment" },
+        { time: "9:00 PM", title: "Event Concludes", note: "Goodnight, Hamilton: see you tomorrow for Family Festival Day!", kind: "moment" },
       ],
     },
     {
@@ -97,38 +97,38 @@ export const SCHEDULE = {
       theme: "Family Festival Day",
       window: "10:00 AM – 7:00 PM",
       blurb:
-        "A full day for the whole family — activities from 10:00 AM, the stage from 11:00 AM, plus worship, testimonies, food trucks, bouncy castles, games and joy. Free, all ages, all day.",
+        "A full day for the whole family: activities from 10:00 AM, the stage from 11:00 AM, plus worship, testimonies, food trucks, bouncy castles, games and joy. Free, all ages, all day.",
       accent: "gold",
       comingSoon: false,
       items: [
         { time: "10:00 AM", title: "Family Festival Opens", note: "Kids Zone · food trucks · vendors · activities", kind: "moment" },
         { time: "11:00 AM", title: "Stage Welcome & Prayer", note: "Opening prayer and welcome · MCs JJ & Rachel", kind: "moment" },
         { time: "11:15 AM", title: "Terry Posthumus", note: "Singer-songwriter · worship leader · opening artist", kind: "artist", featured: true, href: "https://www.jesusfestival.ca/artists/terry-posthumus" },
-        { time: "12:30 PM", title: "I Am Second — Tanya", note: "Story from I Am Second / e3 Canada · Open Heaven sound check", kind: "speaker" },
-        { time: "12:50 PM", title: "Open Heaven — Set 1", note: "Worship", kind: "artist" },
+        { time: "12:30 PM", title: "I Am Second: Tanya", note: "Story from I Am Second / e3 Canada · Open Heaven sound check", kind: "speaker" },
+        { time: "12:50 PM", title: "Open Heaven: Set 1", note: "Worship", kind: "artist" },
         { time: "1:20 PM", title: "Pastor Joanna Adams", note: "Speaker · 20-minute message", kind: "speaker" },
         { time: "1:40 PM", title: "Shofars & Pastors on Stage", note: "20-minute moment of unity for the churches of Hamilton", kind: "moment" },
-        { time: "2:00 PM", title: "Open Heaven — Set 2", note: "Worship continues", kind: "artist" },
+        { time: "2:00 PM", title: "Open Heaven: Set 2", note: "Worship continues", kind: "artist" },
         { time: "2:20 PM", title: "Rachel Shares", note: "Story · ACTS Kingdom Sound Worship sound check", kind: "speaker" },
-        { time: "2:40 PM", title: "ACTS Kingdom Sound Worship — Set 1", note: "Worship", kind: "artist" },
+        { time: "2:40 PM", title: "ACTS Kingdom Sound Worship: Set 1", note: "Worship", kind: "artist" },
         { time: "3:10 PM", title: "Rachel Shares", note: "20-minute story", kind: "speaker" },
-        { time: "3:30 PM", title: "ACTS Kingdom Sound Worship — Set 2", note: "Worship continues", kind: "artist" },
+        { time: "3:30 PM", title: "ACTS Kingdom Sound Worship: Set 2", note: "Worship continues", kind: "artist" },
         { time: "3:50 PM", title: "Pastor Charles", note: "Bethel Gospel Tabernacle · Ant Lee Jr. sound check", kind: "speaker" },
-        { time: "4:10 PM", title: "Ant Lee Jr. — Set 1", note: "Christian hip-hop", kind: "artist" },
-        { time: "4:40 PM", title: "Ant Lee Jr. — Testimony", note: "20-minute testimony", kind: "speaker" },
-        { time: "5:00 PM", title: "Ant Lee Jr. — Set 2", note: "Christian hip-hop continues", kind: "artist" },
+        { time: "4:10 PM", title: "Ant Lee Jr.Set 1", note: "Christian hip-hop", kind: "artist" },
+        { time: "4:40 PM", title: "Ant Lee Jr.Testimony", note: "20-minute testimony", kind: "speaker" },
+        { time: "5:00 PM", title: "Ant Lee Jr.Set 2", note: "Christian hip-hop continues", kind: "artist" },
         { time: "5:20 PM", title: "Daughters of Scripture", note: "Story · Friday Night Prayer sound check", kind: "speaker" },
-        { time: "5:40 PM", title: "Friday Night Prayer — Set 1", note: "Worship", kind: "artist" },
+        { time: "5:40 PM", title: "Friday Night Prayer: Set 1", note: "Worship", kind: "artist" },
         { time: "6:10 PM", title: "Sons of Scripture", note: "20-minute message", kind: "speaker" },
-        { time: "6:30 PM", title: "Friday Night Prayer — Set 2", note: "Worship continues", kind: "artist" },
-        { time: "7:00 PM", title: "Final Prayer — Daniel & Katie", note: "Prayer, encouragement and festival close", kind: "moment" },
+        { time: "6:30 PM", title: "Friday Night Prayer: Set 2", note: "Worship continues", kind: "artist" },
+        { time: "7:00 PM", title: "Final Prayer: Daniel & Katie", note: "Prayer, encouragement and festival close", kind: "moment" },
       ],
     },
   ],
 };
 
 // Teaser shown under the Artists section on the home screen.
-export const ARTISTS_NOTE = "The full lineup is here — two days of worship, testimonies and the Gospel. See the schedule for set times!";
+export const ARTISTS_NOTE = "The full lineup is here: two days of worship, testimonies and the Gospel. See the schedule for set times!";
 
 export const EXPECT = [
   { icon: "worship", title: "Worship", text: "Thousands worshipping the King of Kings together." },
@@ -169,7 +169,7 @@ export const ARTISTS: {
     role: "Christian Hip-Hop · Speaker",
     img: IMG.antLee,
     blurb:
-      "A joyful voice of purpose for this generation — two Saturday sets plus his testimony.",
+      "A joyful voice of purpose for this generation: two Saturday sets plus his testimony.",
     href: "https://www.jesusfestival.ca/artists/ant-lee",
   },
   {
@@ -219,7 +219,7 @@ export const TIMELINE = [
   {
     year: "2027",
     title: "The next chapter",
-    text: "Dates coming soon — be the first to know.",
+    text: "Dates coming soon: be the first to know.",
     href: "/jesus-festival-2027",
   },
 ];
@@ -229,7 +229,7 @@ export const MOVEMENT = {
   line: "More than a festival. A movement that remains.",
   path: "Hamilton → Niagara → The Nations",
   body:
-    "We believe this is not just an event — it's a movement. Every gathering is a seed: planted in worship, watered through outreach, multiplied through discipleship. The festival is a launchpad, not the finish line.",
+    "We believe this is not just an event: it's a movement. Every gathering is a seed: planted in worship, watered through outreach, multiplied through discipleship. The festival is a launchpad, not the finish line.",
   pillars: [
     "Jesus at the center",
     "The Gospel made clear",
@@ -251,12 +251,12 @@ export const DISCIPLESHIP = {
   eyebrow: "After the festival",
   title: "Keep the Fire Burning",
   intro:
-    "The festival is a spark — discipleship is the fire that keeps burning. Real change doesn't happen in a weekend; it happens in relationship. Stay connected, keep worshipping, keep praying, and walk this out with others who love Jesus.",
+    "The festival is a spark: discipleship is the fire that keeps burning. Real change doesn't happen in a weekend; it happens in relationship. Stay connected, keep worshipping, keep praying, and walk this out with others who love Jesus.",
   points: [
     {
       icon: "flame",
       title: "Don't let the fire go out",
-      text: "Encounters fade fast when we walk alone. Feed the fire daily — the Word, prayer, and worship keep your heart burning.",
+      text: "Encounters fade fast when we walk alone. Feed the fire daily: the Word, prayer, and worship keep your heart burning.",
     },
     {
       icon: "community",
@@ -309,7 +309,7 @@ export const CITIES = [
 
 // Real, authentic photos from past Jesus Festivals at Gage Park.
 export const MOMENTS = [
-  { src: "/photos/moment-games.webp", caption: "Big Throw Down — games for the whole family" },
+  { src: "/photos/moment-games.webp", caption: "Big Throw Down: games for the whole family" },
   { src: "/photos/moment-community.webp", caption: "Ministries & community on the grass" },
   { src: "/photos/moment-prayer.webp", caption: "Praying for the city at the Gage Park fountain" },
 ];
@@ -323,7 +323,7 @@ export const RECAPS = [
   {
     year: "2024",
     title: "Jesus Festival 2024 Recap",
-    text: "Where it all began — the first Jesus Festival and the spark that started a movement.",
+    text: "Where it all began: the first Jesus Festival and the spark that started a movement.",
   },
 ];
 
@@ -348,7 +348,7 @@ export const DONATE = {
   title: "Give to Jesus Festival",
   href: "https://e3ministry.ca/donate/Jesus-Festival",
   intro:
-    "Every gift helps take the Gospel to the city — worship nights, outreach, baptisms, and a free festival where thousands meet Jesus. When you give, you're not just funding an event; you're sowing into a movement.",
+    "Every gift helps take the Gospel to the city: worship nights, outreach, baptisms, and a free festival where thousands meet Jesus. When you give, you're not just funding an event; you're sowing into a movement.",
   receipt: "You'll receive a charitable tax receipt for your gift through our ministry partner e3 Canada.",
   scripture: {
     text: "Whoever sows generously will also reap generously. God loves a cheerful giver.",
@@ -358,7 +358,7 @@ export const DONATE = {
     { emoji: "🎤", text: "Free worship & Gospel nights for the whole city" },
     { emoji: "💧", text: "Baptisms & new life celebrated publicly" },
     { emoji: "🤝", text: "Year-round outreach & discipleship" },
-    { emoji: "🎡", text: "A free family festival — no ticket needed" },
+    { emoji: "🎡", text: "A free family festival: no ticket needed" },
   ],
 };
 
@@ -396,7 +396,7 @@ export const KINGDOM_SITES: {
     domain: "ThyKingdom.net",
     emoji: "👑",
     tag: "The network behind it all",
-    blurb: "The home base of the whole movement — the team, the vision, and every Kingdom project under one roof.",
+    blurb: "The home base of the whole movement: the team, the vision, and every Kingdom project under one roof.",
     group: "movement",
   },
   {
@@ -423,7 +423,7 @@ export const KINGDOM_SITES: {
     domain: "LoveonTheWorld.com",
     emoji: "🌍",
     tag: "Take His love everywhere",
-    blurb: "A movement of practical love — taking the love of Jesus beyond church walls and into the whole world.",
+    blurb: "A movement of practical love: taking the love of Jesus beyond church walls and into the whole world.",
     group: "movement",
   },
   {
@@ -441,7 +441,7 @@ export const KINGDOM_SITES: {
     domain: "LoveonHamilton.com",
     emoji: "🏙️",
     tag: "Our city, loved well",
-    blurb: "The festival heart all year round — practical love poured out on Hamilton's streets and neighbourhoods.",
+    blurb: "The festival heart all year round: practical love poured out on Hamilton's streets and neighbourhoods.",
     group: "movement",
   },
   {
@@ -450,7 +450,7 @@ export const KINGDOM_SITES: {
     domain: "KingdomResponse.com",
     emoji: "🚨",
     tag: "The Church, first on the scene",
-    blurb: "Church-led disaster relief — mobilising believers to show up with help and hope when crisis hits.",
+    blurb: "Church-led disaster relief: mobilising believers to show up with help and hope when crisis hits.",
     group: "movement",
   },
   {
@@ -459,7 +459,7 @@ export const KINGDOM_SITES: {
     domain: "SeekFirst.World",
     emoji: "✨",
     tag: "The Kingdom, first",
-    blurb: "A call back to the first thing: seek first the Kingdom of God — and watch everything else fall into place.",
+    blurb: "A call back to the first thing: seek first the Kingdom of God, and watch everything else fall into place.",
     group: "movement",
   },
 
@@ -470,7 +470,7 @@ export const KINGDOM_SITES: {
     domain: "IAmReborn.net",
     emoji: "🕊️",
     tag: "Your new life starts here",
-    blurb: "Just said yes to Jesus — or thinking about it? Your next step into new life, made simple and full of hope.",
+    blurb: "Just said yes to Jesus, or thinking about it? Your next step into new life, made simple and full of hope.",
     group: "growth",
   },
   {
@@ -479,7 +479,7 @@ export const KINGDOM_SITES: {
     domain: "OikosMap.com",
     emoji: "🧭",
     tag: "Reach the people closest to you",
-    blurb: "A free tool that maps the people God has already placed around you — and helps you pray them toward Jesus.",
+    blurb: "A free tool that maps the people God has already placed around you, and helps you pray them toward Jesus.",
     group: "growth",
   },
   {
@@ -517,7 +517,7 @@ export const KINGDOM_SITES: {
     domain: "ThyKingdom.Shop",
     emoji: "🛍️",
     tag: "Wear the message",
-    blurb: "Faith-based apparel and gear — including the official Jesus Festival collection. Every order sows back into the mission.",
+    blurb: "Faith-based apparel and gear: including the official Jesus Festival collection. Every order sows back into the mission.",
     group: "business",
   },
   {
@@ -526,7 +526,7 @@ export const KINGDOM_SITES: {
     domain: "LionsDenAlliance.com",
     emoji: "🦁",
     tag: "An alliance of Kingdom businesses",
-    blurb: "Christian business owners refusing to separate Sunday from Monday — building companies that carry the Kingdom.",
+    blurb: "Christian business owners refusing to separate Sunday from Monday: building companies that carry the Kingdom.",
     group: "business",
   },
   {
@@ -535,7 +535,7 @@ export const KINGDOM_SITES: {
     domain: "TaskSimply.com",
     emoji: "✅",
     tag: "Steward your days well",
-    blurb: "Tasks, teams and budgets in one calm place — because faithfulness in the small things starts with order.",
+    blurb: "Tasks, teams and budgets in one calm place, because faithfulness in the small things starts with order.",
     group: "business",
   },
   {

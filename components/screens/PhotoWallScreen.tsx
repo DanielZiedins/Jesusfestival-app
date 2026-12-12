@@ -136,7 +136,7 @@ export default function PhotoWallScreen() {
         </div>
       ) : photos === null ? (
         <div className="py-8 text-center">
-          <p className="text-sm text-white/60">Couldn&apos;t load the wall — check your connection.</p>
+          <p className="text-sm text-white/60">Couldn&apos;t load the wall: check your connection.</p>
           <button onClick={load} className="mt-3 rounded-xl bg-white/10 px-5 py-2.5 text-sm font-bold text-white active:scale-95">
             Try again
           </button>
@@ -146,8 +146,8 @@ export default function PhotoWallScreen() {
           <Sparkle width={26} height={26} className="mx-auto text-gold-400" />
           <p className="mt-3 font-display text-lg font-bold text-white">Be the first on the wall</p>
           <p className="mx-auto mt-1 max-w-xs text-sm text-white/60">
-            Share a moment from a past festival — or your excitement for this one.
-          </p>
+            Share a moment from a past festival, or your excitement for this one.
+ </p>
         </div>
       ) : (
         <div className="mx-auto grid max-w-md grid-cols-2 gap-3">
@@ -162,7 +162,7 @@ export default function PhotoWallScreen() {
               {(p.caption || p.name) && (
                 <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/90 to-transparent p-2.5 pt-6">
                   {p.caption && <p className="line-clamp-2 text-[11.5px] font-semibold leading-snug text-white">{p.caption}</p>}
-                  {p.name && <p className="mt-0.5 text-[10px] text-white/55">— {p.name.split(/\s+/)[0]}</p>}
+                  {p.name && <p className="mt-0.5 text-[10px] text-white/55">:{p.name.split(/\s+/)[0]}</p>}
                 </div>
               )}
             </button>
@@ -183,7 +183,7 @@ export default function PhotoWallScreen() {
           <img src={photoUrl(lightbox.path)} alt={lightbox.caption ?? "Festival moment"} className="max-h-[72vh] w-full rounded-2xl object-contain" />
           <div className="mt-4 text-center">
             {lightbox.caption && <p className="text-[15px] font-semibold text-white">{lightbox.caption}</p>}
-            {lightbox.name && <p className="mt-1 text-[12px] text-white/55">— {lightbox.name.split(/\s+/)[0]}</p>}
+            {lightbox.name && <p className="mt-1 text-[12px] text-white/55">:{lightbox.name.split(/\s+/)[0]}</p>}
             <button
               ref={closeRef}
               onClick={() => setLightbox(null)}

@@ -31,7 +31,7 @@ export default function PhotoQueue({ passcode }: { passcode: string }) {
       {pending === null ? (
         <div className="h-24 animate-pulse rounded-xl bg-white/5" />
       ) : pending.length === 0 ? (
-        <p className="py-4 text-center text-sm text-white/50">Queue is clear — nothing waiting. ✅</p>
+        <p className="py-4 text-center text-sm text-white/50">Queue is clear: nothing waiting. ✅</p>
       ) : (
         <div className="space-y-3">
           {pending.map((p) => (

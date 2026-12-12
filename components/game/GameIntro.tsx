@@ -19,13 +19,13 @@ const STEPS: Step[] = [
   {
     eyebrow: "Welcome",
     title: "Revive the City",
-    body: "Hamilton has lost its color — the streets are gray and the lights are out. But that's about to change, and you're part of it. 🌇",
+    body: "Hamilton has lost its color: the streets are gray and the lights are out. But that's about to change, and you're part of it. 🌇",
     visual: "captain",
   },
   {
     eyebrow: "The purpose",
     title: "One city. All of us. Together.",
-    body: "This isn't a game you play alone. The whole community is bringing Hamilton back to life — one shared city, revived together for God's glory.",
+    body: "This isn't a game you play alone. The whole community is bringing Hamilton back to life: one shared city, revived together for God's glory.",
     visual: "city",
   },
   {
@@ -43,7 +43,7 @@ const STEPS: Step[] = [
   {
     eyebrow: "Let's begin",
     title: "For His glory 🙌",
-    body: "We're starting this journey together — right at the beginning. Let's advance God's Kingdom in our city, one act of love at a time.",
+    body: "We're starting this journey together: right at the beginning. Let's advance God's Kingdom in our city, one act of love at a time.",
     visual: "glory",
   },
 ];

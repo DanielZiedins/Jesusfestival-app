@@ -19,11 +19,11 @@ export async function generateMetadata(props: { params: Promise<{ token: string 
   // Each printed code is a one-off physical thing; keep them out of the index
   // so they never compete with /hunt itself.
   const base: Metadata = { robots: { index: false, follow: true }, alternates: { canonical: "/hunt" } };
-  if (!station) return { ...base, title: "This light has moved — Light Hunt" };
+  if (!station) return { ...base, title: "This light has moved: Light Hunt" };
   return {
     ...base,
-    title: `${station.name} — Light Hunt`,
-    description: `You found a light at Jesus Festival: ${station.name}. ${station.verse.text} — ${station.verse.ref}`,
+    title: `${station.name}: Light Hunt`,
+    description: `You found a light at Jesus Festival: ${station.name}. ${station.verse.text}: ${station.verse.ref}`,
   };
 }
 
@@ -42,9 +42,9 @@ export default async function ClaimPage(props: { params: Promise<{ token: string
           This light has moved
         </h1>
         <p className="mt-3 text-[15px] leading-relaxed text-white/65">
-          You found an older code — good eyes. The Light Hunt is still running, and there are twelve
-          lamps waiting for you. Start here and the next code you scan will count.
-        </p>
+          You found an older code: good eyes. The Light Hunt is still running, and there are twelve
+ lamps waiting for you. Start here and the next code you scan will count.
+ </p>
         <Link
           href="/hunt"
           className="mt-7 inline-flex items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-gold-400 to-gold-600 px-6 py-3.5 font-display text-[15px] font-extrabold text-navy-950 shadow-glow active:scale-95"
