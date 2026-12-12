@@ -4,6 +4,24 @@ export type BlogMeta = { slug: string; title: string; description: string; eyebr
 
 export const BLOG_META: BlogMeta[] = [
   {
+    "slug": "when-christmas-hurts",
+    "title": "When Christmas Hurts: Grief, Loneliness and Hope in December",
+    "description": "The songs say it's the most wonderful time of the year. For a lot of people it's the hardest. If that's you this December, this is for you: honest, practical, and not in a hurry to fix you.",
+    "eyebrow": "Everyday faith",
+    "emoji": "🕯️",
+    "date": "2026-12-12",
+    "readMins": 4
+  },
+  {
+    "slug": "who-is-jesus",
+    "title": "Who Is Jesus? A Plain Answer for Curious People",
+    "description": "More people have heard of Jesus than almost anyone who ever lived, yet few could say who he actually claimed to be. Here's a clear, honest answer: the history, his own words, and why it still matters.",
+    "eyebrow": "Honest questions",
+    "emoji": "✝️",
+    "date": "2026-12-12",
+    "readMins": 3
+  },
+  {
     "slug": "what-to-expect-at-a-christmas-eve-service",
     "title": "What to Expect at a Christmas Eve Service (A First-Timer's Guide)",
     "description": "Someone invited you to church on Christmas Eve and you said yes, maybe a little nervously. Here's exactly what happens, how long it takes, what to wear, and what nobody will ask you to do.",
@@ -82,7 +100,7 @@ export const BLOG_META: BlogMeta[] = [
     "eyebrow": "Everyday faith",
     "emoji": "⭐",
     "date": "2026-10-26",
-    "readMins": 3
+    "readMins": 4
   },
   {
     "slug": "how-to-help-someone-who-is-homeless",

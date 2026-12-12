@@ -45,6 +45,171 @@ export type BlogPost = {
 export const BLOG_POSTS: BlogPost[] = [
 
   {
+    slug: "when-christmas-hurts",
+    seoTitle: "When Christmas Hurts: Grief, Loneliness and Hope in December",
+    seoDescription:
+      "If this Christmas is hard because of loss, loneliness or a family that's not okay, you're not doing it wrong. Honest help for getting through, and where hope actually comes from.",
+    title: "When Christmas Hurts: Grief, Loneliness and Hope in December",
+    description:
+      "The songs say it's the most wonderful time of the year. For a lot of people it's the hardest. If that's you this December, this is for you: honest, practical, and not in a hurry to fix you.",
+    eyebrow: "Everyday faith",
+    emoji: "🕯️",
+    date: "2026-12-12",
+    readMins: 5,
+    body: [
+      { t: "p", text: "Everyone else seems to be wrapping presents and posting matching pyjama photos. You're getting through the day. Maybe someone you love won't be at the table this year. Maybe you'll be alone on the 25th. Maybe your family will all be there and that's exactly the problem. Maybe nothing specific happened and you just feel heavy." },
+      { t: "p", text: "First, the thing nobody says out loud: **you are not doing Christmas wrong.** A season built around family, joy and togetherness turns up the volume on whatever is missing. Pain in December is normal. It is not a failure of gratitude or faith." },
+
+      { t: "h2", text: "If you're grieving" },
+      { t: "p", text: "The first Christmas after a loss is often the hardest day of the whole year. So can the tenth be. Grief doesn't keep to a schedule and it doesn't care what the calendar says." },
+      {
+        t: "list",
+        items: [
+          "**Decide ahead what you'll keep and what you'll skip.** You don't owe anyone the full set of traditions this year. Keep the ones that comfort you; let the rest rest.",
+          "**Make room for the person you miss.** Light a candle for them, hang their ornament, tell a story about them at dinner. Saying their name usually helps more than avoiding it.",
+          "**Have an exit plan.** If a gathering gets to be too much, it's okay to step outside, go for a drive or leave early. Tell one person you trust so they can cover for you.",
+          "**Let people help.** When someone says \"let me know if you need anything,\" give them something real: a meal, a ride, an hour of company.",
+        ],
+      },
+      { t: "p", text: "If you're supporting someone else who is grieving, [here's what helps (and what doesn't)](https://www.jesusfestival.app/blog/what-to-say-to-someone-who-is-grieving)." },
+
+      { t: "h2", text: "If you're alone" },
+      { t: "p", text: "Being alone at Christmas can feel like proof that you don't matter. It isn't. Some practical ways to make the day lighter:" },
+      {
+        t: "list",
+        items: [
+          "**Plan the day, even loosely.** A walk in the morning, a call at noon, a film in the afternoon. An empty day is harder than a full one.",
+          "**Say yes to an invitation**, even an awkward one. If none has come, it's okay to ask a friend, a neighbour or a church: \"Do you have room for one more?\" Many people would love to be asked.",
+          "**Go to a Christmas Eve service.** You'll be surrounded by people, carols and candlelight, and nobody will ask you to do anything. [Here's what to expect](https://www.jesusfestival.app/blog/what-to-expect-at-a-christmas-eve-service).",
+          "**Serve someone.** Many churches and charities need extra hands over the holidays. Helping someone else is one of the most reliable ways out of your own head.",
+        ],
+      },
+
+      { t: "h2", text: "If your family is the hard part" },
+      { t: "p", text: "Sometimes the pain isn't who's missing, it's who's there. Old arguments, someone drinking, a relative who knows exactly which button to push. You're allowed to protect your peace: arrive late, leave early, keep the visit short, take a break outside. Being a peacemaker doesn't mean being a doormat. And if you're the only believer in the family, [this guide may help](https://www.jesusfestival.app/blog/how-to-tell-your-family-you-became-a-christian)." },
+
+      { t: "h2", text: "Christmas was never about everything being fine" },
+      { t: "p", text: "Look closely at the first Christmas and it's not a greeting card. A young couple far from home, no room anywhere, a baby laid in a feeding trough, a jealous king, a family fleeing as refugees. [The real story](https://www.jesusfestival.app/blog/the-real-christmas-story) is the story of God stepping into a world that hurts, not one that has it all together." },
+      { t: "quote", text: "The people that walked in darkness have seen a great light: they that dwell in the land of the shadow of death, upon them hath the light shined.", ref: "Isaiah 9:2 (KJV)" },
+      { t: "p", text: "That light was not for people who were doing great. It was for people in the dark. Jesus would later stand at a friend's grave and cry (John 11:35), even knowing what he was about to do. He doesn't rush your grief. He sits in it with you." },
+      { t: "quote", text: "The LORD is nigh unto them that are of a broken heart.", ref: "Psalm 34:18 (KJV)" },
+      { t: "p", text: "And the promise Christmas points to is bigger than one good day in December. It's the promise of a day when God *shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying* (Revelation 21:4). [Here's what the Bible actually says about that](https://www.jesusfestival.app/blog/what-does-the-bible-say-about-heaven)." },
+
+      { t: "h2", text: "A prayer for a hard Christmas" },
+      { t: "p", text: "If you don't know what to say to God right now, you can borrow this:" },
+      { t: "p", text: "*Jesus, this Christmas hurts. I miss what I've lost and I'm tired of pretending. You came into the dark once; please come into mine. Be close to me. Give me enough strength for today, and let me feel, even a little, that I'm not alone. Amen.*" },
+      { t: "p", text: "Short and honest is enough. [More on praying when you don't have the words](https://www.jesusfestival.app/blog/how-to-pray-when-you-dont-know-what-to-say)." },
+
+      { t: "h2", text: "If it's more than sadness" },
+      { t: "p", text: "If you're having thoughts of ending your life, or you're worried about someone who is, please reach out now. In Canada you can **call or text 9-8-8** any time, day or night, to reach the Suicide Crisis Helpline. If someone is in immediate danger, call **9-1-1**. Reaching out is not weakness. It's exactly the right thing to do." },
+      { t: "quote", text: "Come unto me, all ye that labour and are heavy laden, and I will give you rest.", ref: "Matthew 11:28 (KJV)" },
+    ],
+    faqs: [
+      {
+        question: "Why is Christmas so hard when you're grieving?",
+        answer:
+          "Christmas centres on family, traditions and togetherness, so it magnifies whoever is missing. Familiar songs, rituals and empty seats bring the loss close. This is a normal part of grief, not a sign that something is wrong with you.",
+      },
+      {
+        question: "How do I cope with being alone at Christmas?",
+        answer:
+          "Plan the day loosely so it isn't empty, say yes to invitations or ask a friend or church if they have room for one more, attend a Christmas Eve service, and consider volunteering. Serving others is one of the most reliable ways to lift loneliness.",
+      },
+      {
+        question: "What does the Bible say about grief at Christmas?",
+        answer:
+          "The first Christmas was not tidy: Jesus was born in poverty and his family soon fled as refugees. Isaiah 9:2 says the light shone on people walking in darkness, Psalm 34:18 says the Lord is near the broken-hearted, and Revelation 21:4 promises a day with no more death or sorrow.",
+      },
+      {
+        question: "Where can I get help in Canada if I'm in crisis over the holidays?",
+        answer:
+          "In Canada you can call or text 9-8-8 at any time, day or night, to reach the Suicide Crisis Helpline. If someone is in immediate danger, call 9-1-1.",
+      },
+    ],
+    sources: [{ name: "9-8-8 Suicide Crisis Helpline (Canada)", url: "https://988.ca" }],
+    related: ["LoveonHamilton.com", "IAmReborn.net", "JesusFestival.ca"],
+  },
+
+  {
+    slug: "who-is-jesus",
+    seoTitle: "Who Is Jesus? A Plain Answer for Curious People",
+    seoDescription:
+      "Who was Jesus, really? What history records, what he said about himself, why it matters, and what it would mean to follow him. A clear, honest explainer.",
+    title: "Who Is Jesus? A Plain Answer for Curious People",
+    description:
+      "More people have heard of Jesus than almost anyone who ever lived, yet few could say who he actually claimed to be. Here's a clear, honest answer: the history, his own words, and why it still matters.",
+    eyebrow: "Honest questions",
+    emoji: "✝️",
+    date: "2026-12-12",
+    readMins: 6,
+    body: [
+      { t: "p", text: "Every Christmas, millions of people sing songs about his birth. Every Easter, they hear about his death. His name is used as a swear word and as a prayer. History is dated around him. But ask most people *who Jesus is* and the answer gets vague: a good teacher, a nice man, a religious symbol." },
+      { t: "p", text: "Here's the short answer Christians give: **Jesus of Nazareth is God who became a human being, lived a perfect life, died for our sins, rose from the dead, and offers forgiveness and new life to anyone who trusts him.** Here's why they say that." },
+
+      { t: "h2", text: "What history records" },
+      { t: "p", text: "Jesus was a Jewish man from the small town of Nazareth in Galilee, born around 4 BC and crucified in Jerusalem around AD 30 to 33 under the Roman governor Pontius Pilate. That much is accepted by the overwhelming majority of historians, Christian or not." },
+      { t: "p", text: "Besides the four Gospels and Paul's letters, which were written within living memory of the events, non-Christian writers of the first and early second centuries mention him too. The Jewish historian Josephus refers to Jesus and to his brother James. The Roman historian Tacitus records that *Christus* was executed under Pilate during the reign of Tiberius and that his followers spread to Rome. Serious scholars debate many details, but not whether Jesus existed." },
+
+      { t: "h2", text: "What he said about himself" },
+      { t: "p", text: "This is where it gets uncomfortable for the \"just a good teacher\" view. Good teachers point away from themselves. Jesus kept pointing at himself:" },
+      {
+        t: "list",
+        items: [
+          "**He forgave sins** committed against other people, something the religious leaders rightly said only God can do (Mark 2:5–7).",
+          "**He claimed to be eternal:** *Before Abraham was, I am* (John 8:58), using the name God gave himself to Moses. His listeners picked up stones.",
+          "**He claimed equality with the Father:** *I and my Father are one* (John 10:30).",
+          "**He claimed to be the way to God:** *I am the way, the truth, and the life: no man cometh unto the Father, but by me* (John 14:6).",
+          "**He accepted worship** (John 20:28), which no faithful Jewish teacher would ever allow.",
+        ],
+      },
+      { t: "p", text: "C. S. Lewis famously pointed out that someone who said these things couldn't simply be a great moral teacher. Either he was badly deluded, or he was deliberately deceiving people, or he was telling the truth. A nice teacher is the one option he didn't leave us." },
+
+      { t: "h2", text: "What he did" },
+      { t: "p", text: "He healed the sick, touched lepers nobody else would touch, ate with people the religious crowd avoided, welcomed children, defended women, fed crowds, calmed a storm, and raised the dead. He was gentle with the broken and fierce with the proud. Even his enemies couldn't find a sin to charge him with, so they charged him with blasphemy: claiming to be God." },
+
+      { t: "h2", text: "Why he died" },
+      { t: "p", text: "The cross was not an accident or a tragedy that interrupted his plans. Jesus said he came *to give his life a ransom for many* (Mark 10:45). Every one of us has done wrong, and sin separates us from a holy God. On the cross, Jesus took the penalty that was ours, so that we could be forgiven and brought back to God." },
+      { t: "quote", text: "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.", ref: "John 3:16 (KJV)" },
+
+      { t: "h2", text: "Why it all depends on Easter" },
+      { t: "p", text: "Three days after he was buried, his tomb was empty and his followers, who had run away in fear, began saying they had seen him alive. Many of them were later killed rather than deny it. Christianity stands or falls on this claim; the apostle Paul said so himself (1 Corinthians 15:17). [Here's a careful look at the evidence for the resurrection](https://www.jesusfestival.app/blog/did-jesus-really-rise-from-the-dead)." },
+
+      { t: "h2", text: "Why it matters to you" },
+      { t: "p", text: "If Jesus is who he said he is, then he isn't just a figure to admire from a distance. He's someone to know. He said he came *that they might have life, and that they might have it more abundantly* (John 10:10). He invites everyone, including people who have doubts, past mistakes or no church background at all." },
+      { t: "p", text: "You don't have to figure everything out first. You can start by reading one of the Gospels for yourself; [Mark is the shortest, and here's how to start](https://www.jesusfestival.app/blog/how-to-start-reading-the-bible). You can bring your questions honestly; [doubt doesn't disqualify you](https://www.jesusfestival.app/blog/doubt-doesnt-disqualify-you). And if you're ready to trust him, [here's what that looks like, step by step](https://www.jesusfestival.app/blog/how-to-become-a-christian)." },
+      { t: "cta", eyebrow: "Ready to respond?", title: "Said yes to Jesus?", text: "Tell us. We'd love to pray for you and help you take your first steps.", href: "https://www.jesusfestival.app/i-said-yes", label: "I said yes" },
+    ],
+    faqs: [
+      {
+        question: "Who is Jesus in simple terms?",
+        answer:
+          "Christians believe Jesus of Nazareth is God who became a human being. He lived a sinless life, died on a cross to pay for the sins of the world, rose from the dead three days later, and offers forgiveness and eternal life to anyone who trusts in him.",
+      },
+      {
+        question: "Was Jesus a real historical person?",
+        answer:
+          "Yes. The overwhelming majority of historians, religious or not, accept that Jesus was a first-century Jewish teacher from Nazareth who was crucified under Pontius Pilate. Besides the New Testament, the historians Josephus and Tacitus mention him.",
+      },
+      {
+        question: "Did Jesus claim to be God?",
+        answer:
+          "Yes. He forgave sins (Mark 2:5–7), said \"Before Abraham was, I am\" (John 8:58), said \"I and my Father are one\" (John 10:30), and accepted worship (John 20:28). His opponents understood these as claims to be God, which is why they charged him with blasphemy.",
+      },
+      {
+        question: "Why did Jesus die?",
+        answer:
+          "Jesus said he came to give his life as a ransom for many (Mark 10:45). Christians believe he died in our place, taking the penalty for sin, so that anyone who trusts him can be forgiven and reconciled to God.",
+      },
+      {
+        question: "Where should I start if I want to learn about Jesus?",
+        answer:
+          "Read one of the four Gospels yourself. Mark is the shortest and can be read in an evening or two; John is written specifically so readers might believe. Bring your questions honestly, and talk with a Christian friend or a local church.",
+      },
+    ],
+    related: ["IAmReborn.net", "LoveonHamilton.com", "JesusFestival.ca"],
+  },
+
+  {
     slug: "what-to-expect-at-a-christmas-eve-service",
     seoTitle: "What to Expect at a Christmas Eve Service (First-Timer's Guide)",
     seoDescription:
@@ -441,7 +606,7 @@ export const BLOG_POSTS: BlogPost[] = [
           "**Get baptised.** It's the public yes that follows the private one. [What it involves](https://www.jesusfestival.app/blog/how-to-get-baptized).",
         ],
       },
-      { t: "p", text: "If you're not ready yet, that's alright too. Keep reading John, keep asking questions honestly ([doubt doesn't disqualify you](https://www.jesusfestival.app/blog/doubt-doesnt-disqualify-you)), and keep the door open. Jesus said, *him that cometh to me I will in no wise cast out* (John 6:37). That promise doesn't expire." },
+      { t: "p", text: "If you're not ready yet, that's alright too. Keep reading John, keep asking questions honestly ([doubt doesn't disqualify you](https://www.jesusfestival.app/blog/doubt-doesnt-disqualify-you)), and keep the door open. Jesus said, *him that cometh to me I will in no wise cast out* (John 6:37). That promise doesn't expire. And if you'd like to start further back, with who Jesus actually is, [begin here](https://www.jesusfestival.app/blog/who-is-jesus)." },
     ],
     faqs: [
       {
@@ -790,7 +955,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { t: "p", text: "If you'd like to walk through the whole story slowly this December, the [25-day Advent reading plan](https://www.jesusfestival.app/blog/advent-reading-plan) follows it from Genesis to Bethlehem, five minutes a day." },
 
       { t: "h2", text: "Why it matters" },
-      { t: "p", text: "Christmas isn't the birthday of a great teacher. It's the claim that God Himself came: *the Word was made flesh, and dwelt among us* (John 1:14). The baby was called *Emmanuel, which being interpreted is, God with us* (Matthew 1:23). He came small, poor and vulnerable, so that no one could ever say God was too far away, too clean or too important for them. And He came for a reason: the manger leads to the cross and the empty tomb. Christmas is the beginning of the rescue." },
+      { t: "p", text: "Christmas isn't the birthday of a great teacher. It's the claim that God Himself came: *the Word was made flesh, and dwelt among us* (John 1:14). The baby was called *Emmanuel, which being interpreted is, God with us* (Matthew 1:23). He came small, poor and vulnerable, so that no one could ever say God was too far away, too clean or too important for them. And He came for a reason: the manger leads to the cross and the empty tomb. Christmas is the beginning of the rescue. If you've ever wondered who that baby grew up to claim to be, [here is a plain answer to who Jesus is](https://www.jesusfestival.app/blog/who-is-jesus)." },
       { t: "p", text: "If you've never said yes to the One the shepherds ran to see, this Christmas is a good time. [Here's what happens after you do](https://www.jesusfestival.app/blog/what-happens-after-you-say-yes). And if you're a Christian looking for one person to bring to church this December, [one invitation changes everything](https://www.jesusfestival.app/blog/one-invitation-changes-everything)." },
       { t: "p", text: "And if you'd like to share this story with someone this December, here are [seven natural ways to share your faith at Christmas](https://www.jesusfestival.app/blog/how-to-share-your-faith-at-christmas)." },
     ],
@@ -1121,7 +1286,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { t: "quote", text: "Blessed be God… the Father of mercies, and the God of all comfort; Who comforteth us in all our tribulation, that we may be able to comfort them which are in any trouble, by the comfort wherewith we ourselves are comforted of God.", ref: "2 Corinthians 1:3–4 (KJV)" },
       { t: "p", text: "Comfort isn't an argument. It's something you receive from God and then pass on, mostly through presence. The Bible's instruction is simply *weep with them that weep* (Romans 12:15). Not fix them. Not cheer them up. Weep with them." },
       { t: "p", text: "And Christians do grieve with hope: *that ye sorrow not, even as others which have no hope* (1 Thessalonians 4:13). The hope is real, and it's the resurrection. But notice the verse says sorrow *not as those without hope*. It does not say *don't sorrow*. Let them grieve. The hope will be there when they can hear it, and they'll usually ask." },
-      { t: "p", text: "If they, or you, are wondering what the Bible actually says about where their person is now, [this is what Scripture says about heaven](https://www.jesusfestival.app/blog/what-does-the-bible-say-about-heaven), in plain words." },
+      { t: "p", text: "If they, or you, are wondering what the Bible actually says about where their person is now, [this is what Scripture says about heaven](https://www.jesusfestival.app/blog/what-does-the-bible-say-about-heaven), in plain words. And if the holidays are close, [here's help for when Christmas hurts](https://www.jesusfestival.app/blog/when-christmas-hurts), for them or for you." },
 
       { t: "h2", text: "If they ask you about God" },
       { t: "p", text: "Sometimes, often weeks later, the grieving person asks: *Where was God?* or *Do you think she's with Him?* Don't rush. Answer honestly and briefly, out of your own faith, not a script: \"I don't understand why this happened. I do believe God is close to the brokenhearted, and I've found that to be true.\" (That's Psalm 34:18.) Offer to pray with them, right there, if they'd like. Most people say yes. If you're not sure how, [this is how to pray when you don't know what to say](https://www.jesusfestival.app/blog/how-to-pray-when-you-dont-know-what-to-say)." },
