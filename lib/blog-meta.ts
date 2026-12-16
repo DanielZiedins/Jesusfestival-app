@@ -4,6 +4,15 @@ export type BlogMeta = { slug: string; title: string; description: string; eyebr
 
 export const BLOG_META: BlogMeta[] = [
   {
+    "slug": "who-were-the-wise-men",
+    "title": "Who Were the Wise Men? The Real Story Behind Epiphany",
+    "description": "Three kings, three camels, one manger scene. The real story in Matthew 2 is stranger and better: foreign scholars who crossed a desert to worship a child, while the king next door tried to kill him.",
+    "eyebrow": "Honest questions",
+    "emoji": "⭐",
+    "date": "2026-12-16",
+    "readMins": 3
+  },
+  {
     "slug": "when-christmas-hurts",
     "title": "When Christmas Hurts: Grief, Loneliness and Hope in December",
     "description": "The songs say it's the most wonderful time of the year. For a lot of people it's the hardest. If that's you this December, this is for you: honest, practical, and not in a hurry to fix you.",

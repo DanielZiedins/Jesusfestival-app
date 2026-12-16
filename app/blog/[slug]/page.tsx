@@ -5,7 +5,7 @@ import { BLOG_POSTS, isFestivalPost, postBySlug, postHeadings, postSection, post
 import { KINGDOM_SITES, SITE } from "@/lib/content";
 import Rich from "@/components/blog/Rich";
 import PostArt from "@/components/blog/PostArt";
-import { ReadingProgress, ShareArticle } from "@/components/blog/ArticleChrome";
+import { ListenButton, ReadingProgress, ShareArticle } from "@/components/blog/ArticleChrome";
 
 // Every valid slug is enumerated at build time. Without this, Next 16 serves
 // a prerendered fallback shell (HTTP 200) for unknown params before notFound()
@@ -140,7 +140,7 @@ export default async function BlogArticle(props: { params: Promise<{ slug: strin
         <Link href="/blog" className="hover:text-gold-400">Blog</Link>
       </nav>
 
-      <article className="mt-8">
+      <article id="article-content" className="mt-8">
         <header>
           <PostArt section={postSection(post.slug)} emoji={post.emoji} className="mb-7 aspect-[16/7] w-full" />
           <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-gold-400">{post.eyebrow}</span>
@@ -154,6 +154,7 @@ export default async function BlogArticle(props: { params: Promise<{ slug: strin
             </time>
             <span>·</span>
             <span>{post.readMins} min read</span>
+            <ListenButton targetId="article-content" />
           </div>
         </header>
 

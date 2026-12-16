@@ -45,6 +45,92 @@ export type BlogPost = {
 export const BLOG_POSTS: BlogPost[] = [
 
   {
+    slug: "who-were-the-wise-men",
+    seoTitle: "Who Were the Wise Men? Epiphany and the Real Story",
+    seoDescription:
+      "Were there three wise men? Were they kings? Did they visit the manger? What Matthew 2 actually says about the Magi, the star and their gifts, and why Epiphany matters.",
+    title: "Who Were the Wise Men? The Real Story Behind Epiphany",
+    description:
+      "Three kings, three camels, one manger scene. The real story in Matthew 2 is stranger and better: foreign scholars who crossed a desert to worship a child, while the king next door tried to kill him.",
+    eyebrow: "Honest questions",
+    emoji: "⭐",
+    date: "2026-12-16",
+    readMins: 5,
+    body: [
+      { t: "p", text: "Every nativity set has them: three robed kings with crowns, kneeling at the manger beside the shepherds. It's a lovely picture. It's also not quite what the Bible says. The real account, in Matthew chapter 2, is shorter, stranger and more surprising, and it carries one of the most hopeful messages in the whole Christmas story." },
+
+      { t: "h2", text: "What the Bible actually says" },
+      { t: "p", text: "Matthew tells us that after Jesus was born in Bethlehem, *there came wise men from the east to Jerusalem, saying, Where is he that is born King of the Jews? for we have seen his star in the east, and are come to worship him* (Matthew 2:1–2). King Herod was troubled, consulted the scribes, learned from the prophet Micah that the Messiah would come from Bethlehem, and sent the visitors there, asking them to report back." },
+      { t: "p", text: "The star led them to the place where the child was. They worshipped him, opened their treasures, offered gifts of gold, frankincense and myrrh, and then, warned in a dream, went home another way. That's the whole account: twelve verses." },
+
+      { t: "h2", text: "Who were they?" },
+      { t: "p", text: "Matthew calls them *magi* (μάγοι), the word behind our \"magic\" and \"magistrate.\" In the ancient world the Magi were a learned class from Persia and Babylon: advisers, scholars and watchers of the sky. They were not Jewish. They would have known the Hebrew Scriptures, if at all, through the Jewish communities that had lived in Babylon since the exile." },
+      { t: "p", text: "That's the point Matthew wants us to notice. The first people in his Gospel to come looking for Jesus and worship him are foreigners from a pagan land. Meanwhile, the religious experts in Jerusalem, who knew exactly where the Messiah would be born, didn't make the six-mile trip to Bethlehem." },
+
+      { t: "h2", text: "Three common myths" },
+      {
+        t: "list",
+        items: [
+          "**\"There were three of them.\"** The Bible never says how many. Three gifts are named, so tradition settled on three people. Some early traditions counted twelve.",
+          "**\"They were kings.\"** Matthew never calls them kings. The idea grew later from passages like Isaiah 60:3 and Psalm 72:10–11, which speak of kings bringing gifts. The names Caspar, Melchior and Balthasar come from much later tradition, not Scripture.",
+          "**\"They visited the manger.\"** They came to *the house* (Matthew 2:11), and Matthew calls Jesus a *young child*, not a newborn. Herod's order to kill boys *two years old and under* (Matthew 2:16) suggests the visit came months, possibly a year or more, after the birth. The shepherds came the first night; the Magi came later.",
+        ],
+      },
+
+      { t: "h2", text: "What was the star?" },
+      { t: "p", text: "People have suggested a rare conjunction of planets, a comet, a nova, or a sign God simply placed in the sky. Matthew doesn't explain it, and honest Christians land in different places. What Matthew does tell us is that the star *went before them, till it came and stood over where the young child was*, and that *when they saw the star, they rejoiced with exceeding great joy* (Matthew 2:9–10). God met these seekers in the language they understood, and led them all the way to Jesus." },
+
+      { t: "h2", text: "Why gold, frankincense and myrrh?" },
+      { t: "p", text: "They were costly gifts fit for royalty, and Christians since the early church have seen meaning in each one:" },
+      {
+        t: "list",
+        items: [
+          "**Gold**, a gift for a king.",
+          "**Frankincense**, incense burned in worship, a gift for God.",
+          "**Myrrh**, a perfume used in burial, a quiet hint at the cross. Myrrh appears again at the end of Jesus' life: offered to him mixed with wine at the crucifixion (Mark 15:23) and brought to anoint his body (John 19:39).",
+        ],
+      },
+      { t: "p", text: "Practically, they may also have funded what came next: Joseph, Mary and Jesus fled to Egypt as refugees shortly after (Matthew 2:13–15)." },
+
+      { t: "h2", text: "What is Epiphany?" },
+      { t: "p", text: "*Epiphany* means \"appearing\" or \"revealing.\" Many churches celebrate it on **January 6**, the twelfth day after Christmas (yes, the \"twelve days of Christmas\" run from December 25 to January 5). It remembers Jesus being revealed to the whole world, symbolised by the arrival of the Magi. In many Eastern Orthodox churches that follow the older Julian calendar, Christmas itself falls on January 7." },
+
+      { t: "h2", text: "Why it matters" },
+      { t: "p", text: "The wise men are proof that Christmas was never only for insiders. People who grew up far from God, in another culture and another religion, were drawn to Jesus, welcomed by him and changed by meeting him. They *departed into their own country another way* (Matthew 2:12), and that's literally true of everyone who truly meets him." },
+      { t: "quote", text: "And the Gentiles shall come to thy light, and kings to the brightness of thy rising.", ref: "Isaiah 60:3 (KJV)" },
+      { t: "p", text: "If you feel like an outsider to faith, that's exactly who the star was for. Start with [who Jesus actually is](https://www.jesusfestival.app/blog/who-is-jesus), read [the rest of the Christmas story](https://www.jesusfestival.app/blog/the-real-christmas-story), and when you're ready, [here's how to begin following him](https://www.jesusfestival.app/blog/how-to-become-a-christian)." },
+    ],
+    faqs: [
+      {
+        question: "How many wise men were there?",
+        answer:
+          "The Bible doesn't say. Matthew 2 names three gifts (gold, frankincense and myrrh), so tradition settled on three wise men, but the number of visitors is never given and some early traditions counted twelve.",
+      },
+      {
+        question: "Were the wise men kings?",
+        answer:
+          "Matthew calls them magi, a learned class of scholars and astrologers from Persia or Babylon, not kings. The idea that they were kings developed later from Old Testament passages such as Isaiah 60:3 and Psalm 72:10–11. Their traditional names, Caspar, Melchior and Balthasar, also come from later tradition.",
+      },
+      {
+        question: "Did the wise men visit Jesus at the manger?",
+        answer:
+          "No. Matthew 2:11 says they came to a house and found the young child. Herod's order to kill boys two years old and under suggests the visit happened months, possibly more than a year, after Jesus was born. The shepherds visited the night of the birth.",
+      },
+      {
+        question: "What do gold, frankincense and myrrh mean?",
+        answer:
+          "They were expensive gifts fit for royalty. Christians have traditionally seen gold as a gift for a king, frankincense (burned in worship) as a gift for God, and myrrh (used in burial) as a hint of Jesus' death.",
+      },
+      {
+        question: "When is Epiphany?",
+        answer:
+          "Epiphany is celebrated on January 6 in many churches, the day after the twelve days of Christmas end. It remembers Jesus being revealed to the world, symbolised by the visit of the Magi. Many Eastern Orthodox churches on the Julian calendar celebrate Christmas on January 7.",
+      },
+    ],
+    related: ["IAmReborn.net", "LoveonHamilton.com", "JesusFestival.ca"],
+  },
+
+  {
     slug: "when-christmas-hurts",
     seoTitle: "When Christmas Hurts: Grief, Loneliness and Hope in December",
     seoDescription:
@@ -957,7 +1043,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { t: "h2", text: "Why it matters" },
       { t: "p", text: "Christmas isn't the birthday of a great teacher. It's the claim that God Himself came: *the Word was made flesh, and dwelt among us* (John 1:14). The baby was called *Emmanuel, which being interpreted is, God with us* (Matthew 1:23). He came small, poor and vulnerable, so that no one could ever say God was too far away, too clean or too important for them. And He came for a reason: the manger leads to the cross and the empty tomb. Christmas is the beginning of the rescue. If you've ever wondered who that baby grew up to claim to be, [here is a plain answer to who Jesus is](https://www.jesusfestival.app/blog/who-is-jesus)." },
       { t: "p", text: "If you've never said yes to the One the shepherds ran to see, this Christmas is a good time. [Here's what happens after you do](https://www.jesusfestival.app/blog/what-happens-after-you-say-yes). And if you're a Christian looking for one person to bring to church this December, [one invitation changes everything](https://www.jesusfestival.app/blog/one-invitation-changes-everything)." },
-      { t: "p", text: "And if you'd like to share this story with someone this December, here are [seven natural ways to share your faith at Christmas](https://www.jesusfestival.app/blog/how-to-share-your-faith-at-christmas)." },
+      { t: "p", text: "And if you'd like to share this story with someone this December, here are [seven natural ways to share your faith at Christmas](https://www.jesusfestival.app/blog/how-to-share-your-faith-at-christmas). And for the part of the story that happens after the manger, [here's who the wise men really were](https://www.jesusfestival.app/blog/who-were-the-wise-men)." },
     ],
     faqs: [
       {

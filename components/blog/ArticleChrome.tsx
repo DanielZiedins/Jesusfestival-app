@@ -73,3 +73,104 @@ export function ShareArticle({ title, url }: { title: string; url: string }) {
     </div>
   );
 }
+
+/**
+ * "Listen" reads the article aloud with the device's own speech engine
+ * (no audio files, no network). Hidden until mount and on browsers without
+ * speechSynthesis. Text is spoken block by block because Chrome silently
+ * stops a single long utterance after ~15 seconds.
+ */
+export function ListenButton({ targetId }: { targetId: string }) {
+  const [supported, setSupported] = useState(false);
+  const [state, setState] = useState<"idle" | "playing" | "paused">("idle");
+
+  useEffect(() => {
+    setSupported(typeof window !== "undefined" && "speechSynthesis" in window && "SpeechSynthesisUtterance" in window);
+    return () => {
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+    };
+  }, []);
+
+  function chunks(): string[] {
+    const root = document.getElementById(targetId);
+    if (!root) return [];
+    const nodes = root.querySelectorAll<HTMLElement>("h1, h2, h3, p, li, blockquote, summary");
+    const out: string[] = [];
+    nodes.forEach((n) => {
+      if (n.closest("[data-listen-skip], nav, [aria-hidden]")) return;
+      // A <p> inside a blockquote or li is spoken with its parent.
+      if (n.tagName !== "BLOCKQUOTE" && n.tagName !== "LI" && n.parentElement?.closest("blockquote, li")) return;
+      const t = (n.textContent || "").replace(/\s+/g, " ").trim();
+      if (t) out.push(t);
+    });
+    return out;
+  }
+
+  function pickVoice(): SpeechSynthesisVoice | undefined {
+    const voices = window.speechSynthesis.getVoices();
+    for (const lang of ["en-CA", "en-GB", "en-US"]) {
+      const v = voices.find((x) => x.lang === lang || x.lang.replace("_", "-") === lang);
+      if (v) return v;
+    }
+    return voices.find((x) => x.lang.startsWith("en"));
+  }
+
+  function play() {
+    const synth = window.speechSynthesis;
+    if (state === "paused") {
+      synth.resume();
+      setState("playing");
+      return;
+    }
+    synth.cancel();
+    const parts = chunks();
+    if (!parts.length) return;
+    const voice = pickVoice();
+    parts.forEach((text, i) => {
+      const u = new SpeechSynthesisUtterance(text);
+      if (voice) u.voice = voice;
+      u.lang = voice?.lang || "en-CA";
+      u.rate = 1;
+      if (i === parts.length - 1) u.onend = () => setState("idle");
+      u.onerror = (e) => {
+        if (e.error !== "interrupted" && e.error !== "canceled") setState("idle");
+      };
+      synth.speak(u);
+    });
+    setState("playing");
+  }
+
+  function pause() {
+    window.speechSynthesis.pause();
+    setState("paused");
+  }
+
+  function stop() {
+    window.speechSynthesis.cancel();
+    setState("idle");
+  }
+
+  if (!supported) return null;
+
+  const btn =
+    "inline-flex items-center gap-1.5 rounded-full border border-gold/40 bg-gold/10 px-3.5 py-1.5 text-[12px] font-bold text-gold-400 active:scale-95";
+
+  return (
+    <span className="ml-auto flex items-center gap-2" data-listen-skip>
+      {state === "playing" ? (
+        <button type="button" onClick={pause} className={btn} aria-label="Pause reading aloud">
+          <span aria-hidden>❚❚</span> Pause
+        </button>
+      ) : (
+        <button type="button" onClick={play} className={btn} aria-label={state === "paused" ? "Resume reading aloud" : "Listen to this article"}>
+          <span aria-hidden>▶</span> {state === "paused" ? "Resume" : "Listen"}
+        </button>
+      )}
+      {state !== "idle" && (
+        <button type="button" onClick={stop} className="text-[12px] font-semibold text-white/60 underline-offset-2 hover:underline">
+          Stop
+        </button>
+      )}
+    </span>
+  );
+}
