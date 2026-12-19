@@ -4,6 +4,7 @@ const LINKS = [
   { href: "/blog/jesus-festival-hamilton-2026-recap", label: "2026 Recap" },
   { href: "/jesus-festival-2027", label: "Jesus Festival 2027" },
   { href: "/advent", label: "Advent Calendar" },
+  { href: "/questions", label: "Faith Questions" },
   { href: "/i-said-yes", label: "First Steps With Jesus" },
   { href: "/blog/plunder-hell-populate-heaven-partner-with-daniel-and-katie", label: "Partner in the Harvest" },
   { href: "/prayer", label: "Prayer Wall" },

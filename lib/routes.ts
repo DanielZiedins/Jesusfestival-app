@@ -186,6 +186,7 @@ export const INDEXABLE_ROUTES = [
   "/festival-weekend",
   "/jesus-festival-2027",
   "/advent",
+  "/questions",
   "/history",
   "/history/2026",
 ] as const;

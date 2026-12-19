@@ -12,6 +12,7 @@ export function GET() {
 ## Post-event essentials
 
 - [Jesus Festival Hamilton 2026 Recap](${SITE.url}/blog/jesus-festival-hamilton-2026-recap): The early harvest report, thanks to volunteers, artists, vendors, partners and attendees, official social links, Scripture and practical ways to stay involved.
+- [Faith Questions Answered](${SITE.url}/questions): Every frequently asked question from the faith articles (Jesus, prayer, the Bible, baptism, heaven, doubt, grief, Christmas) in one searchable page, each answer linked to its full article.
 - [Advent Calendar](${SITE.url}/advent): Free interactive 25-day Advent Bible reading plan, December 1 to Christmas, Genesis to Bethlehem; progress saved on the reader's device.
 - [Jesus Festival 2027 updates](${SITE.url}/jesus-festival-2027): Dates, venue and admission details for 2027 have yet to be announced. This page carries official updates and offers a sign-up. The 2024–2026 festivals were free and held at Gage Park in Hamilton.
 - [I Said Yes to Jesus](${SITE.url}/i-said-yes): Private prayer, baptism, Scripture, church and seven practical first steps for new believers.

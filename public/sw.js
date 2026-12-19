@@ -1,5 +1,5 @@
 // Jesus Festival — lightweight offline-first service worker.
-const CACHE = "jf-app-v28";
+const CACHE = "jf-app-v29";
 const IMG_CACHE = "jf-images-v1";
 const IMG_MAX_ENTRIES = 80;
 const IMG_HOSTS = new Set([
@@ -47,6 +47,7 @@ const APP_SHELL = [
   "/blog/how-to-tell-your-family-you-became-a-christian",
   "/jesus-festival-2027",
   "/advent",
+  "/questions",
   "/faq",
   "/network",
   "/history",

@@ -35,6 +35,7 @@ const SCREENS: Hit[] = [
   { id: "s-history-2026", title: "2026 Website Archive", sub: "The preserved final pre-event Jesus Festival 2026 homepage", emoji: "🕰️", kind: "Screen", href: "/history/2026", extra: "old original homepage time capsule historical site" },
   { id: "s-festival-2027", title: "Jesus Festival 2027 Updates", sub: "Festival announcements and sign-up", emoji: "🗓️", kind: "Screen", href: "/jesus-festival-2027", extra: "next festival dates hamilton" },
   { id: "s-advent", title: "Interactive Advent Calendar", sub: "25 Scripture readings from Genesis to Bethlehem", emoji: "⭐", kind: "Screen", href: "/advent", extra: "christmas december daily bible calendar family" },
+  { id: "s-questions", title: "Faith Questions Answered", sub: "Jesus, prayer, the Bible, baptism, heaven, doubt, grief", emoji: "❓", kind: "Screen", href: "/questions", extra: "faq answers questions god jesus faith christian beginner help" },
   { id: "s-schedule", title: "Schedule", sub: "Every set time, both days", emoji: "🗓️", kind: "Screen", tab: "schedule", extra: "run of show set times lineup times when" },
   { id: "s-game", title: "Revive the City", sub: "Missions, mini-games, quizzes & the light meter", emoji: "🎮", kind: "Screen", tab: "game", extra: "game play points captain goodness missions" },
   { id: "s-news", title: "News", sub: "Announcements & festival updates", emoji: "📰", kind: "Screen", tab: "news", extra: "updates announcements feed" },
